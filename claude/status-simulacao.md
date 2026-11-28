@@ -1,4 +1,4 @@
-# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-11-28 13:06 BRT
+# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-11-28 14:06 BRT
 
 > Gerado por `monitor/fetch_and_check.py` via GitHub Actions, sem chamar a API do Claude. Registra fatos objetivos; a interpretacao qualitativa fica a seu criterio (ou cole este arquivo + o log numa conversa do Claude).
 
@@ -8,13 +8,13 @@
 
 | Par | Tendencia 4h | Close 1h | Funding | Zona / setup candidato | Status |
 |---|---|---|---|---|---|
-| BTC/USDT | lateral | 59464.4 | 0.0042% | — | sem_zona |
-| ETH/USDT | lateral | 1650.1 | 0.0011% | — | sem_zona |
-| SOL/USDT | alta | 70.64 | 0.0027% | Setup B (compra) 69.74-70.00 (0/3 toques, 2/8 candles) | zona_mapeada_setup_B |
-| XRP/USDT | lateral | 0.94150 | 0.0047% | — | invalidado_setup_B |
-| DOGE/USDT | lateral | 0.05642 | 0.0036% | Setup B (venda) 0.05587-0.05607 (0/3 toques, 2/8 candles) | zona_mapeada_setup_B |
-| ARB/USDT | alta | 0.11158 | 0.0048% | — | sem_zona |
-| WLD/USDT | baixa | 0.23660 | -0.0151% | Setup A (venda) 0.23721-0.23839 (0/3 toques, 0/8 candles) | zona_mapeada_setup_A |
-| SUI/USDT | alta | 0.66040 | 0.0100% | — | sem_zona |
-| UNI/USDT | alta | 4.6840 | 0.0100% | — | sem_zona |
-| LINK/USDT | alta | 9.1440 | 0.0100% | — | sem_zona |
+| BTC/USDT | lateral | 59562.5 | 0.0045% | — | sem_zona |
+| ETH/USDT | lateral | 1653.0 | 0.0025% | — | sem_zona |
+| SOL/USDT | alta | 70.73 | 0.0002% | Setup B (compra) 69.74-70.00 (0/3 toques, 3/8 candles) | zona_mapeada_setup_B |
+| XRP/USDT | lateral | 0.94060 | 0.0041% | Setup B (compra) 0.94351-0.94649 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| DOGE/USDT | lateral | 0.05642 | 0.0055% | Setup B (venda) 0.05587-0.05607 (0/3 toques, 3/8 candles) | zona_mapeada_setup_B |
+| ARB/USDT | alta | 0.11096 | 0.0072% | Setup B (compra) 0.10995-0.11049 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| WLD/USDT | baixa | 0.23650 | -0.0202% | Setup A (venda) 0.23721-0.23839 (0/3 toques, 1/8 candles) | zona_mapeada_setup_A |
+| SUI/USDT | alta | 0.65890 | 0.0100% | — | sem_zona |
+| UNI/USDT | alta | 4.6730 | 0.0100% | — | sem_zona |
+| LINK/USDT | alta | 9.1270 | 0.0100% | — | sem_zona |
