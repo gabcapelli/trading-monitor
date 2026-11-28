@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 28/11 19:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 28/11 20:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -31,13 +31,13 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | EIGEN | 24/11 | 0.1145 | 0.1036 | +9.52% | com hedge +7.72%; recompra 01/12 |
-| Desbloqueio | ZORA | 23/11 | 0.00434 | 0.004008 | +7.65% | com hedge +6.87%; recompra 30/11 |
-| Desbloqueio | STO | 26/11 | 0.02243 | 0.0208 | +7.27% | com hedge +6.01%; recompra 03/12 |
-| Desbloqueio | WET | 27/11 | 0.03654 | 0.03458 | +5.36% | com hedge +4.25%; recompra 04/12 |
-| Desbloqueio | GUN | 23/11 | 0.001378 | 0.001398 | -1.45% | com hedge -2.23%; recompra 30/11 |
-| Desbloqueio | ZETA | 25/11 | 0.0259 | 0.0277 | -6.95% | com hedge -6.16%; recompra 02/12 |
-| Sábado | cesta (20) | 27/11 21:00 | — | — | -2.09% | comprado; saída sábado 21h |
+| Desbloqueio | EIGEN | 24/11 | 0.1145 | 0.1042 | +9.00% | com hedge +7.47%; recompra 01/12 |
+| Desbloqueio | ZORA | 23/11 | 0.00434 | 0.00401 | +7.60% | com hedge +7.10%; recompra 30/11 |
+| Desbloqueio | STO | 26/11 | 0.02243 | 0.02081 | +7.22% | com hedge +6.24%; recompra 03/12 |
+| Desbloqueio | WET | 27/11 | 0.03654 | 0.03468 | +5.09% | com hedge +4.25%; recompra 04/12 |
+| Desbloqueio | GUN | 23/11 | 0.001378 | 0.001404 | -1.89% | com hedge -2.39%; recompra 30/11 |
+| Desbloqueio | ZETA | 25/11 | 0.0259 | 0.02774 | -7.10% | com hedge -6.03%; recompra 02/12 |
+| Sábado | cesta (20) | 27/11 21:00 | — | — | -1.82% | comprado; saída sábado 21h |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
