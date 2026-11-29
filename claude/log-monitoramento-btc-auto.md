@@ -4,16 +4,6 @@
 
 | Data/Hora (BRT) | Par | Close 1h | High/Low 1h | Close 4h | Swing 1h ref | ATR 1h | Funding | Zona ativa | Status checklist |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-27 02:06 | BTC-USDT-SWAP | 61397.4 | 61649.0/61311.0 | 61392.1 | — | 409.54 | 0.0097% | — | sem_zona |
-| 2026-11-27 02:06 | ETH-USDT-SWAP | 1731.5 | 1741.3/1725.0 | 1727.8 | — | 14.29 | 0.0059% | B/compra@1731.5 (1t/0c) | zona_mapeada_setup_B |
-| 2026-11-27 02:06 | SOL-USDT-SWAP | 72.73 | 73.08/72.47 | 72.71 | — | 0.64857 | 0.0100% | B/venda@72.90 (1t/0c) | zona_mapeada_setup_B |
-| 2026-11-27 02:06 | XRP-USDT-SWAP | 0.95990 | 0.96320/0.95750 | 0.96110 | — | 0.00715 | 0.0100% | — | sem_zona |
-| 2026-11-27 02:06 | DOGE-USDT-SWAP | 0.05764 | 0.05792/0.05754 | 0.05769 | res 0.05721 (ha 9 candles) | 0.00044 | 0.0098% | B/compra@0.05738 (2t/1c) | zona_mapeada_setup_B |
-| 2026-11-27 02:06 | ARB-USDT-SWAP | 0.11762 | 0.11819/0.11610 | 0.11650 | — | 0.00136 | 0.0002% | — | invalidado_setup_B |
-| 2026-11-27 02:06 | WLD-USDT-SWAP | 0.25000 | 0.25080/0.24880 | 0.25000 | res 0.24500 (ha 7 candles) | 0.00270 | -0.0156% | A/compra@0.24500 (0t/1c) | zona_mapeada_setup_A |
-| 2026-11-27 02:06 | SUI-USDT-SWAP | 0.68280 | 0.68500/0.67880 | 0.68100 | — | 0.00634 | 0.0062% | — | sem_zona |
-| 2026-11-27 02:06 | UNI-USDT-SWAP | 4.8280 | 4.8580/4.8220 | 4.8380 | — | 0.06550 | 0.0093% | B/venda@4.7890 (0t/2c) | zona_mapeada_setup_B |
-| 2026-11-27 02:06 | LINK-USDT-SWAP | 9.5940 | 9.6180/9.4690 | 9.4950 | res 9.4180 (ha 7 candles) | 0.09879 | 0.0015% | A/compra@9.4180 (0t/1c) | zona_mapeada_setup_A |
 | 2026-11-27 03:06 | BTC-USDT-SWAP | 61743.9 | 61958.4/61381.8 | 61392.1 | — | 392.48 | 0.0092% | B/compra@62009.3 (0t/0c) | zona_mapeada_setup_B |
 | 2026-11-27 03:06 | ETH-USDT-SWAP | 1741.2 | 1755.0/1731.1 | 1727.8 | — | 13.82 | 0.0073% | B/compra@1731.5 (2t/0c) | zona_mapeada_setup_B |
 | 2026-11-27 03:06 | SOL-USDT-SWAP | 73.07 | 73.54/72.70 | 72.71 | — | 0.60357 | 0.0100% | — | invalidado_setup_B |
@@ -484,3 +474,13 @@
 | 2026-11-29 01:06 | SUI-USDT-SWAP | 0.65030 | 0.65250/0.64920 | 0.65030 | res 0.67730 (ha 26 candles) | 0.00444 | 0.0100% | B/compra@0.64930 (2t/0c) | zona_mapeada_setup_B |
 | 2026-11-29 01:06 | UNI-USDT-SWAP | 4.6640 | 4.7090/4.6580 | 4.6640 | res 4.7450 (ha 15 candles) | 0.03507 | 0.0056% | — | sem_zona |
 | 2026-11-29 01:06 | LINK-USDT-SWAP | 9.1280 | 9.1290/9.0520 | 9.1280 | res 9.2010 (ha 18 candles) | 0.05400 | -0.0057% | B/compra@9.0340 (0t/1c) | zona_mapeada_setup_B |
+| 2026-11-29 02:06 | BTC-USDT-SWAP | 59295.9 | 59328.1/59232.0 | 59262.1 | res 59432.1 (ha 5 candles) | 213.52 | 0.0013% | — | sem_zona |
+| 2026-11-29 02:06 | ETH-USDT-SWAP | 1642.5 | 1644.8/1640.8 | 1642.8 | res 1649.2 (ha 5 candles) | 7.8293 | 0.0053% | — | sem_zona |
+| 2026-11-29 02:06 | SOL-USDT-SWAP | 70.33 | 70.40/70.19 | 70.31 | res 70.71 (ha 5 candles) | 0.39357 | -0.0016% | — | sem_zona |
+| 2026-11-29 02:06 | XRP-USDT-SWAP | 0.93290 | 0.93520/0.93160 | 0.93470 | res 0.94340 (ha 6 candles) | 0.00469 | 0.0040% | B/compra@0.93310 (1t/0c) | zona_mapeada_setup_B |
+| 2026-11-29 02:06 | DOGE-USDT-SWAP | 0.05627 | 0.05638/0.05622 | 0.05630 | sup 0.05615 (ha 15 candles) | 0.00030 | 0.0059% | — | sem_zona |
+| 2026-11-29 02:06 | ARB-USDT-SWAP | 0.11096 | 0.11153/0.11072 | 0.11135 | res 0.11539 (ha 27 candles) | 0.00085 | 0.0100% | B/compra@0.10986 (0t/7c) | zona_mapeada_setup_B |
+| 2026-11-29 02:06 | WLD-USDT-SWAP | 0.24020 | 0.24030/0.23900 | 0.23910 | sup 0.23490 (ha 11 candles) | 0.00188 | -0.0364% | B/venda@0.24120 (0t/6c) | zona_mapeada_setup_B |
+| 2026-11-29 02:06 | SUI-USDT-SWAP | 0.65070 | 0.65120/0.64870 | 0.65030 | res 0.67730 (ha 27 candles) | 0.00419 | 0.0100% | — | descartado_rr_baixo_setup_B |
+| 2026-11-29 02:06 | UNI-USDT-SWAP | 4.6470 | 4.6680/4.6460 | 4.6640 | res 4.7450 (ha 16 candles) | 0.03343 | 0.0076% | B/compra@4.6280 (0t/0c) | zona_mapeada_setup_B |
+| 2026-11-29 02:06 | LINK-USDT-SWAP | 9.1300 | 9.1720/9.1040 | 9.1280 | res 9.2010 (ha 19 candles) | 0.05443 | -0.0067% | B/compra@9.0340 (0t/2c) | zona_mapeada_setup_B |
