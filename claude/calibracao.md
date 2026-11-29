@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-11-29 00:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-11-29 01:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -26,9 +26,9 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| XRP/USDT | B | venda | nao | proximo | 1.11 | 0.99 | aberto | — | — | — | 2026-11-29 00:06 |
-| LINK/USDT | B | compra | sim | proximo | 3.55 | 2.32 | aberto | 0.296 | 0.845 | — | 2026-11-28 23:06 |
-| LINK/USDT | B | compra | nao | proximo | 2.90 | 1.85 | aberto | 0.995 | 0.579 | — | 2026-11-28 19:06 |
+| XRP/USDT | B | venda | nao | proximo | 1.11 | 0.99 | aberto | 0.363 | 0.775 | — | 2026-11-29 00:06 |
+| LINK/USDT | B | compra | sim | proximo | 3.55 | 2.32 | aberto | 0.296 | 2.028 | — | 2026-11-28 23:06 |
+| LINK/USDT | B | compra | nao | proximo | 2.90 | 1.85 | aberto | 0.995 | 1.593 | — | 2026-11-28 19:06 |
 | ETH/USDT | B | compra | sim | proximo | 3.54 | 3.54 | -1.00 | 1.631 | 0.181 | 3 | 2026-11-28 16:06 |
 | UNI/USDT | B | compra | sim | proximo | 3.31 | 2.73 | -1.00 | 1.129 | 0.467 | 3 | 2026-11-28 16:06 |
 | ETH/USDT | B | compra | sim | proximo | 3.53 | 3.53 | -1.00 | 1.955 | 0.27 | 1 | 2026-11-28 07:06 |
