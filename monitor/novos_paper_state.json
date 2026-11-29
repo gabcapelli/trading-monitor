@@ -393,6 +393,7 @@
 "HK0700USDT": 20656,
 "HK0992USDT": 20703,
 "HK1810USDT": 20656,
+"HK1888USDT": 20784,
 "HMSTRUSDT": 19992,
 "HNTUSDT": 18533,
 "HOLOUSDT": 20342,
@@ -889,6 +890,7 @@
 "XBIUSDT": 20643,
 "XCNUSDT": 20189,
 "XEMUSDT": 18689,
+"XIAOMIUSDT": 20784,
 "XLEUSDT": 20614,
 "XLMUSDT": 18281,
 "XMRUSDT": 18295,
@@ -1231,6 +1233,14 @@
 "par": "FRHCUSDT",
 "status": "descartado",
 "tipo": "EQUITY"
+},
+"HK1888USDT": {
+"d0": 20784,
+"entrada": 20786,
+"motivo": "nao-cripto (HK_EQUITY)",
+"par": "HK1888USDT",
+"status": "descartado",
+"tipo": "HK_EQUITY"
 },
 "IBITUSDT": {
 "d0": 20775,
@@ -1660,6 +1670,14 @@
 "status": "descartado",
 "tipo": "EQUITY"
 },
+"XIAOMIUSDT": {
+"d0": 20784,
+"entrada": 20786,
+"motivo": "nao-cripto (HK_EQUITY)",
+"par": "XIAOMIUSDT",
+"status": "descartado",
+"tipo": "HK_EQUITY"
+},
 "XOMUSDT": {
 "cesta_in": {
 "ADAUSDT": 0.2443,
@@ -1702,5 +1720,5 @@
 "tipo": "EQUITY"
 }
 },
-"ultimo_scan": 20785
+"ultimo_scan": 20786
 }

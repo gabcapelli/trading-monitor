@@ -6,7 +6,7 @@
 > em paralelo a venda **sem stop** (a regra do estudo, que não passou). Custo 0.18% e funding real.
 > **Só reavaliar com 100 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-11-28._
+_Atualizado em 2026-11-29._
 
 **Trades fechados:** 1 de 100 (1%)
 
@@ -22,7 +22,7 @@ _Nenhum._
 |---|---|---|---|---|---|---|
 | CT | 2026-10-03 | -71.9% | +64.20% | +64.20% | +56.87% |  |
 
-<details><summary>Descartados (47)</summary>
+<details><summary>Descartados (49)</summary>
 
 - USDBRLUSDT (2026-09-21): nao-cripto (FX)
 - MOONSHOTUSDT (2026-09-22): nao-cripto (PREMARKET)
@@ -71,5 +71,7 @@ _Nenhum._
 - AMDLUSDT (2026-11-20): nao-cripto (EQUITY)
 - JNJUSDT (2026-11-20): nao-cripto (EQUITY)
 - NIOUSDT (2026-11-20): nao-cripto (EQUITY)
+- HK1888USDT (2026-11-27): nao-cripto (HK_EQUITY)
+- XIAOMIUSDT (2026-11-27): nao-cripto (HK_EQUITY)
 
 </details>
