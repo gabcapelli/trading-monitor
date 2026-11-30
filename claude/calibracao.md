@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-11-30 16:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-11-30 17:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -11,10 +11,10 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
 | Aceitos (R:R >= 2) | 144 | 144 | 45 (31%) | +25.97R (+0.180R/sinal) |
-| Descartados por R:R baixo | 764 | 758 | 480 (63%) | -37.53R (-0.050R/sinal) |
-| TODOS | 908 | 902 | 525 (58%) | -11.56R (-0.013R/sinal) |
+| Descartados por R:R baixo | 764 | 759 | 481 (63%) | -36.92R (-0.049R/sinal) |
+| TODOS | 908 | 903 | 526 (58%) | -10.95R (-0.012R/sinal) |
 
-**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=525, mediana 0.32R, maximo 0.99R, 8% acima de 0.8R.
+**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=526, mediana 0.32R, maximo 0.99R, 8% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
@@ -26,7 +26,7 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| WLD/USDT | B | venda | nao | proximo | 2.20 | 0.61 | aberto | — | — | — | 2026-11-30 16:06 |
+| WLD/USDT | B | venda | nao | proximo | 2.20 | 0.61 | +0.61 | 0.22 | 1.486 | 1 | 2026-11-30 16:06 |
 | SOL/USDT | B | venda | nao | proximo | 1.04 | 0.14 | +0.14 | 0.802 | 0.344 | 1 | 2026-11-30 11:06 |
 | SOL/USDT | B | venda | nao | proximo | 1.55 | 0.23 | +0.23 | 0.932 | 0.387 | 1 | 2026-11-30 09:06 |
 | ETH/USDT | B | compra | nao | proximo | 1.28 | 0.16 | -1.00 | 1.228 | 0.271 | 2 | 2026-11-30 08:06 |
