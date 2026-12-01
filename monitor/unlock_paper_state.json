@@ -30,7 +30,7 @@
 "ALTUSDT|20783": {
 "first_seen": 20753,
 "frac": 0.66090047035393,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ALTUSDT",
 "pct": 3.1620263628767833,
 "protocolo": "altlayer",
@@ -39,7 +39,7 @@
 "ALTUSDT|20814": {
 "first_seen": 20784,
 "frac": 0.66090047035393,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ALTUSDT",
 "pct": 3.0651068754254807,
 "protocolo": "altlayer",
@@ -65,10 +65,10 @@
 },
 "APTUSDT|20769": {
 "first_seen": 20739,
-"frac": 0.592300380502462,
-"last_seen": 20787,
+"frac": 0.5923022184718881,
+"last_seen": 20788,
 "par": "APTUSDT",
-"pct": 1.3034655816595453,
+"pct": 1.3035588168074053,
 "protocolo": "aptos",
 "t0": 20769
 },
@@ -84,7 +84,7 @@
 "ARBUSDT|20773": {
 "first_seen": 20743,
 "frac": 0.9944895712840536,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ARBUSDT",
 "pct": 1.3021654604040713,
 "protocolo": "arbitrum-foundation",
@@ -93,7 +93,7 @@
 "ARBUSDT|20783": {
 "first_seen": 20783,
 "frac": 0.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ARBUSDT",
 "pct": 1.386017606873782,
 "protocolo": "arbitrum-foundation",
@@ -102,7 +102,7 @@
 "ARBUSDT|20803": {
 "first_seen": 20773,
 "frac": 0.9944895712840536,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ARBUSDT",
 "pct": 1.2653680499680562,
 "protocolo": "arbitrum-foundation",
@@ -120,7 +120,7 @@
 "B2USDT|20786": {
 "first_seen": 20756,
 "frac": 0.44623278610723366,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "B2USDT",
 "pct": 3.2242705943349277,
 "protocolo": "b2-buzz",
@@ -129,7 +129,7 @@
 "B2USDT|20816": {
 "first_seen": 20786,
 "frac": 0.44623278610723366,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "B2USDT",
 "pct": 3.1106786326503935,
 "protocolo": "b2-buzz",
@@ -147,7 +147,7 @@
 "BBUSDT|20769": {
 "first_seen": 20739,
 "frac": 0.9933195389766133,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "BBUSDT",
 "pct": 2.2521999617103994,
 "protocolo": "bouncebit",
@@ -156,7 +156,7 @@
 "BBUSDT|20799": {
 "first_seen": 20769,
 "frac": 0.9933195389766133,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "BBUSDT",
 "pct": 2.1932342823176576,
 "protocolo": "bouncebit",
@@ -165,7 +165,7 @@
 "BIGTIMEUSDT|20790": {
 "first_seen": 20760,
 "frac": 0.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "BIGTIMEUSDT",
 "pct": 16.0,
 "protocolo": "big-time",
@@ -210,9 +210,9 @@
 "EIGENUSDT|20788": {
 "first_seen": 20758,
 "frac": 1.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "EIGENUSDT",
-"pct": 3.9152698060524638,
+"pct": 3.9152673755217964,
 "protocolo": "eigencloud",
 "t0": 20788
 },
@@ -228,7 +228,7 @@
 "GMTUSDT|20795": {
 "first_seen": 20765,
 "frac": 0.34980340139277083,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "GMTUSDT",
 "pct": 1.0625411338923139,
 "protocolo": "stepn",
@@ -237,7 +237,7 @@
 "GRVTUSDT|20787": {
 "first_seen": 20757,
 "frac": 0.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "GRVTUSDT",
 "pct": 41.31763544438968,
 "protocolo": "grvt",
@@ -264,11 +264,20 @@
 "GUNUSDT|20787": {
 "first_seen": 20757,
 "frac": 0.7745439639270343,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "GUNUSDT",
 "pct": 6.156233833419555,
 "protocolo": "gunz",
 "t0": 20787
+},
+"GUNUSDT|20818": {
+"first_seen": 20788,
+"frac": 0.7745439639270342,
+"last_seen": 20788,
+"par": "GUNUSDT",
+"pct": 5.799220272904484,
+"protocolo": "gunz",
+"t0": 20818
 },
 "HFTUSDT|20764": {
 "first_seen": 20734,
@@ -291,7 +300,7 @@
 "HUSDT|20781": {
 "first_seen": 20751,
 "frac": 0.5501355013550137,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "HUSDT",
 "pct": 6.836181742392666,
 "protocolo": "humanity",
@@ -300,7 +309,7 @@
 "HUSDT|20811": {
 "first_seen": 20781,
 "frac": 0.5501355013550137,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "HUSDT",
 "pct": 6.398751463129146,
 "protocolo": "humanity",
@@ -318,7 +327,7 @@
 "IRUSDT|20804": {
 "first_seen": 20774,
 "frac": 0.7930677872343862,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "IRUSDT",
 "pct": 12.146370699942235,
 "protocolo": "infrared-finance",
@@ -336,7 +345,7 @@
 "KAITOUSDT|20777": {
 "first_seen": 20747,
 "frac": 0.5256392910296304,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "KAITOUSDT",
 "pct": 3.5560495181459104,
 "protocolo": "kaito",
@@ -345,7 +354,7 @@
 "KAITOUSDT|20807": {
 "first_seen": 20777,
 "frac": 0.5256392910296304,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "KAITOUSDT",
 "pct": 3.433937017385731,
 "protocolo": "kaito",
@@ -354,7 +363,7 @@
 "LISTAUSDT|20808": {
 "first_seen": 20778,
 "frac": 0.7554677442970807,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "LISTAUSDT",
 "pct": 4.889698172780356,
 "protocolo": "lista-dao",
@@ -381,7 +390,7 @@
 "MEUSDT|20768": {
 "first_seen": 20738,
 "frac": 0.3516687962236089,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "MEUSDT",
 "pct": 1.4880675316547116,
 "protocolo": "magic-eden",
@@ -390,7 +399,7 @@
 "MEUSDT|20798": {
 "first_seen": 20768,
 "frac": 0.3516687962236089,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "MEUSDT",
 "pct": 1.4662487599249783,
 "protocolo": "magic-eden",
@@ -417,7 +426,7 @@
 "MOVEUSDT|20797": {
 "first_seen": 20767,
 "frac": 0.6962025316455696,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "MOVEUSDT",
 "pct": 3.446771378708551,
 "protocolo": "movement",
@@ -435,7 +444,7 @@
 "MUSDT|20790": {
 "first_seen": 20760,
 "frac": 0.3589108910891089,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "MUSDT",
 "pct": 2.6858130567743657,
 "protocolo": "memecore",
@@ -462,7 +471,7 @@
 "OPNUSDT|20791": {
 "first_seen": 20761,
 "frac": 0.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "OPNUSDT",
 "pct": 2.399058647125174,
 "protocolo": "opinion",
@@ -480,7 +489,7 @@
 "PUMPUSDT|20769": {
 "first_seen": 20739,
 "frac": 1.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "PUMPUSDT",
 "pct": 1.2895662368112544,
 "protocolo": "pump",
@@ -489,7 +498,7 @@
 "PUMPUSDT|20799": {
 "first_seen": 20769,
 "frac": 1.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "PUMPUSDT",
 "pct": 1.2731481481481495,
 "protocolo": "pump",
@@ -507,7 +516,7 @@
 "RESOLVUSDT|20784": {
 "first_seen": 20754,
 "frac": 0.9037931288993695,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "RESOLVUSDT",
 "pct": 3.6989838563974162,
 "protocolo": "resolv",
@@ -516,7 +525,7 @@
 "RESOLVUSDT|20815": {
 "first_seen": 20785,
 "frac": 1.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "RESOLVUSDT",
 "pct": 3.1802113154092937,
 "protocolo": "resolv",
@@ -534,7 +543,7 @@
 "SEIUSDT|20771": {
 "first_seen": 20741,
 "frac": 0.8852838923317162,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "SEIUSDT",
 "pct": 1.556693955906209,
 "protocolo": "sei",
@@ -543,7 +552,7 @@
 "SEIUSDT|20801": {
 "first_seen": 20771,
 "frac": 0.8852838923317162,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "SEIUSDT",
 "pct": 1.5328324458672244,
 "protocolo": "sei",
@@ -552,7 +561,7 @@
 "SIGNUSDT|20773": {
 "first_seen": 20743,
 "frac": 0.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "SIGNUSDT",
 "pct": 10.42852245457662,
 "protocolo": "sign",
@@ -615,7 +624,7 @@
 "STOUSDT|20790": {
 "first_seen": 20760,
 "frac": 0.6147043253511034,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "STOUSDT",
 "pct": 4.458440140631603,
 "protocolo": "stakestone",
@@ -642,7 +651,7 @@
 "VANAUSDT|20774": {
 "first_seen": 20744,
 "frac": 0.7808254459319381,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "VANAUSDT",
 "pct": 1.655055933978922,
 "protocolo": "vana",
@@ -651,7 +660,7 @@
 "VANAUSDT|20804": {
 "first_seen": 20774,
 "frac": 0.18321556731840746,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "VANAUSDT",
 "pct": 6.938654743810489,
 "protocolo": "vana",
@@ -669,7 +678,7 @@
 "WALUSDT|20783": {
 "first_seen": 20753,
 "frac": 0.22929936308069263,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "WALUSDT",
 "pct": 1.2445501386395292,
 "protocolo": "walrus-protocol",
@@ -678,7 +687,7 @@
 "WALUSDT|20814": {
 "first_seen": 20784,
 "frac": 0.22929936308069263,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "WALUSDT",
 "pct": 1.2197016779805747,
 "protocolo": "walrus-protocol",
@@ -687,7 +696,7 @@
 "WETUSDT|20791": {
 "first_seen": 20761,
 "frac": 0.7402597402597403,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "WETUSDT",
 "pct": 45.562130177514796,
 "protocolo": "humidifi",
@@ -705,7 +714,7 @@
 "ZESTUSDT|20777": {
 "first_seen": 20774,
 "frac": 0.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ZESTUSDT",
 "pct": 3.6446541238934733,
 "protocolo": "zest",
@@ -732,7 +741,7 @@
 "ZETAUSDT|20789": {
 "first_seen": 20759,
 "frac": 0.5057709660474411,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ZETAUSDT",
 "pct": 2.6069769035032953,
 "protocolo": "zetachain",
@@ -750,7 +759,7 @@
 "ZKUSDT|20774": {
 "first_seen": 20744,
 "frac": 1.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ZKUSDT",
 "pct": 2.3987996176631845,
 "protocolo": "zksync-era",
@@ -759,7 +768,7 @@
 "ZKUSDT|20805": {
 "first_seen": 20775,
 "frac": 1.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ZKUSDT",
 "pct": 2.3426052127757617,
 "protocolo": "zksync-era",
@@ -786,7 +795,7 @@
 "ZORAUSDT|20787": {
 "first_seen": 20757,
 "frac": 0.7500000000000002,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ZORAUSDT",
 "pct": 2.8571428571428563,
 "protocolo": "zora-protocol",
@@ -795,7 +804,7 @@
 "ZORAUSDT|20817": {
 "first_seen": 20787,
 "frac": 0.7500000000000002,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ZORAUSDT",
 "pct": 2.7777777777777772,
 "protocolo": "zora-protocol",
@@ -813,7 +822,7 @@
 "ZROUSDT|20777": {
 "first_seen": 20747,
 "frac": 1.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ZROUSDT",
 "pct": 3.484513274336283,
 "protocolo": "layerzero",
@@ -822,7 +831,7 @@
 "ZROUSDT|20808": {
 "first_seen": 20778,
 "frac": 1.0,
-"last_seen": 20787,
+"last_seen": 20788,
 "par": "ZROUSDT",
 "pct": 3.367183324425441,
 "protocolo": "layerzero",
@@ -1531,14 +1540,23 @@
 "XRPUSDT": 0.94,
 "ZECUSDT": 776.41
 },
+"confirmado": true,
 "entrada": 20781,
 "first_seen": 20758,
 "frac": 1.0,
+"fund": -0.00017372999999999998,
+"fund_cesta": -0.000107329,
+"funding": "ok",
+"hedge": 0.10555899155795062,
 "par": "EIGENUSDT",
 "pct": 3.915495213108159,
 "protocolo": "eigencloud",
+"puro": 0.09409613899563331,
 "px_in": 0.1145,
-"status": "aberto",
+"px_out": 0.1035,
+"ret": -0.0960698689956333,
+"ret_cesta": 0.013155523562317323,
+"status": "fechado",
 "t0": 20788
 },
 "GUNUSDT|20727": {
@@ -2996,5 +3014,5 @@
 "t0": 20777
 }
 },
-"ultimo_refresh": 20787
+"ultimo_refresh": 20788
 }

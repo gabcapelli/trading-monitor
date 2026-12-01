@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 30/11 20:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 30/11 21:07 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -10,7 +10,7 @@ _Nada pendente._
 
 | Estratégia | Abertos | Fechados | Média |
 |---|---|---|---|
-| [Desbloqueio](claude/unlock-paper.md) | 4 | 44/150 | +0.98% |
+| [Desbloqueio](claude/unlock-paper.md) | 3 | 45/150 | +1.20% |
 | [Perpétuo novo](claude/novos-paper.md) | 0 | 1/100 | +64.20% |
 | [Rompimento 48h](claude/continuacao-paper.md) · encerrado em 30/10/2026 | — | 33 | -9.12% |
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 2/24 | +6.19% |
@@ -25,26 +25,24 @@ _Nada pendente._
 
 <sub>Desde o fechamento das 21h (Brasília).</sub>
 
-- Desbloqueio: recomprou GUN: puro -3.13%, com hedge -3.27%
-- Desbloqueio: recomprou ZORA: puro +5.37%, com hedge +5.24%
+- Desbloqueio: recomprou EIGEN: puro +9.41%, com hedge +10.56%
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | EIGEN | 24/11 | 0.1145 | 0.1015 | **+11.35%** | com hedge +12.15%; recompra 01/12 |
-| Desbloqueio | STO | 26/11 | 0.02243 | 0.02168 | +3.34% | com hedge +4.69%; recompra 03/12 |
-| Desbloqueio | WET | 27/11 | 0.03654 | 0.03703 | -1.34% | com hedge +0.24%; recompra 04/12 |
-| Desbloqueio | ZETA | 25/11 | 0.0259 | 0.02838 | -9.58% | com hedge -6.10%; recompra 02/12 |
+| Desbloqueio | STO | 26/11 | 0.02243 | 0.02165 | +3.48% | com hedge +5.09%; recompra 03/12 |
+| Desbloqueio | WET | 27/11 | 0.03654 | 0.03683 | -0.79% | com hedge +1.06%; recompra 04/12 |
+| Desbloqueio | ZETA | 25/11 | 0.0259 | 0.02836 | -9.50% | com hedge -5.75%; recompra 02/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
 ## Próximos eventos
 
-- 01/12 · Desbloqueio: recompra de EIGEN
 - 02/12 · Desbloqueio: recompra de ZETA
 - 03/12 · Desbloqueio: recompra de STO
 - 03/12 · Desbloqueio: venda prevista de MOVE
+- 04/12 · Desbloqueio: recompra de WET
 
 ## Outros
 
