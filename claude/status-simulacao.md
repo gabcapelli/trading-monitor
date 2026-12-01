@@ -1,20 +1,20 @@
-# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-01 10:06 BRT
+# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-01 11:06 BRT
 
 > Gerado por `monitor/fetch_and_check.py` via GitHub Actions, sem chamar a API do Claude. Registra fatos objetivos; a interpretacao qualitativa fica a seu criterio (ou cole este arquivo + o log numa conversa do Claude).
 
 **Posicoes abertas (diario, status='entrado' sem resultado ainda):** 0/2
 
-**Confirmacoes descartadas por R:R < 2 (total acumulado, CHANGELOG v4 item 8):** 767
+**Confirmacoes descartadas por R:R < 2 (total acumulado, CHANGELOG v4 item 8):** 769
 
 | Par | Tendencia 4h | Close 1h | Funding | Zona / setup candidato | Status |
 |---|---|---|---|---|---|
-| BTC/USDT | baixa | 61187.9 | 0.0086% | — | sem_zona |
-| ETH/USDT | lateral | 1715.9 | 0.0075% | — | sem_zona |
-| SOL/USDT | lateral | 73.89 | 0.0089% | — | sem_zona |
-| XRP/USDT | lateral | 0.95590 | 0.0100% | Setup B (venda) 0.95334-0.95706 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
-| DOGE/USDT | baixa | 0.05948 | -0.0023% | Setup B (venda) 0.05970-0.05998 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
-| ARB/USDT | baixa | 0.11690 | 0.0036% | Setup B (venda) 0.11597-0.11681 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
-| WLD/USDT | lateral | 0.24910 | -0.0010% | — | sem_zona |
-| SUI/USDT | lateral | 0.68200 | 0.0016% | Setup B (venda) 0.68225-0.68575 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
-| UNI/USDT | lateral | 4.9600 | 0.0045% | — | zona_expirada_setup_B |
-| LINK/USDT | lateral | 9.2790 | 0.0023% | — | sem_zona |
+| BTC/USDT | baixa | 60629.6 | 0.0094% | — | sem_zona |
+| ETH/USDT | lateral | 1703.3 | 0.0080% | — | sem_zona |
+| SOL/USDT | lateral | 73.20 | 0.0075% | Setup B (venda) 72.69-73.01 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| XRP/USDT | lateral | 0.95130 | 0.0100% | — | descartado_rr_baixo_setup_B |
+| DOGE/USDT | baixa | 0.05901 | -0.0032% | Setup B (venda) 0.05970-0.05998 (0/3 toques, 1/8 candles) | zona_mapeada_setup_B |
+| ARB/USDT | baixa | 0.11691 | 0.0062% | — | invalidado_setup_B |
+| WLD/USDT | lateral | 0.24500 | 0.0033% | Setup B (venda) 0.24598-0.24742 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| SUI/USDT | lateral | 0.67660 | 0.0038% | — | descartado_rr_baixo_setup_B |
+| UNI/USDT | lateral | 4.9300 | 0.0039% | Setup B (venda) 4.9116-4.9484 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| LINK/USDT | lateral | 9.2020 | 0.0069% | — | sem_zona |
