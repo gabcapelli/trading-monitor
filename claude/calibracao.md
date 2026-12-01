@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-01 15:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-01 16:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -10,15 +10,15 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
-| Aceitos (R:R >= 2) | 151 | 149 | 45 (30%) | +20.97R (+0.141R/sinal) |
-| Descartados por R:R baixo | 773 | 767 | 488 (64%) | -34.33R (-0.045R/sinal) |
-| TODOS | 924 | 916 | 533 (58%) | -13.37R (-0.015R/sinal) |
+| Aceitos (R:R >= 2) | 151 | 150 | 45 (30%) | +19.97R (+0.133R/sinal) |
+| Descartados por R:R baixo | 773 | 768 | 489 (64%) | -33.83R (-0.044R/sinal) |
+| TODOS | 924 | 918 | 534 (58%) | -13.87R (-0.015R/sinal) |
 
-**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=533, mediana 0.33R, maximo 0.99R, 8% acima de 0.8R.
+**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=534, mediana 0.33R, maximo 0.99R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
-**MFE dos erros** (quanto o preco foi A FAVOR antes de bater stop) — n=383, mediana 0.37R, 19% chegaram a 1R a favor.
+**MFE dos erros** (quanto o preco foi A FAVOR antes de bater stop) — n=384, mediana 0.37R, 19% chegaram a 1R a favor.
 
 > Le-se assim: se muitos erros chegaram perto de 1R antes de virar, o problema esta no ALVO/saida, nao na entrada. Se a mediana for baixa, o problema esta na entrada e mexer no alvo nao resolve.
 
@@ -26,7 +26,7 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| UNI/USDT | B | venda | nao | proximo | 0.50 | 0.50 | aberto | 0.564 | 0.081 | — | 2026-12-01 14:06 |
+| UNI/USDT | B | venda | nao | proximo | 0.50 | 0.50 | +0.50 | 0.95 | 0.499 | 2 | 2026-12-01 14:06 |
 | XRP/USDT | B | compra | nao | proximo | 0.69 | 0.10 | +0.10 | 0.569 | 0.265 | 1 | 2026-12-01 13:06 |
 | XRP/USDT | B | venda | nao | proximo | 0.46 | 0.46 | +0.46 | 0.992 | 1.26 | 1 | 2026-12-01 11:06 |
 | SUI/USDT | B | venda | nao | proximo | 0.39 | 0.39 | +0.39 | 0.681 | 1.134 | 1 | 2026-12-01 11:06 |
@@ -40,7 +40,7 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | LINK/USDT | B | venda | sim | proximo | 7.77 | 2.29 | -1.00 | 1.247 | 1.039 | 4 | 2026-12-01 03:06 |
 | SOL/USDT | B | venda | sim | proximo | 6.40 | 4.36 | -1.00 | 1.428 | 1.158 | 8 | 2026-12-01 02:06 |
 | DOGE/USDT | B | venda | sim | proximo | 4.78 | 4.37 | aberto | 0.185 | 2.675 | — | 2026-12-01 02:06 |
-| SUI/USDT | B | venda | sim | proximo | 6.85 | 2.61 | aberto | 0.786 | 2.449 | — | 2026-12-01 02:06 |
+| SUI/USDT | B | venda | sim | proximo | 6.85 | 2.61 | -1.00 | 1.535 | 2.449 | 14 | 2026-12-01 02:06 |
 | SUI/USDT | B | venda | nao | proximo | 4.10 | 0.19 | +0.19 | 0.281 | 0.58 | 1 | 2026-11-30 22:06 |
 | WLD/USDT | B | venda | nao | proximo | 2.20 | 0.61 | +0.61 | 0.22 | 1.486 | 1 | 2026-11-30 16:06 |
 | SOL/USDT | B | venda | nao | proximo | 1.04 | 0.14 | +0.14 | 0.802 | 0.344 | 1 | 2026-11-30 11:06 |
