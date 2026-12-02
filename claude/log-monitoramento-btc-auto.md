@@ -4,16 +4,6 @@
 
 | Data/Hora (BRT) | Par | Close 1h | High/Low 1h | Close 4h | Swing 1h ref | ATR 1h | Funding | Zona ativa | Status checklist |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 07:06 | BTC-USDT-SWAP | 59240.1 | 59530.3/59211.6 | 59662.5 | sup 58727.0 (ha 10 candles) | 579.76 | 0.0053% | — | sem_zona |
-| 2026-11-30 07:06 | ETH-USDT-SWAP | 1648.3 | 1657.9/1647.4 | 1663.4 | — | 18.50 | 0.0021% | B/compra@1647.1 (1t/0c) | zona_mapeada_setup_B |
-| 2026-11-30 07:06 | SOL-USDT-SWAP | 71.20 | 71.65/71.18 | 71.71 | sup 69.70 (ha 10 candles) | 0.80071 | 0.0066% | — | descartado_rr_baixo_setup_B |
-| 2026-11-30 07:06 | XRP-USDT-SWAP | 0.93380 | 0.94060/0.93310 | 0.94340 | sup 0.92070 (ha 10 candles) | 0.00996 | 0.0045% | B/compra@0.95390 (0t/3c) | zona_mapeada_setup_B |
-| 2026-11-30 07:06 | DOGE-USDT-SWAP | 0.05770 | 0.05781/0.05734 | 0.05793 | sup 0.05612 (ha 10 candles) | 0.00064 | 0.0100% | — | sem_zona |
-| 2026-11-30 07:06 | ARB-USDT-SWAP | 0.10765 | 0.10873/0.10753 | 0.10925 | — | 0.00152 | -0.0096% | — | sem_zona |
-| 2026-11-30 07:06 | WLD-USDT-SWAP | 0.24100 | 0.24240/0.24060 | 0.24250 | sup 0.24030 (ha 3 candles) | 0.00343 | -0.0217% | — | descartado_rr_baixo_setup_B |
-| 2026-11-30 07:06 | SUI-USDT-SWAP | 0.65180 | 0.65650/0.65150 | 0.65750 | sup 0.64050 (ha 10 candles) | 0.00789 | 0.0100% | B/venda@0.65460 (0t/0c) | zona_mapeada_setup_B |
-| 2026-11-30 07:06 | UNI-USDT-SWAP | 4.6110 | 4.6500/4.6070 | 4.6670 | sup 4.5110 (ha 10 candles) | 0.07114 | 0.0100% | — | sem_zona |
-| 2026-11-30 07:06 | LINK-USDT-SWAP | 9.0000 | 9.0670/8.9960 | 9.0990 | sup 8.9550 (ha 10 candles) | 0.10700 | 0.0048% | — | sem_zona |
 | 2026-11-30 08:06 | BTC-USDT-SWAP | 59665.0 | 59721.3/59220.7 | 59662.5 | sup 58727.0 (ha 11 candles) | 589.16 | 0.0051% | — | sem_zona |
 | 2026-11-30 08:06 | ETH-USDT-SWAP | 1664.8 | 1666.9/1646.5 | 1663.4 | — | 19.28 | 0.0024% | — | descartado_rr_baixo_setup_B |
 | 2026-11-30 08:06 | SOL-USDT-SWAP | 71.72 | 71.83/71.13 | 71.71 | sup 69.70 (ha 11 candles) | 0.81214 | 0.0073% | B/venda@71.90 (0t/0c) | zona_mapeada_setup_B |
@@ -484,3 +474,13 @@
 | 2026-12-02 06:06 | SUI-USDT-SWAP | 0.67380 | 0.68120/0.67100 | 0.67120 | res 0.67280 (ha 4 candles) | 0.00615 | -0.0029% | A/compra@0.67280 (0t/0c) | zona_mapeada_setup_A |
 | 2026-12-02 06:06 | UNI-USDT-SWAP | 4.8500 | 4.9060/4.8140 | 4.8160 | res 4.8520 (ha 4 candles) | 0.05379 | 0.0029% | — | sem_zona |
 | 2026-12-02 06:06 | LINK-USDT-SWAP | 8.9690 | 9.0340/8.9260 | 8.9270 | res 9.4120 (ha 23 candles) | 0.07621 | -0.0037% | B/compra@8.9610 (0t/0c) | zona_mapeada_setup_B |
+| 2026-12-02 07:06 | BTC-USDT-SWAP | 59686.0 | 60063.3/59615.4 | 60157.1 | — | 451.05 | 0.0067% | B/compra@59886.8 (0t/0c) | zona_mapeada_setup_B |
+| 2026-12-02 07:06 | ETH-USDT-SWAP | 1667.6 | 1679.3/1664.0 | 1676.4 | res 1726.4 (ha 21 candles) | 14.03 | 0.0046% | B/compra@1666.7 (0t/0c) | zona_mapeada_setup_B |
+| 2026-12-02 07:06 | SOL-USDT-SWAP | 72.34 | 72.90/72.18 | 72.76 | res 72.93 (ha 5 candles) | 0.60500 | 0.0045% | B/compra@72.16 (0t/0c) | zona_mapeada_setup_B |
+| 2026-12-02 07:06 | XRP-USDT-SWAP | 0.93990 | 0.94710/0.93770 | 0.94570 | res 0.95070 (ha 5 candles) | 0.00680 | 0.0041% | B/compra@0.94130 (1t/0c) | zona_mapeada_setup_B |
+| 2026-12-02 07:06 | DOGE-USDT-SWAP | 0.05907 | 0.05964/0.05895 | 0.05946 | — | 0.00053 | 0.0063% | B/venda@0.05984 (0t/1c) | zona_mapeada_setup_B |
+| 2026-12-02 07:06 | ARB-USDT-SWAP | 0.11711 | 0.11803/0.11682 | 0.11614 | — | 0.00133 | 0.0100% | — | descartado_rr_baixo_setup_B |
+| 2026-12-02 07:06 | WLD-USDT-SWAP | 0.24070 | 0.24320/0.23970 | 0.24150 | res 0.24390 (ha 5 candles) | 0.00267 | -0.0398% | — | sem_zona |
+| 2026-12-02 07:06 | SUI-USDT-SWAP | 0.66780 | 0.67480/0.66640 | 0.67120 | res 0.67280 (ha 5 candles) | 0.00621 | -0.0012% | — | invalidado_setup_A |
+| 2026-12-02 07:06 | UNI-USDT-SWAP | 4.8190 | 4.8500/4.8000 | 4.8160 | res 4.8520 (ha 5 candles) | 0.05429 | 0.0051% | — | sem_zona |
+| 2026-12-02 07:06 | LINK-USDT-SWAP | 8.9210 | 8.9700/8.9020 | 8.9270 | res 9.4120 (ha 24 candles) | 0.07700 | -0.0033% | — | invalidado_setup_B |
