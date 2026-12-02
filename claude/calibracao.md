@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-01 21:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-01 22:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -11,8 +11,8 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
 | Aceitos (R:R >= 2) | 151 | 150 | 45 (30%) | +19.97R (+0.133R/sinal) |
-| Descartados por R:R baixo | 776 | 769 | 490 (64%) | -33.74R (-0.044R/sinal) |
-| TODOS | 927 | 919 | 535 (58%) | -13.78R (-0.015R/sinal) |
+| Descartados por R:R baixo | 778 | 769 | 490 (64%) | -33.74R (-0.044R/sinal) |
+| TODOS | 929 | 919 | 535 (58%) | -13.78R (-0.015R/sinal) |
 
 **MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=535, mediana 0.33R, maximo 0.99R, 9% acima de 0.8R.
 
@@ -26,8 +26,10 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| SOL/USDT | B | venda | nao | proximo | 2.77 | 1.49 | aberto | 0.35 | 0.072 | — | 2026-12-01 20:06 |
-| ARB/USDT | B | venda | nao | proximo | 0.56 | 0.22 | aberto | 0.36 | 0.164 | — | 2026-12-01 20:06 |
+| ETH/USDT | B | compra | nao | proximo | 6.63 | 0.36 | aberto | — | — | — | 2026-12-01 22:06 |
+| SOL/USDT | B | compra | nao | proximo | 3.87 | 0.79 | aberto | — | — | — | 2026-12-01 22:06 |
+| SOL/USDT | B | venda | nao | proximo | 2.77 | 1.49 | aberto | 0.35 | 0.217 | — | 2026-12-01 20:06 |
+| ARB/USDT | B | venda | nao | proximo | 0.56 | 0.22 | aberto | 0.36 | 0.196 | — | 2026-12-01 20:06 |
 | LINK/USDT | B | compra | nao | proximo | 6.26 | 0.09 | +0.09 | 0.838 | 0.265 | 1 | 2026-12-01 17:06 |
 | UNI/USDT | B | venda | nao | proximo | 0.50 | 0.50 | +0.50 | 0.95 | 0.499 | 2 | 2026-12-01 14:06 |
 | XRP/USDT | B | compra | nao | proximo | 0.69 | 0.10 | +0.10 | 0.569 | 0.265 | 1 | 2026-12-01 13:06 |
@@ -49,5 +51,3 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | SOL/USDT | B | venda | nao | proximo | 1.04 | 0.14 | +0.14 | 0.802 | 0.344 | 1 | 2026-11-30 11:06 |
 | SOL/USDT | B | venda | nao | proximo | 1.55 | 0.23 | +0.23 | 0.932 | 0.387 | 1 | 2026-11-30 09:06 |
 | ETH/USDT | B | compra | nao | proximo | 1.28 | 0.16 | -1.00 | 1.228 | 0.271 | 2 | 2026-11-30 08:06 |
-| SOL/USDT | B | venda | nao | proximo | 2.83 | 0.77 | -1.00 | 1.189 | 0.132 | 1 | 2026-11-30 07:06 |
-| WLD/USDT | B | venda | nao | proximo | 0.40 | 0.40 | -1.00 | 2.123 | 0.344 | 1 | 2026-11-30 07:06 |

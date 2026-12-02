@@ -41,8 +41,8 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | RESOLV | 2026-12-28 | 3.2% | 100% | 2026-12-21 |
 | ZORA | 2026-12-30 | 2.8% | 75% | 2026-12-23 |
 | GUN | 2026-12-31 | 5.8% | 77% | 2026-12-24 |
-| MAV | 2027-01-01 | 4.0% | 84% | 2026-12-25 |
 | EIGEN | 2027-01-01 | 3.8% | 100% | 2026-12-25 |
+| MAV | 2027-01-01 | 4.0% | 84% | 2026-12-25 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 
