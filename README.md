@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 02/12 20:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 02/12 21:07 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -10,7 +10,7 @@ _Nada pendente._
 
 | Estratégia | Abertos | Fechados | Média |
 |---|---|---|---|
-| [Desbloqueio](claude/unlock-paper.md) | 2 | 46/150 | +1.07% |
+| [Desbloqueio](claude/unlock-paper.md) | 2 | 47/150 | +1.05% |
 | [Perpétuo novo](claude/novos-paper.md) | 0 | 1/100 | +64.20% |
 | [Rompimento 48h](claude/continuacao-paper.md) · encerrado em 30/10/2026 | — | 33 | -9.12% |
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 2/24 | +6.19% |
@@ -25,23 +25,24 @@ _Nada pendente._
 
 <sub>Desde o fechamento das 21h (Brasília).</sub>
 
-- Desbloqueio: recomprou ZETA: puro -8.04%, com hedge -4.78%
+- Desbloqueio: vendeu MOVE a 0.004416 (desbloqueio 10/12)
+- Desbloqueio: recomprou STO: puro +1.00%, com hedge +0.28%
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | STO | 26/11 | 0.02243 | 0.02226 | +0.76% | com hedge +1.06%; recompra 03/12 |
-| Desbloqueio | WET | 27/11 | 0.03654 | 0.03634 | +0.55% | com hedge +1.05%; recompra 04/12 |
+| Desbloqueio | WET | 27/11 | 0.03654 | 0.03629 | +0.68% | com hedge +0.42%; recompra 04/12 |
+| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.004399 | +0.38% | com hedge +0.45%; recompra 10/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
 ## Próximos eventos
 
-- 03/12 · Desbloqueio: recompra de STO
-- 03/12 · Desbloqueio: venda prevista de MOVE
 - 04/12 · Desbloqueio: recompra de WET
 - 04/12 · Sábado: entrada da cesta (21h)
+- 05/12 · Desbloqueio: venda prevista de BB, PUMP
+- 10/12 · Desbloqueio: recompra de MOVE
 
 ## Outros
 
