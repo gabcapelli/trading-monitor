@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 03/12 12:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 03/12 13:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -32,8 +32,8 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | WET | 27/11 | 0.03654 | 0.03565 | +2.44% | com hedge -0.35%; recompra 04/12 |
-| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.004346 | +1.59% | com hedge -1.01%; recompra 10/12 |
+| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.004405 | +0.25% | com hedge +0.75%; recompra 10/12 |
+| Desbloqueio | WET | 27/11 | 0.03654 | 0.03675 | -0.57% | com hedge -0.22%; recompra 04/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
