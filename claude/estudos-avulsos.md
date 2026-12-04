@@ -1952,3 +1952,9 @@ liq +2.8% IC95 [−0.2, +5.5]; excesso +2.1% [−0.3, +4.4]. **O controle sem co
 `monitor/replay_funding_frequencia.py`. 43 anúncios "Settlement Frequency" do catálogo 49 (sem os de volta ao normal), 39 trades em 37 anúncios; em 36 o funding era negativo (vendidos lotados) → compra. 3 dias, custo 0.18% + funding.
 
 liq +14.9% IC95 [−4.0, +44.7], **mediana −0.7%**; excesso +1.6% [−15.1, +27.6], **mediana −10.5%**. A média vem de um trade de +475% e do funding recebido pelo comprado; o preço em si não reverte. 2023 −10.0% (IC < 0), 2025 +29.3% (IC cruza zero). Placebo −30d +2.5%. Amostra pequena e dominada por cauda.
+
+## Estudo 96 (04/12/2026) — vender depois de pico de visitas na Wikipedia — NÃO PASSA
+
+`monitor/replay_wikipedia.py` (pré-registro no docstring). Dado novo: visitas diárias dos artigos em inglês (API de pageviews, agent=user). Universo: perpétuos do top 50 do dia com artigo próprio, **74 de 489** (a Wikipedia apagou a maioria dos artigos de altcoin; mapa feito à mão antes de ver as visitas). Sinal: visitas ≥ 3× a mediana de 30 dias (mediana ≥ 100). Venda em d+1 12:00 UTC, 5 dias, custo 0.18% + funding. Controle: placebo do mesmo símbolo com retorno do dia parecido e sem pico.
+
+n=216: liq **−3.5%** IC [−7.6, +0.3], mediana +0.6%; excesso −0.4% [−4.7, +3.6]. Metades −5.1% / −1.9%. O pico de visitas vem com +8.6% de alta no dia, e o preço **continua subindo** em média (squeezes de até −180%). Majors −4.5%, resto −2.1%. Único recorte positivo: razão ≥ 10× (+8.8%, n=20), escolhido depois de ver o dado — não levar ao papel. Atenção do varejo na Wikipedia não prevê reversão em cripto.
