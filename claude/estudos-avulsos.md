@@ -1988,3 +1988,9 @@ liq **−2.8%** IC95 [−35, +22]; excesso −4.1% [−36, +21]. Mediana +18.5%,
 `monitor/replay_hacks.py` (pré-registro no docstring). Dado novo: api.llama.fi/hacks (1.388 hacks, data só por dia) → token pelo defillamaId → perpétuo da Binance. Venda em d+1 00:00 UTC, 7 dias, custo 0.18% + funding; excesso sobre vender BTC.
 
 Principal (≥ US$ 10 mi): n=16, liq **−12.0%** IC [−48.5, +11.0], mediana +3.9%, acerto 11/16; pior H (Humanity) −252%. Descritivo (≥ US$ 1 mi): n=44, liq −3.2% IC [−17.7, +6.3]. **A queda acontece no dia do hack (−16.5% em média antes da entrada)**; depois sobra pouco e há repique/squeeze. Mesmo achado dos anúncios (38, 41): notícia pública é precificada no mesmo dia. Amostra pequena: poucos protocolos hackeados têm perpétuo na Binance.
+
+## Estudo 103 (04/12/2026) — a hora antes da cobrança do funding extremo — NÃO PASSA
+
+`monitor/replay_funding_hora.py` (pré-registro no docstring). Top 50 do dia, 2020-01 a 2026-09, funding com |taxa| ≥ 0.05%: operar contra o lado lotado de T−1h a T. Custo 0.18%.
+
+n=52.338: bruto **+0.015%** IC [−0.034, +0.066], líquido −0.165% (IC < 0); excesso sobre cobranças calmas +0.074% [−0.007, +0.153]. Metades negativas. O efeito existe só em taxas ≥ 0.3% (bruto +0.41% [+0.15, +0.68], n=5.513), recorte visto depois — se for testado, só em dado futuro (out/2026 em diante). Descritivo: na hora seguinte à cobrança o preço volta a favor do lado lotado (−0.20% para quem segue vendido), ou seja, há saída antes e volta depois, mas o vaivém (~0.2%) é do tamanho do custo.
