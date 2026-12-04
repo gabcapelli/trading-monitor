@@ -4,16 +4,6 @@
 
 | Data/Hora (BRT) | Par | Close 1h | High/Low 1h | Close 4h | Swing 1h ref | ATR 1h | Funding | Zona ativa | Status checklist |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-02 20:06 | BTC-USDT-SWAP | 59173.5 | 59414.4/59125.5 | 59772.6 | — | 420.43 | 0.0037% | B/compra@58903.8 (0t/1c) | zona_mapeada_setup_B |
-| 2026-12-02 20:06 | ETH-USDT-SWAP | 1657.3 | 1664.1/1656.6 | 1677.0 | res 1686.7 (ha 10 candles) | 13.91 | 0.0040% | B/compra@1647.1 (0t/0c) | zona_mapeada_setup_B |
-| 2026-12-02 20:06 | SOL-USDT-SWAP | 71.32 | 71.76/71.28 | 72.71 | res 72.89 (ha 6 candles) | 0.63214 | 0.0063% | B/compra@71.00 (0t/0c) | zona_mapeada_setup_B |
-| 2026-12-02 20:06 | XRP-USDT-SWAP | 0.93320 | 0.93570/0.93170 | 0.94050 | res 0.95720 (ha 14 candles) | 0.00709 | 0.0025% | B/compra@0.94500 (0t/3c) | zona_mapeada_setup_B |
-| 2026-12-02 20:06 | DOGE-USDT-SWAP | 0.05822 | 0.05847/0.05816 | 0.05889 | res 0.05950 (ha 9 candles) | 0.00051 | 0.0100% | — | sem_zona |
-| 2026-12-02 20:06 | ARB-USDT-SWAP | 0.11745 | 0.11784/0.11701 | 0.11857 | res 0.11984 (ha 6 candles) | 0.00165 | 0.0096% | — | sem_zona |
-| 2026-12-02 20:06 | WLD-USDT-SWAP | 0.24130 | 0.24290/0.24080 | 0.24280 | res 0.24600 (ha 8 candles) | 0.00345 | -0.0207% | — | sem_zona |
-| 2026-12-02 20:06 | SUI-USDT-SWAP | 0.66710 | 0.67100/0.66700 | 0.67080 | res 0.67780 (ha 8 candles) | 0.00711 | 0.0060% | — | sem_zona |
-| 2026-12-02 20:06 | UNI-USDT-SWAP | 4.7990 | 4.8390/4.7880 | 4.8740 | res 4.9520 (ha 9 candles) | 0.06457 | 0.0024% | — | sem_zona |
-| 2026-12-02 20:06 | LINK-USDT-SWAP | 8.9020 | 8.9500/8.9000 | 9.0060 | — | 0.07521 | 0.0053% | B/compra@8.9860 (0t/2c) | zona_mapeada_setup_B |
 | 2026-12-02 21:06 | BTC-USDT-SWAP | 58904.3 | 59211.6/58750.0 | 58904.3 | sup 59181.0 (ha 8 candles) | 421.41 | 0.0025% | B/compra@58903.8 (1t/0c) | zona_mapeada_setup_B |
 | 2026-12-02 21:06 | ETH-USDT-SWAP | 1646.3 | 1657.7/1636.0 | 1646.3 | — | 14.36 | 0.0029% | B/compra@1647.1 (1t/0c) | zona_mapeada_setup_B |
 | 2026-12-02 21:06 | SOL-USDT-SWAP | 70.50 | 71.35/70.33 | 70.50 | res 72.86 (ha 3 candles) | 0.65357 | 0.0030% | — | invalidado_setup_B |
@@ -484,3 +474,13 @@
 | 2026-12-04 19:06 | SUI-USDT-SWAP | 0.60480 | 0.61780/0.60140 | 0.60870 | sup 0.62480 (ha 13 candles) | 0.01398 | -0.0129% | — | sem_zona |
 | 2026-12-04 19:06 | UNI-USDT-SWAP | 4.0530 | 4.1320/4.0230 | 4.0860 | sup 4.1600 (ha 13 candles) | 0.09714 | -0.0057% | — | sem_zona |
 | 2026-12-04 19:06 | LINK-USDT-SWAP | 8.0380 | 8.2030/8.0040 | 8.2300 | — | 0.14214 | 0.0030% | B/compra@7.9650 (0t/0c) | zona_mapeada_setup_B |
+| 2026-12-04 20:06 | BTC-USDT-SWAP | 45984.4 | 48773.3/44500.3 | 48761.4 | sup 50068.0 (ha 14 candles) | 1342.4 | 0.0059% | A/venda@50068.0 (0t/4c) | zona_mapeada_setup_A |
+| 2026-12-04 20:06 | ETH-USDT-SWAP | 1406.8 | 1515.2/1344.2 | 1548.1 | sup 1533.5 (ha 15 candles) | 38.40 | 0.0008% | A/venda@1533.5 (0t/1c) | zona_mapeada_setup_A |
+| 2026-12-04 20:06 | SOL-USDT-SWAP | 56.47 | 61.13/52.54 | 62.10 | sup 66.06 (ha 14 candles) | 1.8907 | 0.0030% | A/venda@66.06 (0t/0c) | zona_mapeada_setup_A |
+| 2026-12-04 20:06 | XRP-USDT-SWAP | 0.72700 | 0.77890/0.69560 | 0.77470 | res 0.83420 (ha 9 candles) | 0.02123 | -0.0027% | — | sem_zona |
+| 2026-12-04 20:06 | DOGE-USDT-SWAP | 0.04737 | 0.05291/0.04326 | 0.05405 | sup 0.05463 (ha 14 candles) | 0.00166 | 0.0074% | — | zona_expirada_setup_B |
+| 2026-12-04 20:06 | ARB-USDT-SWAP | 0.10864 | 0.12061/0.10430 | 0.12187 | — | 0.00445 | 0.0079% | — | descartado_rr_baixo_setup_B |
+| 2026-12-04 20:06 | WLD-USDT-SWAP | 0.19070 | 0.21400/0.18060 | 0.21670 | sup 0.22370 (ha 12 candles) | 0.00708 | -0.0506% | A/venda@0.22370 (1t/6c) | zona_mapeada_setup_A |
+| 2026-12-04 20:06 | SUI-USDT-SWAP | 0.54890 | 0.60790/0.51770 | 0.60870 | sup 0.62480 (ha 14 candles) | 0.01936 | -0.0142% | — | sem_zona |
+| 2026-12-04 20:06 | UNI-USDT-SWAP | 3.6620 | 4.0660/3.4830 | 4.0860 | sup 4.1600 (ha 14 candles) | 0.13050 | -0.0040% | — | sem_zona |
+| 2026-12-04 20:06 | LINK-USDT-SWAP | 7.4580 | 8.0940/7.1390 | 8.2300 | — | 0.19929 | 0.0004% | — | invalidado_setup_B |
