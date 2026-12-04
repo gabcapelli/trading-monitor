@@ -2019,6 +2019,3 @@ n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; 
 
 **Veredito: NÃO PASSA nos dois.** O centro bruto é ±0,1%, abaixo do custo, e o sinal muda de lado entre F e C sem que nenhum se sustente: o perpétuo não devolve nem prolonga o movimento do fim de semana nas 2 primeiras horas de bolsa. Limitações: só 43 fins de semana (IC largo, ±0,45%), correlacionados entre símbolos (o bootstrap por fim de semana já trata isso), e o custo de 0,18% pode ser alto para ações (spread real desconhecido). Não variar limiar, janela ou horário sobre estes dados.
 
-## Estudo 104 — funding extremo (≥ 0,3%), teste fora da amostra (PRÉ-REGISTRADO 04/12/2026, não rodado)
-
-Regra nascida do recorte do estudo 103 (bruto +0,41%, IC > 0, n=5.513, escolhido depois de ver o dado). Fixada em `monitor/replay_funding_extremo.py`: |taxa| ≥ 0,3%, entra em T−1h contra o lado lotado, sai em T, custo 0,18%, top 50 por volume. Só vale para cobranças a partir de 01/10/2026. **Não rodar antes de 01/04/2027**; se n < 100, esperar mais sem olhar. Critério de sempre (líquido e excesso com IC > 0, metades positivas). Sem recortes novos.
