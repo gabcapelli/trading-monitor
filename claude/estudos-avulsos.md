@@ -1976,3 +1976,9 @@ Não rodado. Busca por "vote" nos catálogos 48, 49, 93, 128 e 161 (`cache_anunc
 Varredura `../exchange-inflows/insiders.py` (BigQuery, 717 GB da cota de dez/2026): ERC-20 dos perpétuos (mapa do estudo 49); insider = recebeu da emissão ou ≥ 0.5% da emissão de quem recebeu, nos primeiros 180 dias; corretora = as ~5 mil carteiras do 49. Regra em `monitor/replay_insiders.py` (pré-registro no docstring): depósito de insiders ≥ 0.1% da emissão no dia → vender o perpétuo em d+1 00:00 UTC por 7 dias, custo 0.18% + funding; placebo do mesmo símbolo em dias sem depósito.
 
 n=537 (68 tokens): liq **+0.67%** IC [−1.24, +2.49], mediana +1.5%, acerto 55%; excesso +1.25% [−1.14, +3.61] (n=369 com placebo). Metades −0.92% / +2.26%. Anos alternam sinal (2024 −4.3%, 2025 +5.4%). Faixa de 0.5–2% da emissão: +5.65% IC [+1.4, +9.9], n=78 — recorte escolhido depois de ver, não leva ao papel; a faixa maior (≥ 2%, n=32) não confirma. Sinal fraco na mesma direção do Desbloqueio, abaixo do custo de ruído.
+
+## Estudo 101 (04/12/2026) — vender o perpétuo em pré-mercado da Binance — NÃO PASSA
+
+`monitor/replay_premarket.py` (pré-registro no docstring). 29 lançamentos de "Perpetual Contract Pre-Market Trading" (abr/2025–out/2026, `cache_anuncios/premarket.json`). Venda 1h depois do primeiro candle, 7 dias, custo 0.18% + funding; excesso sobre vender o BTC. (Corrigido antes da leitura final: o filtro pegava candles do contrato antigo de mesmo nome em LIT/PUMP.)
+
+liq **−2.8%** IC95 [−35, +22]; excesso −4.1% [−36, +21]. Mediana +18.5%, acerto 20/29: o trade típico ganha bem, mas 4 squeezes (0G −227%, CHIP −228%, BABY −140%, NEWT −72%) apagam tudo. Mesmo filme dos estudos 28, 30, 37 e 89: vender token novo tem mediana boa e cauda que destrói a média. Sem stop testado (seria escolha depois de ver). Não muda o papel do 91.
