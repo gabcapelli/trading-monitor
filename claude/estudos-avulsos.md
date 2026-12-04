@@ -1962,3 +1962,7 @@ n=216: liq **−3.5%** IC [−7.6, +0.3], mediana +0.6%; excesso −0.4% [−4.7
 ## Estudo 97 (04/12/2026) — vender o perpétuo quando a Binance Alpha remove o token — SEM AMOSTRA
 
 Anúncios "Binance Alpha Will Remove" do catálogo 161 (`cache_anuncios/alpha_remocao.json`): **10 anúncios, 140 tokens, só desde dez/2025**. Só 15 tinham perpétuo USDT-M na Binance, e em 12 deles o contrato já tinha sido retirado antes (candles parados no preço de liquidação). Sobram 3 trades vivos (G +12.7%, SLX +12.2%, PTB −0.0% após já cair −47% nas 24h anteriores), vendidos 60 min depois e segurados 7 dias. A Alpha remove tokens que já morreram nos outros mercados; o perpétuo sai antes. Não há amostra nem para descritivo; não refazer.
+
+## Estudo 98 (04/12/2026) — efeito índice (Bitwise 10, Grayscale GDLC, CoinDesk 20) — DESCARTADO NA VIABILIDADE
+
+Não rodado. Os fundos que seguem índices cripto são pequenos: Bitwise 10 ~US$ 530 mi (78% BTC), GDLC parecido, produtos do CD20 menores. Um token que entra recebe 1–2% de peso, ou US$ 5–10 mi de compra forçada, menos de 1% do volume de um dia do perpétuo. Cada índice troca 0–2 tokens por trimestre (~30–40 eventos desde 2021, quase só majors). Sem fluxo relevante, não há mecanismo.
