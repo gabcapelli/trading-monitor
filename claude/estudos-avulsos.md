@@ -2010,3 +2010,11 @@ n=106 (22 símbolos): bruto **−0,004%** IC [−1,36, +1,12]; líquido −0,18%
 n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; excesso sobre o placebo **−0,30%** [−0,69, +0,07]; prêmio médio 2,41% do spot. Metades +0,24% / −0,28%. CPI −0,01% (n=65), payroll +0,20% (n=65), FOMC −0,37% (n=44; excesso −0,65% [−1,36, −0,00]). Saída em 4h (descritivo): −0,37% [−0,49, −0,25]. Cinco piores: −13,8%, −9,8%, −8,8%, −7,2%, −7,1%.
 
 **Veredito: NÃO PASSA.** O prêmio de 2,4% é consumido pelo movimento realizado e o evento pior que um dia comum (excesso negativo, nunca positivo). Ressalva: o preço é sintético (DVOL de 30 dias, sem a curva a termo nem o spread real), então o nível absoluto é incerto. Não variar vencimento, antecedência nem tipo de evento sobre estes dados.
+
+## Estudo 106 (04/12/2026) — o fim de semana nos perpétuos de ação/ETF da Binance — NÃO PASSA
+
+`monitor/replay_fimdesemana_acoes.py` (pré-registro no docstring, commit `29c2468`, antes de baixar qualquer candle desses símbolos) · log `claude/fimdesemana_acoes.log`. Dado novo: perpétuos de ação/ETF existem na Binance desde 2026. W = movimento do perpétuo da sexta 16:00 NY à segunda 09:00 NY; com |W| ≥ 1% opera 2h (segunda 09:00–11:00 NY), contra (F) ou a favor (C), custo 0,18%, placebo de terça a quinta no mesmo horário, bootstrap por fim de semana, IC97,5% (Bonferroni 2). Universo de 30 tickers americanos fixado pelo nome.
+
+519 observações em 43 fins de semana: F bruto −0,11%, líquido −0,29% [−0,73, +0,17]; C bruto +0,11%, líquido −0,07% [−0,53, +0,37]; excessos −0,29% e −0,07%, ambos cruzando zero. Metades de F negativas (−0,06/−0,51); C inconsistente (−0,30/+0,15). Metais e energia (descritivo, 49 fins de semana): F líquido −0,36% com IC < 0; C ≈ 0.
+
+**Veredito: NÃO PASSA nos dois.** O centro bruto é ±0,1%, abaixo do custo, e o sinal muda de lado entre F e C sem que nenhum se sustente: o perpétuo não devolve nem prolonga o movimento do fim de semana nas 2 primeiras horas de bolsa. Limitações: só 43 fins de semana (IC largo, ±0,45%), correlacionados entre símbolos (o bootstrap por fim de semana já trata isso), e o custo de 0,18% pode ser alto para ações (spread real desconhecido). Não variar limiar, janela ou horário sobre estes dados.

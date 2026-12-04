@@ -1,0 +1,23 @@
+ESTUDO 106 -- fim de semana em perpetuos de acao/ETF
+
+ACOES/ETF (decide): 519 fins de semana-simbolo com |W| >= 1.0%
+  F: bruto -0.111%  IC97.5 [-0.548, +0.354]  n=519 (43 fins de semana)
+     liquido -0.291%  IC97.5 [-0.728, +0.174]  n=519 (43 fins de semana)
+     excesso -0.286%  IC97.5 [-0.725, +0.192]  n=519 (43 fins de semana)
+     metades -0.058 / -0.506
+     DECISAO F: NAO PASSA
+  C: bruto +0.111%  IC97.5 [-0.354, +0.548]  n=519 (43 fins de semana)
+     liquido -0.069%  IC97.5 [-0.534, +0.368]  n=519 (43 fins de semana)
+     excesso -0.074%  IC97.5 [-0.553, +0.365]  n=519 (43 fins de semana)
+     metades -0.302 / +0.146
+     DECISAO C: NAO PASSA
+
+METAIS/ENERGIA (descritivo): 188 fins de semana-simbolo com |W| >= 1.0%
+  F: bruto -0.175%  IC97.5 [-0.406, +0.059]  n=188 (49 fins de semana)
+     liquido -0.355%  IC97.5 [-0.586, -0.121]  n=188 (49 fins de semana)
+     excesso -0.379%  IC97.5 [-0.598, -0.161]  n=188 (49 fins de semana)
+     metades -0.342 / -0.366
+  C: bruto +0.175%  IC97.5 [-0.061, +0.405]  n=188 (49 fins de semana)
+     liquido -0.005%  IC97.5 [-0.241, +0.225]  n=188 (49 fins de semana)
+     excesso +0.019%  IC97.5 [-0.199, +0.238]  n=188 (49 fins de semana)
+     metades -0.018 / +0.006
