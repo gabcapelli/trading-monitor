@@ -2002,3 +2002,11 @@ n=52.338: bruto **+0.015%** IC [−0.034, +0.066], líquido −0.165% (IC < 0); 
 n=106 (22 símbolos): bruto **−0,004%** IC [−1,36, +1,12]; líquido −0,18% [−1,54, +0,94]; excesso −0,02% [−1,34, +1,11]. Líquido +0,62% em outubro (n=58) e −1,15% em novembro (n=48). Compra +0,41% (n=92), venda −2,71% (n=14). Taxa ≥ 0,5%: +0,78% [−0,31, +1,79], n=53 (descritivo). Na hora seguinte, o mesmo lado perde −1,90% [−2,54, −1,10].
 
 **Veredito: NÃO PASSA.** O bruto de +0,41% do 103 não se repete (centro em zero). Poder baixo (n=106, IC de ±1,2%), mas o centro nem aponta na direção. Concentração: BTW tem 40 dos 106 eventos, IRYS e ONE 13 cada. Suposição registrada: o filtro de perpétuos de ação/commodity não foi aplicado (a API da Binance é bloqueada no ambiente de nuvem); SKHYNIX, KORU e SNXX aparecem com 3 eventos cada. **Encerra a família "funding na hora da cobrança"**: não variar limiar, hora ou horizonte.
+
+## Estudo 105 (04/12/2026) — vender o straddle de BTC de 24h antes de CPI, payroll e FOMC — NÃO PASSA
+
+`monitor/replay_straddle_macro.py` (pré-registro no docstring, commit `856cf9e`, antes de qualquer dado) · log `claude/straddle_macro.log`. Rodado no computador do Gabriel (a Deribit é bloqueada na nuvem). Straddle no dinheiro de 24h, preço sintético por Black-Scholes com DVOL horário − 2 pontos, entrada 60 min antes do evento, taxa 0,045%, placebo nos mesmos horários de dias úteis sem evento. Tentativa única; nenhuma linha de código mudou depois do pré-registro (só `pip install tzdata` no Windows).
+
+n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; excesso sobre o placebo **−0,30%** [−0,69, +0,07]; prêmio médio 2,41% do spot. Metades +0,24% / −0,28%. CPI −0,01% (n=65), payroll +0,20% (n=65), FOMC −0,37% (n=44; excesso −0,65% [−1,36, −0,00]). Saída em 4h (descritivo): −0,37% [−0,49, −0,25]. Cinco piores: −13,8%, −9,8%, −8,8%, −7,2%, −7,1%.
+
+**Veredito: NÃO PASSA.** O prêmio de 2,4% é consumido pelo movimento realizado e o evento pior que um dia comum (excesso negativo, nunca positivo). Ressalva: o preço é sintético (DVOL de 30 dias, sem a curva a termo nem o spread real), então o nível absoluto é incerto. Não variar vencimento, antecedência nem tipo de evento sobre estes dados.
