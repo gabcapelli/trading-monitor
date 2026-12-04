@@ -1994,3 +1994,11 @@ Principal (≥ US$ 10 mi): n=16, liq **−12.0%** IC [−48.5, +11.0], mediana +
 `monitor/replay_funding_hora.py` (pré-registro no docstring). Top 50 do dia, 2020-01 a 2026-09, funding com |taxa| ≥ 0.05%: operar contra o lado lotado de T−1h a T. Custo 0.18%.
 
 n=52.338: bruto **+0.015%** IC [−0.034, +0.066], líquido −0.165% (IC < 0); excesso sobre cobranças calmas +0.074% [−0.007, +0.153]. Metades negativas. O efeito existe só em taxas ≥ 0.3% (bruto +0.41% [+0.15, +0.68], n=5.513), recorte visto depois — se for testado, só em dado futuro (out/2026 em diante). Descritivo: na hora seguinte à cobrança o preço volta a favor do lado lotado (−0.20% para quem segue vendido), ou seja, há saída antes e volta depois, mas o vaivém (~0.2%) é do tamanho do custo.
+
+## Estudo 104 (04/12/2026) — a hora antes da cobrança, só funding ≥ 0,3%, em dado novo (out–nov/2026) — NÃO PASSA
+
+`monitor/replay_funding_hora_novo.py` (pré-registro no docstring, commit `4935238`, antes de baixar qualquer preço) · log `claude/funding_hora_novo.log`. É o teste em dado futuro do recorte que o 103 viu depois do resultado (bruto +0,41%, n=5.513). Regra do 103, limiar 0,3%, cobranças de 01/10 a 30/11/2026, top 50 de volume, custo 0,18%, bootstrap por semana, IC95. Tentativa única.
+
+n=106 (22 símbolos): bruto **−0,004%** IC [−1,36, +1,12]; líquido −0,18% [−1,54, +0,94]; excesso −0,02% [−1,34, +1,11]. Líquido +0,62% em outubro (n=58) e −1,15% em novembro (n=48). Compra +0,41% (n=92), venda −2,71% (n=14). Taxa ≥ 0,5%: +0,78% [−0,31, +1,79], n=53 (descritivo). Na hora seguinte, o mesmo lado perde −1,90% [−2,54, −1,10].
+
+**Veredito: NÃO PASSA.** O bruto de +0,41% do 103 não se repete (centro em zero). Poder baixo (n=106, IC de ±1,2%), mas o centro nem aponta na direção. Concentração: BTW tem 40 dos 106 eventos, IRYS e ONE 13 cada. Suposição registrada: o filtro de perpétuos de ação/commodity não foi aplicado (a API da Binance é bloqueada no ambiente de nuvem); SKHYNIX, KORU e SNXX aparecem com 3 eventos cada. **Encerra a família "funding na hora da cobrança"**: não variar limiar, hora ou horizonte.
