@@ -1982,3 +1982,9 @@ n=537 (68 tokens): liq **+0.67%** IC [−1.24, +2.49], mediana +1.5%, acerto 55%
 `monitor/replay_premarket.py` (pré-registro no docstring). 29 lançamentos de "Perpetual Contract Pre-Market Trading" (abr/2025–out/2026, `cache_anuncios/premarket.json`). Venda 1h depois do primeiro candle, 7 dias, custo 0.18% + funding; excesso sobre vender o BTC. (Corrigido antes da leitura final: o filtro pegava candles do contrato antigo de mesmo nome em LIT/PUMP.)
 
 liq **−2.8%** IC95 [−35, +22]; excesso −4.1% [−36, +21]. Mediana +18.5%, acerto 20/29: o trade típico ganha bem, mas 4 squeezes (0G −227%, CHIP −228%, BABY −140%, NEWT −72%) apagam tudo. Mesmo filme dos estudos 28, 30, 37 e 89: vender token novo tem mediana boa e cauda que destrói a média. Sem stop testado (seria escolha depois de ver). Não muda o papel do 91.
+
+## Estudo 102 (04/12/2026) — hack de protocolo DeFi, vender o token — NÃO PASSA
+
+`monitor/replay_hacks.py` (pré-registro no docstring). Dado novo: api.llama.fi/hacks (1.388 hacks, data só por dia) → token pelo defillamaId → perpétuo da Binance. Venda em d+1 00:00 UTC, 7 dias, custo 0.18% + funding; excesso sobre vender BTC.
+
+Principal (≥ US$ 10 mi): n=16, liq **−12.0%** IC [−48.5, +11.0], mediana +3.9%, acerto 11/16; pior H (Humanity) −252%. Descritivo (≥ US$ 1 mi): n=44, liq −3.2% IC [−17.7, +6.3]. **A queda acontece no dia do hack (−16.5% em média antes da entrada)**; depois sobra pouco e há repique/squeeze. Mesmo achado dos anúncios (38, 41): notícia pública é precificada no mesmo dia. Amostra pequena: poucos protocolos hackeados têm perpétuo na Binance.
