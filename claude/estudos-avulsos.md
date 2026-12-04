@@ -1966,3 +1966,7 @@ Anúncios "Binance Alpha Will Remove" do catálogo 161 (`cache_anuncios/alpha_re
 ## Estudo 98 (04/12/2026) — efeito índice (Bitwise 10, Grayscale GDLC, CoinDesk 20) — DESCARTADO NA VIABILIDADE
 
 Não rodado. Os fundos que seguem índices cripto são pequenos: Bitwise 10 ~US$ 530 mi (78% BTC), GDLC parecido, produtos do CD20 menores. Um token que entra recebe 1–2% de peso, ou US$ 5–10 mi de compra forçada, menos de 1% do volume de um dia do perpétuo. Cada índice troca 0–2 tokens por trimestre (~30–40 eventos desde 2021, quase só majors). Sem fluxo relevante, não há mecanismo.
+
+## Estudo 99 (04/12/2026) — "Vote to Delist" da Binance, vendido — SEM AMOSTRA
+
+Não rodado. Busca por "vote" nos catálogos 48, 49, 93, 128 e 161 (`cache_anuncios/vote_delist.json`): só **2 rodadas** de Vote to Delist (21/03/2025 e 10/04/2025); depois o programa parou. Os candidatos eram os tokens já com Monitoring Tag (estudo 37 e papel). Resultado da 1ª rodada: 14 deslistados em 16/04/2025, evento já coberto pelos estudos de deslistagem (28, 40).
