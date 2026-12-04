@@ -2019,3 +2019,11 @@ n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; 
 
 **Veredito: NÃO PASSA nos dois.** O centro bruto é ±0,1%, abaixo do custo, e o sinal muda de lado entre F e C sem que nenhum se sustente: o perpétuo não devolve nem prolonga o movimento do fim de semana nas 2 primeiras horas de bolsa. Limitações: só 43 fins de semana (IC largo, ±0,45%), correlacionados entre símbolos (o bootstrap por fim de semana já trata isso), e o custo de 0,18% pode ser alto para ações (spread real desconhecido). Não variar limiar, janela ou horário sobre estes dados.
 
+
+## Estudo 107 (04/12/2026) — troca de contrato / rebranding / redenominação anunciada pela Binance, vender o perpétuo — NÃO PASSA
+
+`monitor/replay_troca_token.py` (pré-registro no docstring, commit `1ac9eb98`, antes de medir qualquer retorno) · log `claude/troca_token.log`. Anúncios "Binance Will Support ... Swap/Rebranding/Redenomination/Migration" dos catálogos 48/49/161, 2020-01 a 2026-11; venda do perpétuo 60 min depois, saída em 7 dias, custo 0,18% + funding, placebo de 5 dias aleatórios.
+
+70 anúncios, mas só 21 com perpétuo (48 sem perpétuo, 1 sem candle), abaixo do n ≥ 30 pré-fixado. Líquido **−5,2%** IC95 [−27, +9]; excesso −5,0% [−28, +11]; mediana +3,3%, acerto 62%, pior SXP −199% (rebranding para Solar, mar/2023). Metades +4,6% / −14,2%. Por tipo (descritivo): swap +6,0% (n=12), rebranding −41% (n=5), redenominação +6,2% (n=4).
+
+**Veredito: NÃO PASSA (amostra curta e cauda de squeeze).** Mesmo filme dos estudos 28, 37 e 101: mediana positiva, cauda que destrói. "Só swap" foi visto depois do dado e tem n=12; não testar.
