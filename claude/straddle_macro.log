@@ -1,0 +1,11 @@
+ESTUDO 105 -- venda de straddle BTC 24h, 60 min antes de CPI/payroll/FOMC
+  liquido -0.021%  IC95 [-0.404, +0.339]  n=174
+  excesso -0.303%  IC95 [-0.694, +0.067]  n=174
+  premio medio 2.410%
+  metades +0.236 / -0.278
+  CPI: liquido -0.009%  IC95 [-0.567, +0.492]  n=65 | excesso -0.229%  IC95 [-0.811, +0.304]  n=65
+  payroll: liquido +0.202%  IC95 [-0.562, +0.838]  n=65 | excesso -0.139%  IC95 [-0.910, +0.492]  n=65
+  FOMC: liquido -0.368%  IC95 [-1.036, +0.257]  n=44 | excesso -0.654%  IC95 [-1.357, -0.001]  n=44
+  saida 4h (descritivo): -0.365%  IC95 [-0.489, -0.249]  n=174
+  5 piores: [-13.83, -9.77, -8.75, -7.2, -7.06]
+  DECISAO: NAO PASSA
