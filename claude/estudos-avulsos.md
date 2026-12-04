@@ -1970,3 +1970,9 @@ Não rodado. Os fundos que seguem índices cripto são pequenos: Bitwise 10 ~US$
 ## Estudo 99 (04/12/2026) — "Vote to Delist" da Binance, vendido — SEM AMOSTRA
 
 Não rodado. Busca por "vote" nos catálogos 48, 49, 93, 128 e 161 (`cache_anuncios/vote_delist.json`): só **2 rodadas** de Vote to Delist (21/03/2025 e 10/04/2025); depois o programa parou. Os candidatos eram os tokens já com Monitoring Tag (estudo 37 e papel). Resultado da 1ª rodada: 14 deslistados em 16/04/2025, evento já coberto pelos estudos de deslistagem (28, 40).
+
+## Estudo 100 (04/12/2026) — carteira de insider deposita em corretora, vendido — NÃO PASSA
+
+Varredura `../exchange-inflows/insiders.py` (BigQuery, 717 GB da cota de dez/2026): ERC-20 dos perpétuos (mapa do estudo 49); insider = recebeu da emissão ou ≥ 0.5% da emissão de quem recebeu, nos primeiros 180 dias; corretora = as ~5 mil carteiras do 49. Regra em `monitor/replay_insiders.py` (pré-registro no docstring): depósito de insiders ≥ 0.1% da emissão no dia → vender o perpétuo em d+1 00:00 UTC por 7 dias, custo 0.18% + funding; placebo do mesmo símbolo em dias sem depósito.
+
+n=537 (68 tokens): liq **+0.67%** IC [−1.24, +2.49], mediana +1.5%, acerto 55%; excesso +1.25% [−1.14, +3.61] (n=369 com placebo). Metades −0.92% / +2.26%. Anos alternam sinal (2024 −4.3%, 2025 +5.4%). Faixa de 0.5–2% da emissão: +5.65% IC [+1.4, +9.9], n=78 — recorte escolhido depois de ver, não leva ao papel; a faixa maior (≥ 2%, n=32) não confirma. Sinal fraco na mesma direção do Desbloqueio, abaixo do custo de ruído.
