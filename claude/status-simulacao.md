@@ -1,4 +1,4 @@
-# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-04 15:06 BRT
+# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-04 16:06 BRT
 
 > Gerado por `monitor/fetch_and_check.py` via GitHub Actions, sem chamar a API do Claude. Registra fatos objetivos; a interpretacao qualitativa fica a seu criterio (ou cole este arquivo + o log numa conversa do Claude).
 
@@ -8,13 +8,13 @@
 
 | Par | Tendencia 4h | Close 1h | Funding | Zona / setup candidato | Status |
 |---|---|---|---|---|---|
-| BTC/USDT | baixa | 50166.1 | 0.0100% | — | sem_zona |
-| ETH/USDT | baixa | 1552.0 | -0.0004% | — | sem_zona |
-| SOL/USDT | baixa | 63.91 | 0.0100% | — | sem_zona |
-| XRP/USDT | alta | 0.78550 | 0.0004% | — | sem_zona |
-| DOGE/USDT | baixa | 0.05452 | 0.0100% | Setup B (venda) 0.05573-0.05621 (0/3 toques, 3/8 candles) | zona_mapeada_setup_B |
-| ARB/USDT | lateral | 0.12203 | 0.0098% | Setup B (venda) 0.12070-0.12222 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
-| WLD/USDT | baixa | 0.22000 | -0.0383% | Setup A (venda) 0.22248-0.22492 (1/3 toques, 1/8 candles) | zona_mapeada_setup_A |
-| SUI/USDT | baixa | 0.61210 | -0.0066% | — | descartado_rr_baixo_setup_A |
-| UNI/USDT | baixa | 4.1200 | -0.0166% | — | sem_zona |
-| LINK/USDT | lateral | 8.2810 | 0.0004% | — | sem_zona |
+| BTC/USDT | baixa | 48975.0 | 0.0100% | Setup A (venda) 49785.0-50351.0 (0/3 toques, 0/8 candles) | zona_mapeada_setup_A |
+| ETH/USDT | baixa | 1540.4 | -0.0012% | — | sem_zona |
+| SOL/USDT | baixa | 62.44 | 0.0100% | — | sem_zona |
+| XRP/USDT | alta | 0.77840 | 0.0021% | — | sem_zona |
+| DOGE/USDT | baixa | 0.05402 | 0.0100% | Setup B (venda) 0.05573-0.05621 (0/3 toques, 4/8 candles) | zona_mapeada_setup_B |
+| ARB/USDT | lateral | 0.12160 | 0.0091% | Setup B (venda) 0.12070-0.12222 (1/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| WLD/USDT | baixa | 0.21620 | -0.0423% | Setup A (venda) 0.22248-0.22492 (1/3 toques, 2/8 candles) | zona_mapeada_setup_A |
+| SUI/USDT | baixa | 0.60640 | -0.0093% | — | sem_zona |
+| UNI/USDT | baixa | 4.0760 | -0.0138% | — | sem_zona |
+| LINK/USDT | lateral | 8.1890 | 0.0003% | — | sem_zona |
