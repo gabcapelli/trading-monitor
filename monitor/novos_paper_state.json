@@ -92,6 +92,7 @@
 "ARTYUSDT": 20775,
 "ARUSDT": 18898,
 "ARXUSDT": 20627,
+"ASEUSDT": 20790,
 "ASMLUSDT": 20615,
 "ASRUSDT": 20214,
 "ASTERUSDT": 20350,
@@ -336,6 +337,7 @@
 "FOOTBALLUSDT": 19236,
 "FORMUSDT": 20166,
 "FORTHUSDT": 20186,
+"FOXCONNUSDT": 20790,
 "FRAXUSDT": 20468,
 "FRHCUSDT": 20769,
 "FRONTUSDT": 19622,
@@ -511,6 +513,7 @@
 "MCDUSDT": 20732,
 "MDBUSDT": 20698,
 "MDTUSDT": 19538,
+"MEDIATEKUSDT": 20790,
 "MEGAUSDT": 20483,
 "MEITUANUSDT": 20676,
 "MELANIAUSDT": 20108,
@@ -1003,6 +1006,14 @@
 "status": "descartado",
 "tipo": "EQUITY"
 },
+"ASEUSDT": {
+"d0": 20790,
+"entrada": 20792,
+"motivo": "nao-cripto (TW_EQUITY)",
+"par": "ASEUSDT",
+"status": "descartado",
+"tipo": "TW_EQUITY"
+},
 "BACUSDT": {
 "d0": 20747,
 "entrada": 20749,
@@ -1226,6 +1237,14 @@
 "status": "descartado",
 "tipo": "EQUITY"
 },
+"FOXCONNUSDT": {
+"d0": 20790,
+"entrada": 20792,
+"motivo": "nao-cripto (TW_EQUITY)",
+"par": "FOXCONNUSDT",
+"status": "descartado",
+"tipo": "TW_EQUITY"
+},
 "FRHCUSDT": {
 "d0": 20769,
 "entrada": 20771,
@@ -1281,6 +1300,14 @@
 "par": "MCDUSDT",
 "status": "descartado",
 "tipo": "EQUITY"
+},
+"MEDIATEKUSDT": {
+"d0": 20790,
+"entrada": 20792,
+"motivo": "nao-cripto (TW_EQUITY)",
+"par": "MEDIATEKUSDT",
+"status": "descartado",
+"tipo": "TW_EQUITY"
 },
 "MELIUSDT": {
 "d0": 20755,
@@ -1720,5 +1747,5 @@
 "tipo": "EQUITY"
 }
 },
-"ultimo_scan": 20791
+"ultimo_scan": 20792
 }

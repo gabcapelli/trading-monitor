@@ -7,7 +7,7 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-04 (calendário de 2026-12-04)._
+_Atualizado em 2026-12-05 (calendário de 2026-12-05)._
 
 **Trades fechados:** 48 de 150 (32%)
 
@@ -20,13 +20,13 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | Token | Desbloqueio | % da oferta | Venda em (abertura) | Preço de entrada |
 |---|---|---|---|---|
 | MOVE | 2026-12-10 | 3.4% | 2026-12-03 | 0.004416 |
+| BB | 2026-12-12 | 2.2% | 2026-12-05 | 0.003523 |
+| PUMP | 2026-12-12 | 1.3% | 2026-12-05 | 0.002204 |
 
 ## Próximas entradas (calendário atual)
 
 | Token | Desbloqueio | % da oferta | % insiders | Entrada prevista |
 |---|---|---|---|---|
-| BB | 2026-12-12 | 2.2% | 99% | 2026-12-05 |
-| PUMP | 2026-12-12 | 1.3% | 100% | 2026-12-05 |
 | SEI | 2026-12-14 | 1.5% | 89% | 2026-12-07 |
 | ARB | 2026-12-16 | 1.3% | 99% | 2026-12-09 |
 | IR | 2026-12-17 | 12.1% | 79% | 2026-12-10 |

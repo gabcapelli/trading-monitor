@@ -71,5 +71,30 @@
    "secundaria": -0.012798526518266542,
    "funding_pendente": false
   }
- ]
+ ],
+ "janela": {
+  "dia": 20792,
+  "precos": {
+   "BTCUSDT": 45474.8,
+   "ETHUSDT": 1413.93,
+   "SOLUSDT": 57.56,
+   "XRPUSDT": 0.735,
+   "DOGEUSDT": 0.047,
+   "ARBUSDT": 0.10393,
+   "WLDUSDT": 0.1903,
+   "SUIUSDT": 0.555,
+   "UNIUSDT": 3.722,
+   "LINKUSDT": 7.557,
+   "BNBUSDT": 430.94,
+   "TRXUSDT": 0.26589,
+   "ZECUSDT": 913.46,
+   "HYPEUSDT": 61.561,
+   "ADAUSDT": 0.1213,
+   "XLMUSDT": 0.10349,
+   "NEARUSDT": 2.949,
+   "AVAXUSDT": 5.438,
+   "LTCUSDT": 33.63,
+   "BCHUSDT": 172.97
+  }
+ }
 }
