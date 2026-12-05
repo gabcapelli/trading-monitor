@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 05/12 06:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 05/12 07:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -33,10 +33,10 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.003615 | **+18.14%** | com hedge +3.01%; recompra 10/12 |
-| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.002275 | -3.22% | com hedge -4.07%; recompra 12/12 |
-| Desbloqueio | BB | 05/12 | 0.003523 | 0.003658 | -3.83% | com hedge -4.68%; recompra 12/12 |
-| Sábado | cesta (20) | 04/12 21:00 | — | — | -0.85% | comprado; saída sábado 21h |
+| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.003608 | **+18.30%** | com hedge +3.22%; recompra 10/12 |
+| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.002266 | -2.81% | com hedge -3.57%; recompra 12/12 |
+| Desbloqueio | BB | 05/12 | 0.003523 | 0.003659 | -3.86% | com hedge -4.61%; recompra 12/12 |
+| Sábado | cesta (20) | 04/12 21:00 | — | — | -0.75% | comprado; saída sábado 21h |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
