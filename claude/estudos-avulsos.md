@@ -2044,3 +2044,5 @@ n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; 
 - A alta existe (anúncio → +24h: +10.9%, IC > 0), mas **o placebo de 30 dias antes dá excesso +4.3% [+1.0, +7.7]**, quase o mesmo do sinal: o que aparece é a deriva comum das alts contra as majors, não devolução da listagem.
 - Descritivos com IC > 0 no excesso (entrada +2h +7.9%, saída 14d +8.8%) não decidem e esbarram no mesmo placebo. Não variar janela sobre estes eventos.
 - A ideia 2 da lista de 06/12 (alerta de investimento da Upbit) era repetição do estudo 39 e não foi rodada.
+
+**Papel do 108 (06/12/2026):** a pedido do Gabriel, a variante descritiva "vender no anúncio, recomprar no fim da competição" (n=78: líquido +6.7% [−0.4, +13.3], excesso +9.9% [+2.5, +16.8]) foi congelada e vai para papel só com anúncios novos: `monitor/competicao_paper.py` → `claude/competicao-paper.md`, meta 30 trades (~5–6 meses). Regra escolhida depois de ver o dado; não variar sobre os 78 eventos.

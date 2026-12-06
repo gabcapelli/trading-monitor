@@ -1,0 +1,15 @@
+# Registro em papel — vender o token no anúncio de competição de trading
+
+> Gerado por `monitor/competicao_paper.py`. **Nenhuma ordem é enviada.**
+> Regra congelada em 06/12/2026: vender o perpétuo do token na detecção do anúncio de competição
+> de trading da Binance e recomprar no fim da competição. Custo 0.18% e funding real; excesso sobre vender 20 majors.
+> **Regra escolhida depois de ver o dado** (descritivo do estudo 108); só vale o que for medido aqui.
+> **Só reavaliar com 30 trades fechados.**
+
+_Atualizado em 06/12/2026 15:53 (Brasília)._
+
+**Trades fechados:** 0 de 30 (0%)
+
+_Referência (estudo 108, descritivo, n=78): +6.7% líquido, +9.9% de excesso, mediana +5.5%._
+
+_Nenhum anúncio desde o início do registro (06/12/2026 15:53)._
