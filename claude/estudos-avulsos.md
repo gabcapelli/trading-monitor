@@ -2071,3 +2071,10 @@ n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; 
 - 77 trades em 70 anúncios. **Líquido +2.64% IC95 [−1.38, +6.73]; excesso +3.38% [−0.47, +7.31].**
 - Descritivos: o spot sobe +14.9% (mediana +9.7%) do anúncio até a entrada, ou seja, o movimento existe; mediana do trade +5.3%. Saídas 72h/7d: mediana +8 a +10%, mas squeezes até −269% zeram a média. Placebo −30d ≈ 0. Só 2025-26: n=16, +4.1%.
 - Mesmo padrão de sempre: trade típico ganha, cauda de squeeze no vendido destrói. Não variar a janela sobre estes eventos.
+
+## Estudo 113 (06/12/2026) — saída da Upbit, vender o perp da Binance do aviso até o fim real — SEM AMOSTRA
+
+`monitor/replay_upbit_ate_fim.py` (pré-registro no docstring). Eventos do estudo 40 (fim de suporte na Upbit); fim = data "(M/D HH:MM)" do título (KST), mediana 31 dias depois do aviso. Vendido de aviso+1h até floor(fim), custo 0.18% + funding, bootstrap por aviso. Só 23 avisos com perpétuo (< 30): SEM AMOSTRA.
+
+- Descritivo: líquido +5.6% [+0.8, +10.5] (mediana +1.4%), excesso +17.1% [+9.0, +25.6].
+- **Mas o placebo de 30 dias antes dá o mesmo ou mais** (líquido +12.2%, excesso +17.4%): é a deriva das alts esquecidas contra os majors, não o aviso. Mesma armadilha do 109. Não vale papel.
