@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 05/12 20:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 05/12 21:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -16,7 +16,7 @@ _Nada pendente._
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 2/24 | +6.19% |
 | [Launchpool](claude/launchpool-paper.md) | 0 | 0/20 | — |
 | [Airdrop / token novo](claude/airdrop-paper.md) | 0 | 0/30 | — |
-| [Sábado](claude/sabado-paper.md) | 1 | 10/104 | -1.19% |
+| [Sábado](claude/sabado-paper.md) | 0 | 11/104 | -1.29% |
 | [Setup A/B](claude/estudos-avulsos.md#setups-ab--encerrado-em-25092026) · encerrado | — | 34 | -0.13R |
 
 <sub>Média: Setup A/B em R por trade; desbloqueio com hedge; perpétuo novo com stop; Monitoring Tag e Launchpool líquidos (fechados em anúncios); sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>
@@ -25,26 +25,23 @@ _Nada pendente._
 
 <sub>Desde o fechamento das 21h (Brasília).</sub>
 
-- Desbloqueio: vendeu BB a 0.003523 (desbloqueio 12/12)
-- Desbloqueio: vendeu PUMP a 0.002204 (desbloqueio 12/12)
-- Sábado: comprou a cesta
+- Sábado: vendeu a cesta: -2.28%
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.003495 | **+20.86%** | com hedge +3.87%; recompra 10/12 |
-| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.002159 | +2.04% | com hedge -1.13%; recompra 12/12 |
-| Desbloqueio | BB | 05/12 | 0.003523 | 0.003516 | +0.20% | com hedge -2.97%; recompra 12/12 |
-| Sábado | cesta (20) | 04/12 21:00 | — | — | -3.17% | comprado; saída sábado 21h |
+| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.0035 | **+20.74%** | com hedge +4.81%; recompra 10/12 |
+| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.00221 | -0.27% | com hedge -2.17%; recompra 12/12 |
+| Desbloqueio | BB | 05/12 | 0.003523 | 0.003564 | -1.16% | com hedge -3.06%; recompra 12/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
 ## Próximos eventos
 
-- 05/12 · Sábado: saída da cesta (21h) e resultado
 - 07/12 · Desbloqueio: venda prevista de SEI
 - 10/12 · Desbloqueio: recompra de MOVE
+- 11/12 · Sábado: entrada da cesta (21h)
 - 12/12 · Desbloqueio: recompra de BB, PUMP
 
 ## Outros

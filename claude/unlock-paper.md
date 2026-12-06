@@ -7,7 +7,7 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-05 (calendário de 2026-12-05)._
+_Atualizado em 2026-12-06 (calendário de 2026-12-06)._
 
 **Trades fechados:** 48 de 150 (32%)
 
