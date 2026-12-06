@@ -2035,3 +2035,12 @@ n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; 
 - n=85 (71 em 2026). **liq −0.56% IC95 [−5.5, +4.2]**, excesso +1.57% [−3.2, +6.3]; medianas +2.6% / +5.1%, pior −90%.
 - Descritivos: só Alpha (n=31) excesso +5.9% [−1.4, +13.1]; saída 3d +0.8%; placebo −30d −6.5% (IC < 0: os tokens sobem no mês antes do fim).
 - Achado lateral: **comprado durante a competição** perde −7.0% [−13.6, 0.0], excesso −9.9% [−16.8, −2.5] — o token cai enquanto a competição roda, não depois. É descritivo sobre estes eventos; vender no anúncio só pode ser testado em dado novo (anúncios a partir de 07/12/2026), não aqui.
+
+## Estudo 109 (06/12/2026) — devolução depois da listagem em KRW na Upbit, vender o perpétuo — NÃO PASSA
+
+`monitor/replay_upbit_devolucao.py`, pré-registrado, tentativa única. Eventos do estudo 41 (braço KRW, feed atualizado em 06/12), vendido de anúncio+24h a +7 dias, custo 0.18% e funding real.
+
+- n=44. **liq +1.96% IC95 [−5.0, +8.1]**, excesso +5.10% [−1.0, +9.9]; mediana +2.8%, pior −83%.
+- A alta existe (anúncio → +24h: +10.9%, IC > 0), mas **o placebo de 30 dias antes dá excesso +4.3% [+1.0, +7.7]**, quase o mesmo do sinal: o que aparece é a deriva comum das alts contra as majors, não devolução da listagem.
+- Descritivos com IC > 0 no excesso (entrada +2h +7.9%, saída 14d +8.8%) não decidem e esbarram no mesmo placebo. Não variar janela sobre estes eventos.
+- A ideia 2 da lista de 06/12 (alerta de investimento da Upbit) era repetição do estudo 39 e não foi rodada.
