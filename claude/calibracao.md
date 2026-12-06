@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-06 15:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-06 16:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -10,15 +10,15 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
-| Aceitos (R:R >= 2) | 156 | 155 | 49 (32%) | +30.45R (+0.196R/sinal) |
+| Aceitos (R:R >= 2) | 156 | 156 | 49 (31%) | +29.45R (+0.189R/sinal) |
 | Descartados por R:R baixo | 820 | 813 | 518 (64%) | -37.76R (-0.046R/sinal) |
-| TODOS | 976 | 968 | 567 (59%) | -7.30R (-0.008R/sinal) |
+| TODOS | 976 | 969 | 567 (59%) | -8.30R (-0.009R/sinal) |
 
 **MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=567, mediana 0.33R, maximo 0.99R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
-**MFE dos erros** (quanto o preco foi A FAVOR antes de bater stop) — n=401, mediana 0.37R, 18% chegaram a 1R a favor.
+**MFE dos erros** (quanto o preco foi A FAVOR antes de bater stop) — n=402, mediana 0.37R, 18% chegaram a 1R a favor.
 
 > Le-se assim: se muitos erros chegaram perto de 1R antes de virar, o problema esta no ALVO/saida, nao na entrada. Se a mediana for baixa, o problema esta na entrada e mexer no alvo nao resolve.
 
@@ -26,7 +26,7 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| SUI/USDT | B | compra | sim | proximo | 5.33 | 5.33 | aberto | 0.864 | 0.533 | — | 2026-12-06 13:06 |
+| SUI/USDT | B | compra | sim | proximo | 5.33 | 5.33 | -1.00 | 1.088 | 0.533 | 3 | 2026-12-06 13:06 |
 | ARB/USDT | B | compra | sim | proximo | 3.84 | 2.32 | +2.32 | 0.31 | 2.497 | 3 | 2026-12-06 07:06 |
 | ETH/USDT | A | venda | nao | proximo | — | — | -1.00 | 2.696 | 0.46 | 2 | 2026-12-05 13:06 |
 | ARB/USDT | B | venda | nao | proximo | 0.05 | 0.03 | +0.03 | 0.018 | 0.947 | 1 | 2026-12-04 20:06 |
