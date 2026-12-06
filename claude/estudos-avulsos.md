@@ -2063,3 +2063,11 @@ n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; 
 - Só **8 tokens** tiveram pré-mercado real na Hyperliquid ≥ 3 dias antes da abertura na Binance (2 com gap ≥ 20%). Em 69 a HL lista no mesmo dia que a Binance; em 119 a Binance vem antes (o bloco de −24,5 dias é o corte de 5.000 velas da API da HL, não pré-mercado).
 - Descritivo dos 8: liq +14% IC [−12, +35], mediana +21%, pior −70%. Não decide.
 - Em 2026 a Binance faz o próprio pré-mercado (estudo 101), então o caso "HL antes da Binance" tende a sumir. Sem papel.
+
+## Estudo 112 (06/12/2026) — perpétuo novo de moeda que já negociava no spot, vender até +24h — NÃO PASSA
+
+`monitor/replay_perp_moeda_antiga.py` (pré-registro no docstring). Ideia vinda de levantamento chinês (Odaily/Tencent, 19 casos: o pico vem no 1º minuto do anúncio). Anúncios "Futures Will Launch ... Perpetual" do catálogo 48 (até 01/10/2026); conta só moeda com spot USDT na Binance com volume no anúncio e 30 dias antes, e perp sem candle antes do anúncio. Vende o perp novo na 1ª hora cheia com volume (≥ anúncio+1h), recompra em anúncio+24h; custo 0.18% + funding; bootstrap por anúncio.
+
+- 77 trades em 70 anúncios. **Líquido +2.64% IC95 [−1.38, +6.73]; excesso +3.38% [−0.47, +7.31].**
+- Descritivos: o spot sobe +14.9% (mediana +9.7%) do anúncio até a entrada, ou seja, o movimento existe; mediana do trade +5.3%. Saídas 72h/7d: mediana +8 a +10%, mas squeezes até −269% zeram a média. Placebo −30d ≈ 0. Só 2025-26: n=16, +4.1%.
+- Mesmo padrão de sempre: trade típico ganha, cauda de squeeze no vendido destrói. Não variar a janela sobre estes eventos.
