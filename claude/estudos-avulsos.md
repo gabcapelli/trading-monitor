@@ -2046,3 +2046,12 @@ n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; 
 - A ideia 2 da lista de 06/12 (alerta de investimento da Upbit) era repetição do estudo 39 e não foi rodada.
 
 **Papel do 108 (06/12/2026):** a pedido do Gabriel, a variante descritiva "vender no anúncio, recomprar no fim da competição" (n=78: líquido +6.7% [−0.4, +13.3], excesso +9.9% [+2.5, +16.8]) foi congelada e vai para papel só com anúncios novos: `monitor/competicao_paper.py` → `claude/competicao-paper.md`, meta 30 trades (~5–6 meses). Regra escolhida depois de ver o dado; não variar sobre os 78 eventos.
+
+## Estudo 110 (06/12/2026) — fim da margem na Binance, comprar até o fechamento forçado — SEM AMOSTRA
+
+`monitor/replay_fim_margem.py`, pré-registrado. No aviso "Binance Margin (And Loan) Will Delist", a Binance fecha à força as posições de margem e os empréstimos do token na hora marcada (empréstimo novo suspenso 3 dias antes): compra forçada de quem está vendido. Comprado no perp de aviso+1h até o corte; fora tokens com deslistagem de spot/perp colada.
+
+- **Correções de extração** (antes de olhar preço além da contagem): o filtro pegava avisos de futuros "USDT-Margined"; remoção só de par (fim do BUSD, X/BTC) não força recompra e saiu; regex de ticker corrigido.
+- Dos 42 avisos da Margem, **só 26** tiram o token da margem ou do empréstimo; com perp, **13 trades em 10 avisos**. Abaixo do mínimo de 30 avisos: SEM AMOSTRA.
+- Para registro (não decide): liq +6.6% IC [+1.0, +13.8] por aviso, excesso +2.6% [−3.6, +11.6]; 2025–26 (n=9) liq +2.2%, excesso 0; placebo −30d em zero. O líquido é puxado por 2022–23 e não sobrevive ao excesso.
+- A Binance faz ~5 avisos por ano com perp; não há amostra nem para papel em prazo razoável.
