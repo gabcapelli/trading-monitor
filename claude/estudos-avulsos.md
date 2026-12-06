@@ -2055,3 +2055,11 @@ n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; 
 - Dos 42 avisos da Margem, **só 26** tiram o token da margem ou do empréstimo; com perp, **13 trades em 10 avisos**. Abaixo do mínimo de 30 avisos: SEM AMOSTRA.
 - Para registro (não decide): liq +6.6% IC [+1.0, +13.8] por aviso, excesso +2.6% [−3.6, +11.6]; 2025–26 (n=9) liq +2.2%, excesso 0; placebo −30d em zero. O líquido é puxado por 2022–23 e não sobrevive ao excesso.
 - A Binance faz ~5 avisos por ano com perp; não há amostra nem para papel em prazo razoável.
+
+## Estudo 111 (06/12/2026) — abertura do perp na Binance muito acima do pré-mercado da Hyperliquid, vender — SEM AMOSTRA
+
+`monitor/replay_premarket_hl.py`, pré-registrado (limiar de gap ≥ +20% contra o preço da Hyperliquid 24h antes; vendido 7d). Velas de 4h da HL em `monitor/cache_hl/velas4h/`.
+
+- Só **8 tokens** tiveram pré-mercado real na Hyperliquid ≥ 3 dias antes da abertura na Binance (2 com gap ≥ 20%). Em 69 a HL lista no mesmo dia que a Binance; em 119 a Binance vem antes (o bloco de −24,5 dias é o corte de 5.000 velas da API da HL, não pré-mercado).
+- Descritivo dos 8: liq +14% IC [−12, +35], mediana +21%, pior −70%. Não decide.
+- Em 2026 a Binance faz o próprio pré-mercado (estudo 101), então o caso "HL antes da Binance" tende a sumir. Sem papel.
