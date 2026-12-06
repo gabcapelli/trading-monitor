@@ -2027,3 +2027,11 @@ n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; 
 70 anúncios, mas só 21 com perpétuo (48 sem perpétuo, 1 sem candle), abaixo do n ≥ 30 pré-fixado. Líquido **−5,2%** IC95 [−27, +9]; excesso −5,0% [−28, +11]; mediana +3,3%, acerto 62%, pior SXP −199% (rebranding para Solar, mar/2023). Metades +4,6% / −14,2%. Por tipo (descritivo): swap +6,0% (n=12), rebranding −41% (n=5), redenominação +6,2% (n=4).
 
 **Veredito: NÃO PASSA (amostra curta e cauda de squeeze).** Mesmo filme dos estudos 28, 37 e 101: mediana positiva, cauda que destrói. "Só swap" foi visto depois do dado e tem n=12; não testar.
+
+## Estudo 108 (06/12/2026) — fim da competição de trading da Binance, vender o perpétuo — NÃO PASSA
+
+`monitor/replay_competicao.py`, pré-registrado, tentativa única. Avisos de "Trading Competition/Tournament" com um ticker (catálogos 93 e 49; `cache_anuncios/cat93.json`, corpos em `competicao_corpos.json`); fim = maior data dos "Period:" do corpo. Vendido de fim+1h a +7 dias, custo 0.18% e funding real.
+
+- n=85 (71 em 2026). **liq −0.56% IC95 [−5.5, +4.2]**, excesso +1.57% [−3.2, +6.3]; medianas +2.6% / +5.1%, pior −90%.
+- Descritivos: só Alpha (n=31) excesso +5.9% [−1.4, +13.1]; saída 3d +0.8%; placebo −30d −6.5% (IC < 0: os tokens sobem no mês antes do fim).
+- Achado lateral: **comprado durante a competição** perde −7.0% [−13.6, 0.0], excesso −9.9% [−16.8, −2.5] — o token cai enquanto a competição roda, não depois. É descritivo sobre estes eventos; vender no anúncio só pode ser testado em dado novo (anúncios a partir de 07/12/2026), não aqui.
