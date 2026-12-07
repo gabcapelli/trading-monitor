@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-07 00:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-07 01:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -11,10 +11,10 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
 | Aceitos (R:R >= 2) | 156 | 156 | 49 (31%) | +29.45R (+0.189R/sinal) |
-| Descartados por R:R baixo | 822 | 814 | 518 (64%) | -38.76R (-0.048R/sinal) |
-| TODOS | 978 | 970 | 567 (58%) | -9.30R (-0.010R/sinal) |
+| Descartados por R:R baixo | 822 | 815 | 519 (64%) | -38.04R (-0.047R/sinal) |
+| TODOS | 978 | 971 | 568 (58%) | -8.59R (-0.009R/sinal) |
 
-**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=567, mediana 0.33R, maximo 0.99R, 9% acima de 0.8R.
+**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=568, mediana 0.33R, maximo 0.99R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
@@ -26,7 +26,7 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| SUI/USDT | B | compra | nao | proximo | 0.72 | 0.72 | aberto | — | — | — | 2026-12-07 00:06 |
+| SUI/USDT | B | compra | nao | proximo | 0.72 | 0.72 | +0.72 | 0.657 | 0.851 | 1 | 2026-12-07 00:06 |
 | SUI/USDT | B | compra | nao | proximo | 1.89 | 1.89 | -1.00 | 2.024 | 0.971 | 3 | 2026-12-06 17:06 |
 | SUI/USDT | B | compra | sim | proximo | 5.33 | 5.33 | -1.00 | 1.088 | 0.533 | 3 | 2026-12-06 13:06 |
 | ARB/USDT | B | compra | sim | proximo | 3.84 | 2.32 | +2.32 | 0.31 | 2.497 | 3 | 2026-12-06 07:06 |
