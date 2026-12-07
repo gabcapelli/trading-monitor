@@ -7,7 +7,7 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-06 (calendário de 2026-12-06)._
+_Atualizado em 2026-12-07 (calendário de 2026-12-07)._
 
 **Trades fechados:** 48 de 150 (32%)
 
@@ -22,12 +22,12 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | MOVE | 2026-12-10 | 3.4% | 2026-12-03 | 0.004416 |
 | BB | 2026-12-12 | 2.2% | 2026-12-05 | 0.003523 |
 | PUMP | 2026-12-12 | 1.3% | 2026-12-05 | 0.002204 |
+| SEI | 2026-12-14 | 1.5% | 2026-12-07 | 0.03104 |
 
 ## Próximas entradas (calendário atual)
 
 | Token | Desbloqueio | % da oferta | % insiders | Entrada prevista |
 |---|---|---|---|---|
-| SEI | 2026-12-14 | 1.5% | 89% | 2026-12-07 |
 | ARB | 2026-12-16 | 1.3% | 99% | 2026-12-09 |
 | IR | 2026-12-17 | 12.1% | 79% | 2026-12-10 |
 | ZK | 2026-12-18 | 2.3% | 100% | 2026-12-11 |
@@ -99,7 +99,7 @@ _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só 
 | GUN | 2026-10-01 | 7.0% | +1.06% | +2.42% | -1.03% | +1.13% |  |
 | ZORA | 2026-09-30 | 3.0% | -15.97% | -2.09% | +16.00% | +13.64% |  |
 
-<details><summary>Descartados (6)</summary>
+<details><summary>Descartados (8)</summary>
 
 - SPK 2026-10-15: conhecido tarde
 - OMNI 2026-10-18: perpetuo inativo (contrato liquidado; corrigido em 12/11/2026)
@@ -107,5 +107,7 @@ _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só 
 - SPK 2026-11-06: conhecido tarde
 - ZEST 2026-11-20: conhecido tarde
 - ARB 2026-11-26: conhecido tarde
+- FF 2026-11-29: conhecido tarde
+- FF 2026-11-30: conhecido tarde
 
 </details>
