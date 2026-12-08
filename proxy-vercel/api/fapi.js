@@ -10,7 +10,7 @@
 // Desde 05/10/2026 tambem a lista publica de anuncios da Binance (monitoring_paper.py):
 //   https://<projeto>.vercel.app/<PROXY_TOKEN>/cms?catalogId=49&pageNo=1&pageSize=20
 
-const PERMITIDOS = new Set(["klines", "fundingRate", "exchangeInfo"]);
+const PERMITIDOS = new Set(["klines", "fundingRate", "exchangeInfo", "premiumIndex", "openInterest", "depth"])  // os 3 ultimos: gravador_cripto.py (08/12/2026);
 
 export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).send("metodo");
