@@ -16,7 +16,7 @@ _Nada pendente._
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 2/24 | +6.19% |
 | [Launchpool](claude/launchpool-paper.md) | 0 | 0/20 | — |
 | [Airdrop / token novo](claude/airdrop-paper.md) | 0 | 0/30 | — |
-| [Competição de trading](claude/competicao-paper.md) | 0 | 0/30 | — |
+| [Competição de trading](claude/competicao-paper.md) | 1 | 0/30 | — |
 | [Sábado](claude/sabado-paper.md) | 0 | 11/104 | -1.29% |
 | [Setup A/B](claude/estudos-avulsos.md#setups-ab--encerrado-em-25092026) · encerrado | — | 34 | -0.13R |
 
@@ -32,10 +32,10 @@ _Nada abriu nem fechou._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.003745 | **+15.19%** | com hedge +4.16%; recompra 10/12 |
-| Desbloqueio | SEI | 07/12 | 0.03104 | 0.03228 | -3.99% | com hedge -3.51%; recompra 14/12 |
-| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.002409 | -9.30% | com hedge -5.10%; recompra 12/12 |
-| Desbloqueio | BB | 05/12 | 0.003523 | 0.004357 | **-23.67%** | com hedge -19.47%; recompra 12/12 |
+| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.003745 | **+15.19%** | com hedge +4.18%; recompra 10/12 |
+| Desbloqueio | SEI | 07/12 | 0.03104 | 0.03229 | -4.03% | com hedge -3.52%; recompra 14/12 |
+| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.002409 | -9.30% | com hedge -5.08%; recompra 12/12 |
+| Desbloqueio | BB | 05/12 | 0.003523 | 0.004356 | **-23.64%** | com hedge -19.42%; recompra 12/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
