@@ -1,0 +1,19 @@
+Avisos: 164; tokens fora por perp novo: 94; sem perp/preco: 295
+Trades: 91 em 56 avisos
+
+  DECIDE liq (vendido 7d)      avisos=56 trades=91 media -2.97% IC95 [-7.90, +1.53]
+  DECIDE excesso vs cesta      avisos=56 trades=91 media -1.66% IC95 [-5.47, +1.99]
+
+  descritivos (por trade):
+  liq por trade                      n= 91 media   -2.97% IC95 [  -7.70,   +1.39] mediana  +0.71% pior   -88.0% melhor  +32.3%
+  liq so 2024-26                     n=  3 media  +11.84% IC95 [  +4.13,  +16.36] mediana +15.04% pior    +4.1% melhor  +16.4%
+  exc so 2024-26                     n=  3 media   +4.09% IC95 [  -3.62,   +8.61] mediana  +7.29% pior    -3.6% melhor   +8.6%
+  liq 24h                            n= 91 media   +0.54% IC95 [  -0.99,   +2.07] mediana  +0.15% pior   -20.7% melhor  +26.4%
+  exc 24h                            n= 91 media   -0.08% IC95 [  -1.35,   +1.21] mediana  +0.48% pior   -19.8% melhor  +22.1%
+  liq 3d                             n= 91 media   -0.38% IC95 [  -2.99,   +2.12] mediana  +0.58% pior   -44.8% melhor  +29.4%
+  exc 3d                             n= 91 media   -0.37% IC95 [  -2.51,   +1.67] mediana  +1.49% pior   -36.8% melhor  +24.1%
+  liq placebo -30d                   n= 90 media   -2.19% IC95 [  -5.67,   +1.19] mediana  +0.10% pior   -52.4% melhor  +46.6%
+  exc placebo -30d                   n= 90 media   +0.68% IC95 [  -2.10,   +3.37] mediana  +2.76% pior   -42.3% melhor  +55.1%
+  por ano: 2020: -10.1% (n=18)  2021: -8.3% (n=23)  2022: +1.9% (n=24)  2023: +0.9% (n=23)  2024: +11.8% (n=3)
+
+DECISAO: NAO PASSA

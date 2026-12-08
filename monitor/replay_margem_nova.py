@@ -75,7 +75,7 @@ def trade(tk, av, cache):
     if not sym:
         return None
     serie = D.klines("futures/um", sym, av - 62 * DIA, av + 9 * DIA)
-    if not serie or serie[0][0] > av - 30 * DIA:
+    if not serie or min(serie) > av - 30 * DIA:
         return "novo"
     ti = (av // H + 1) * H
     r = {"token": tk, "sym": sym, "aviso": av}
