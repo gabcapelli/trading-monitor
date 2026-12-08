@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 08/12 01:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 08/12 02:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -31,10 +31,10 @@ _Nada abriu nem fechou._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.003738 | **+15.35%** | com hedge +3.33%; recompra 10/12 |
-| Desbloqueio | SEI | 07/12 | 0.03104 | 0.03139 | -1.13% | com hedge -1.78%; recompra 14/12 |
-| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.002332 | -5.81% | com hedge -2.79%; recompra 12/12 |
-| Desbloqueio | BB | 05/12 | 0.003523 | 0.004698 | **-33.35%** | com hedge -30.34%; recompra 12/12 |
+| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.003743 | **+15.24%** | com hedge +3.52%; recompra 10/12 |
+| Desbloqueio | SEI | 07/12 | 0.03104 | 0.0316 | -1.80% | com hedge -2.12%; recompra 14/12 |
+| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.002332 | -5.81% | com hedge -2.45%; recompra 12/12 |
+| Desbloqueio | BB | 05/12 | 0.003523 | 0.00475 | **-34.83%** | com hedge -31.47%; recompra 12/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
