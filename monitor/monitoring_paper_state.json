@@ -157,7 +157,9 @@
   291612,
   291656,
   291705,
-  291728
+  291728,
+  291730,
+  291733
  ],
  "trades": {
   "principal|BICO|286353": {
@@ -347,6 +349,56 @@
    "bruto": 11.299435028248595,
    "liq": 10.753364028248596,
    "excesso": 1.5390444314333571
+  },
+  "deslistagem|GLMR|291733": {
+   "braco": "deslistagem",
+   "token": "GLMR",
+   "anuncio_id": 291733,
+   "titulo": "Binance Will Delist GLMR, GNS, HEI, MOVR on 2026-12-22",
+   "release": 1796698811092,
+   "detectado": 1796699160000,
+   "status": "descartado",
+   "motivo": "perpetuo nao negociando"
+  },
+  "deslistagem|GNS|291733": {
+   "braco": "deslistagem",
+   "token": "GNS",
+   "anuncio_id": 291733,
+   "titulo": "Binance Will Delist GLMR, GNS, HEI, MOVR on 2026-12-22",
+   "release": 1796698811092,
+   "detectado": 1796699160000,
+   "status": "descartado",
+   "motivo": "sem perpetuo"
+  },
+  "deslistagem|HEI|291733": {
+   "braco": "deslistagem",
+   "token": "HEI",
+   "anuncio_id": 291733,
+   "titulo": "Binance Will Delist GLMR, GNS, HEI, MOVR on 2026-12-22",
+   "release": 1796698811092,
+   "detectado": 1796699160000,
+   "status": "aberto",
+   "sym": "HEIUSDT",
+   "entrada_ts": 1796699160000,
+   "p_in": 0.05407,
+   "btc_in": 46591.2,
+   "latencia_min": 6,
+   "saida_ts": 1796713200000
+  },
+  "deslistagem|MOVR|291733": {
+   "braco": "deslistagem",
+   "token": "MOVR",
+   "anuncio_id": 291733,
+   "titulo": "Binance Will Delist GLMR, GNS, HEI, MOVR on 2026-12-22",
+   "release": 1796698811092,
+   "detectado": 1796699160000,
+   "status": "aberto",
+   "sym": "MOVRUSDT",
+   "entrada_ts": 1796699160000,
+   "p_in": 0.5574,
+   "btc_in": 46591.2,
+   "latencia_min": 6,
+   "saida_ts": 1796713200000
   }
  }
 }

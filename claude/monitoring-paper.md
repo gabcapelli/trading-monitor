@@ -5,7 +5,7 @@
 > é detectado (5–65 min depois) e recomprar 24h após o anúncio. Custo 0.5% e funding real;
 > excesso sobre vender o BTC nos mesmos minutos. **Só reavaliar com 24 anúncios fechados.**
 
-_Atualizado em 07/12/2026 23:06 (Brasília)._
+_Atualizado em 08/12/2026 00:06 (Brasília)._
 
 ## Monitoring Tag (decide)
 
@@ -31,12 +31,19 @@ _Referência do estudo 38 (entrando com 60 min): +3.4% líquido._
 
 **Média por trade:** líquido +8.36% · excesso +8.73% · líquido positivo em 1/1
 
+| Token | Anúncio | Venda | Preço | Recompra |
+|---|---|---|---|---|
+| HEIUSDT | 08/12/2026 00:00 | +6 min | 0.05407 | 08/12/2026 04:00 |
+| MOVRUSDT | 08/12/2026 00:00 | +6 min | 0.5574 | 08/12/2026 04:00 |
+
 | Token | Anúncio | Latência | Bruto | Funding | Líquido | Excesso |
 |---|---|---|---|---|---|---|
 | EPICUSDT | 14/10/2026 03:00 | 6 min | +8.85% | +0.005% | +8.36% | +8.73% |
 
-<details><summary>Descartados (2)</summary>
+<details><summary>Descartados (4)</summary>
 
+- GLMR (deslistagem, 08/12/2026 00:00): perpetuo nao negociando
+- GNS (deslistagem, 08/12/2026 00:00): sem perpetuo
 - MITO (principal, 20/11/2026 03:00): perpetuo nao negociando
 - QUICK (deslistagem, 14/10/2026 03:00): perpetuo nao negociando
 
