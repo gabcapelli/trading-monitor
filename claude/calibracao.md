@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-08 14:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-08 15:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -26,7 +26,7 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| LINK/USDT | A | venda | nao | proximo | 1.93 | 1.93 | aberto | 0.614 | 0.632 | — | 2026-12-08 13:06 |
+| LINK/USDT | A | venda | nao | proximo | 1.93 | 1.93 | aberto | 0.668 | 0.957 | — | 2026-12-08 13:06 |
 | SUI/USDT | A | compra | nao | proximo | 1.54 | 1.16 | +1.16 | 0.998 | 1.214 | 2 | 2026-12-08 08:06 |
 | ARB/USDT | B | compra | nao | proximo | 0.51 | 0.20 | -1.00 | 1.126 | 0.151 | 1 | 2026-12-08 06:06 |
 | SUI/USDT | B | compra | nao | proximo | 0.31 | 0.31 | +0.31 | 0.157 | 0.871 | 1 | 2026-12-08 06:06 |
