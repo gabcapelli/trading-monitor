@@ -1,0 +1,95 @@
+
+==========================================================================================
+UNIVERSO A (descritivo)
+==========================================================================================
+  universo A: 20 pares
+
+  [PRIMARIA (reversao, H=3)]  trades 1019
+  liquido (custo)                    n=  1019 sem= 228 media  -1.323% IC95 [ -2.773,  +0.106]
+  absoluto (custo+funding)           n=  1019 sem= 228 media  -0.911% IC95 [ -2.299,  +0.482]
+  excesso transversal                n=  1019 sem= 228 media  +0.149% IC95 [ -0.308,  +0.594]
+  excesso mesmo par (descr.)         n=  1019 sem= 228 media  -1.092% IC95 [ -2.506,  +0.319]
+  so vendas: abs                     n=   527 sem=  59 media  -2.887% IC95 [ -5.199,  -0.587]
+  so vendas: excesso                 n=   527 sem=  59 media  +0.157% IC95 [ -0.633,  +0.912]
+  so compras: abs                    n=   492 sem= 181 media  +1.205% IC95 [ -0.013,  +2.486]
+  so compras: excesso                n=   492 sem= 181 media  +0.139% IC95 [ -0.345,  +0.636]
+
+  [reversao, H=1]  trades 1479
+  liquido (custo)                    n=  1479 sem= 229 media  -0.274% IC95 [ -0.916,  +0.512]
+  absoluto (custo+funding)           n=  1479 sem= 229 media  -0.086% IC95 [ -0.717,  +0.691]
+  excesso transversal                n=  1479 sem= 229 media  +0.080% IC95 [ -0.189,  +0.339]
+  excesso mesmo par (descr.)         n=  1479 sem= 229 media  -0.075% IC95 [ -0.708,  +0.684]
+  so vendas: abs                     n=   830 sem=  59 media  -0.935% IC95 [ -1.660,  -0.167]
+  so vendas: excesso                 n=   830 sem=  59 media  +0.227% IC95 [ -0.163,  +0.593]
+  so compras: abs                    n=   649 sem= 184 media  +1.000% IC95 [ +0.000,  +2.128]
+  so compras: excesso                n=   649 sem= 184 media  -0.110% IC95 [ -0.410,  +0.181]
+
+  [reversao, H=7]  trades 750
+  liquido (custo)                    n=   750 sem= 218 media  -2.738% IC95 [ -4.912,  -0.486]
+  absoluto (custo+funding)           n=   750 sem= 218 media  -2.052% IC95 [ -4.138,  +0.099]
+  excesso transversal                n=   750 sem= 218 media  +0.056% IC95 [ -1.077,  +1.339]
+  excesso mesmo par (descr.)         n=   750 sem= 218 media  -2.635% IC95 [ -4.708,  -0.479]
+  so vendas: abs                     n=   343 sem=  55 media  -6.891% IC95 [-10.845,  -2.655]
+  so vendas: excesso                 n=   343 sem=  55 media  -0.189% IC95 [ -2.483,  +2.390]
+  so compras: abs                    n=   407 sem= 173 media  +2.027% IC95 [ +0.236,  +3.847]
+  so compras: excesso                n=   407 sem= 173 media  +0.262% IC95 [ -0.659,  +1.274]
+
+  [PLACEBO funding -365d, H=3]  trades 855
+  liquido (custo)                    n=   855 sem= 194 media  +0.151% IC95 [ -0.928,  +1.198]
+  absoluto (custo+funding)           n=   855 sem= 194 media  +0.182% IC95 [ -0.893,  +1.234]
+  excesso transversal                n=   855 sem= 194 media  +0.224% IC95 [ -0.177,  +0.638]
+  excesso mesmo par (descr.)         n=   855 sem= 194 media  +0.442% IC95 [ -0.632,  +1.489]
+  so vendas: abs                     n=   493 sem=  63 media  -0.371% IC95 [ -2.073,  +1.247]
+  so vendas: excesso                 n=   493 sem=  63 media  +0.075% IC95 [ -0.439,  +0.617]
+  so compras: abs                    n=   362 sem= 147 media  +0.935% IC95 [ -0.155,  +2.042]
+  so compras: excesso                n=   362 sem= 147 media  +0.428% IC95 [ -0.178,  +1.044]
+  PRIMARIA fora de BTC/ETH/SOL: abs  n=   882 sem= 216 media  -1.034% IC95 [ -2.501,  +0.412]
+
+==========================================================================================
+UNIVERSO DE (DECIDE)
+==========================================================================================
+  universo DE: 368 pares
+
+  [PRIMARIA (reversao, H=3)]  trades 9345
+  liquido (custo)                    n=  9345 sem= 314 media  +0.078% IC95 [ -1.012,  +1.267]
+  absoluto (custo+funding)           n=  9345 sem= 314 media  +0.607% IC95 [ -0.478,  +1.795]
+  excesso transversal                n=  9345 sem= 314 media  +0.274% IC95 [ -0.022,  +0.608]
+  excesso mesmo par (descr.)         n=  9345 sem= 314 media  +0.353% IC95 [ -0.738,  +1.544]
+  so vendas: abs                     n=  3703 sem= 174 media  -0.724% IC95 [ -2.876,  +1.968]
+  so vendas: excesso                 n=  3703 sem= 174 media  +0.371% IC95 [ -0.048,  +0.831]
+  so compras: abs                    n=  5642 sem= 283 media  +1.481% IC95 [ +0.631,  +2.386]
+  so compras: excesso                n=  5642 sem= 283 media  +0.210% IC95 [ -0.206,  +0.708]
+
+  [reversao, H=1]  trades 13659
+  liquido (custo)                    n= 13659 sem= 315 media  +0.013% IC95 [ -0.487,  +0.544]
+  absoluto (custo+funding)           n= 13659 sem= 315 media  +0.248% IC95 [ -0.257,  +0.779]
+  excesso transversal                n= 13659 sem= 315 media  +0.090% IC95 [ -0.056,  +0.233]
+  excesso mesmo par (descr.)         n= 13659 sem= 315 media  +0.226% IC95 [ -0.274,  +0.758]
+  so vendas: abs                     n=  6037 sem= 180 media  -0.255% IC95 [ -1.142,  +0.789]
+  so vendas: excesso                 n=  6037 sem= 180 media  +0.192% IC95 [ -0.060,  +0.455]
+  so compras: abs                    n=  7622 sem= 285 media  +0.647% IC95 [ +0.221,  +1.115]
+  so compras: excesso                n=  7622 sem= 285 media  +0.010% IC95 [ -0.145,  +0.168]
+
+  [reversao, H=7]  trades 7043
+  liquido (custo)                    n=  7043 sem= 313 media  -0.744% IC95 [ -2.402,  +0.941]
+  absoluto (custo+funding)           n=  7043 sem= 313 media  +0.169% IC95 [ -1.457,  +1.857]
+  excesso transversal                n=  7043 sem= 313 media  +0.096% IC95 [ -0.346,  +0.568]
+  excesso mesmo par (descr.)         n=  7043 sem= 313 media  -0.344% IC95 [ -2.004,  +1.361]
+  so vendas: abs                     n=  2545 sem= 170 media  -2.441% IC95 [ -5.518,  +0.942]
+  so vendas: excesso                 n=  2545 sem= 170 media  +0.653% IC95 [ -0.074,  +1.405]
+  so compras: abs                    n=  4498 sem= 277 media  +1.646% IC95 [ +0.024,  +3.441]
+  so compras: excesso                n=  4498 sem= 277 media  -0.219% IC95 [ -0.812,  +0.457]
+
+  [PLACEBO funding -365d, H=3]  trades 6256
+  liquido (custo)                    n=  6256 sem= 275 media  +0.606% IC95 [ -0.311,  +1.559]
+  absoluto (custo+funding)           n=  6256 sem= 275 media  +0.617% IC95 [ -0.309,  +1.580]
+  excesso transversal                n=  6256 sem= 275 media  +0.152% IC95 [ -0.050,  +0.358]
+  excesso mesmo par (descr.)         n=  6256 sem= 275 media  +0.823% IC95 [ -0.103,  +1.777]
+  so vendas: abs                     n=  3062 sem= 124 media  +0.877% IC95 [ -0.945,  +2.671]
+  so vendas: excesso                 n=  3062 sem= 124 media  +0.272% IC95 [ -0.014,  +0.605]
+  so compras: abs                    n=  3194 sem= 243 media  +0.368% IC95 [ -0.407,  +1.097]
+  so compras: excesso                n=  3194 sem= 243 media  +0.037% IC95 [ -0.233,  +0.326]
+  PRIMARIA fora de BTC/ETH/SOL: abs  n=  9345 sem= 314 media  +0.607% IC95 [ -0.478,  +1.795]
+
+  DECISAO (DE, primaria): NAO PASSA
+  [127s]

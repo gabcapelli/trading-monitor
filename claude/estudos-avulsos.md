@@ -2084,3 +2084,9 @@ n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; 
 `monitor/replay_margem_nova.py` (pré-registro no docstring), log `claude/margem_nova.log`. 164 avisos "Binance Adds X on Cross/Isolated Margin" do catálogo 48, sem os pacotes de listagem (Earn/Futures/Convert) e sem perpétuo com menos de 30 dias. Vendido de aviso+1h até +7d.
 
 liq **−2.97%** IC95 [−7.9, +1.5]; excesso −1.66% [−5.5, +2.0]; 91 trades em 56 avisos; mediana +0.7%; pior −88%. 24h e 3d ≈ 0; placebo −30d igual (−2.2%). Por ano: 2020 −10%, 2021 −8%, 2022–23 ≈ +1%; desde 2024 a Binance só põe token na margem junto da listagem (n=3). Tornar o token emprestável não gera pressão vendedora mensurável.
+
+## Estudo 115 (08/12/2026) — funding extremo + reversão depois do dia a favor da multidão (Shek 2026) — NÃO PASSA
+
+`monitor/replay_funding_condicional.py` (pré-registro no docstring), log `claude/funding_condicional.log`. Ramo "reversão" de Shek ([SSRN 7520320](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7520320)); o ramo "continuação" é o estudo 27. Mesmo funding, janela e pisos do 27; vender com funding ≥ p95 e fechamento acima do de ontem, comprar no espelho; 3 dias.
+
+Universo DE, 9.345 trades em 314 semanas: abs **+0.61%** IC95 [−0.48, +1.80]; excesso +0.27% [−0.02, +0.61]. Placebo (funding de 365 dias antes) dá quase o mesmo (abs +0.62%, excesso +0.15%): o pouco que aparece vem do filtro de preço, não do funding. H=1 e H=7 ≈ 0. Fora de BTC/ETH/SOL igual à primária. "Só compras" abs +1.5% com IC>0 é beta e excesso zero. Família funding como timing (27, 103, 104, 115) encerrada.
