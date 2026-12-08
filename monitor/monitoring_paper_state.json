@@ -378,13 +378,19 @@
    "titulo": "Binance Will Delist GLMR, GNS, HEI, MOVR on 2026-12-22",
    "release": 1796698811092,
    "detectado": 1796699160000,
-   "status": "aberto",
+   "status": "fechado",
    "sym": "HEIUSDT",
    "entrada_ts": 1796699160000,
    "p_in": 0.05407,
    "btc_in": 46591.2,
    "latencia_min": 6,
-   "saida_ts": 1796713200000
+   "saida_ts": 1796713200000,
+   "p_out": 0.05864,
+   "btc_out": 47582.1,
+   "funding": 0.005,
+   "bruto": -8.45200665803587,
+   "liq": -8.94700665803587,
+   "excesso": -6.3252101814480035
   },
   "deslistagem|MOVR|291733": {
    "braco": "deslistagem",
@@ -393,13 +399,19 @@
    "titulo": "Binance Will Delist GLMR, GNS, HEI, MOVR on 2026-12-22",
    "release": 1796698811092,
    "detectado": 1796699160000,
-   "status": "aberto",
+   "status": "fechado",
    "sym": "MOVRUSDT",
    "entrada_ts": 1796699160000,
    "p_in": 0.5574,
    "btc_in": 46591.2,
    "latencia_min": 6,
-   "saida_ts": 1796713200000
+   "saida_ts": 1796713200000,
+   "p_out": 0.5369,
+   "btc_out": 47582.1,
+   "funding": 0.005,
+   "bruto": 3.6777897380696034,
+   "liq": 3.1827897380696033,
+   "excesso": 5.80458621465747
   }
  }
 }
