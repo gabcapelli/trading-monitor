@@ -1,0 +1,13 @@
+simbolos 926, com volume 897, dias no ranking 91
+simbolos com cobranca >= 0.3% no top 50 em out-nov: 22
+ESTUDO 104 -- hora antes da cobranca, |taxa| >= 0.3%, out-nov/2026
+  bruto   -0.004%  IC95 [-1.356, +1.115]  n=106
+  liquido -0.184%  IC95 [-1.536, +0.935]  n=106
+  excesso -0.017%  IC95 [-1.338, +1.107]  n=106
+  liquido out +0.617% (n=58) | nov -1.152% (n=48)
+  hora seguinte -1.901%  IC95 [-2.540, -1.101]  n=106
+  bruto compra: +0.407%  IC95 [-0.818, +1.273]  n=92
+  bruto venda: -2.705%  IC95 [-5.143, -0.105]  n=14
+  bruto taxa>=0.5%: +0.783%  IC95 [-0.313, +1.794]  n=53
+  por simbolo: [('BTWUSDT', 40), ('IRYSUSDT', 13), ('ONEUSDT', 13), ('SANDUSDT', 4), ('BRUSDT', 3), ('JCTUSDT', 3), ('KORUUSDT', 3), ('MMTUSDT', 3), ('SKHYNIXUSDT', 3), ('SNXXUSDT', 3)]
+  DECISAO: NAO PASSA

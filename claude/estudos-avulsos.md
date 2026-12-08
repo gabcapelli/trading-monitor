@@ -1994,3 +1994,87 @@ Principal (≥ US$ 10 mi): n=16, liq **−12.0%** IC [−48.5, +11.0], mediana +
 `monitor/replay_funding_hora.py` (pré-registro no docstring). Top 50 do dia, 2020-01 a 2026-09, funding com |taxa| ≥ 0.05%: operar contra o lado lotado de T−1h a T. Custo 0.18%.
 
 n=52.338: bruto **+0.015%** IC [−0.034, +0.066], líquido −0.165% (IC < 0); excesso sobre cobranças calmas +0.074% [−0.007, +0.153]. Metades negativas. O efeito existe só em taxas ≥ 0.3% (bruto +0.41% [+0.15, +0.68], n=5.513), recorte visto depois — se for testado, só em dado futuro (out/2026 em diante). Descritivo: na hora seguinte à cobrança o preço volta a favor do lado lotado (−0.20% para quem segue vendido), ou seja, há saída antes e volta depois, mas o vaivém (~0.2%) é do tamanho do custo.
+
+## Estudo 104 (04/12/2026) — a hora antes da cobrança, só funding ≥ 0,3%, em dado novo (out–nov/2026) — NÃO PASSA
+
+`monitor/replay_funding_hora_novo.py` (pré-registro no docstring, commit `4935238`, antes de baixar qualquer preço) · log `claude/funding_hora_novo.log`. É o teste em dado futuro do recorte que o 103 viu depois do resultado (bruto +0,41%, n=5.513). Regra do 103, limiar 0,3%, cobranças de 01/10 a 30/11/2026, top 50 de volume, custo 0,18%, bootstrap por semana, IC95. Tentativa única.
+
+n=106 (22 símbolos): bruto **−0,004%** IC [−1,36, +1,12]; líquido −0,18% [−1,54, +0,94]; excesso −0,02% [−1,34, +1,11]. Líquido +0,62% em outubro (n=58) e −1,15% em novembro (n=48). Compra +0,41% (n=92), venda −2,71% (n=14). Taxa ≥ 0,5%: +0,78% [−0,31, +1,79], n=53 (descritivo). Na hora seguinte, o mesmo lado perde −1,90% [−2,54, −1,10].
+
+**Veredito: NÃO PASSA.** O bruto de +0,41% do 103 não se repete (centro em zero). Poder baixo (n=106, IC de ±1,2%), mas o centro nem aponta na direção. Concentração: BTW tem 40 dos 106 eventos, IRYS e ONE 13 cada. Suposição registrada: o filtro de perpétuos de ação/commodity não foi aplicado (a API da Binance é bloqueada no ambiente de nuvem); SKHYNIX, KORU e SNXX aparecem com 3 eventos cada. **Encerra a família "funding na hora da cobrança"**: não variar limiar, hora ou horizonte.
+
+## Estudo 105 (04/12/2026) — vender o straddle de BTC de 24h antes de CPI, payroll e FOMC — NÃO PASSA
+
+`monitor/replay_straddle_macro.py` (pré-registro no docstring, commit `856cf9e`, antes de qualquer dado) · log `claude/straddle_macro.log`. Rodado no computador do Gabriel (a Deribit é bloqueada na nuvem). Straddle no dinheiro de 24h, preço sintético por Black-Scholes com DVOL horário − 2 pontos, entrada 60 min antes do evento, taxa 0,045%, placebo nos mesmos horários de dias úteis sem evento. Tentativa única; nenhuma linha de código mudou depois do pré-registro (só `pip install tzdata` no Windows).
+
+n=174 eventos (2021-04 a 2026-09): líquido **−0,02%** IC95 [−0,40, +0,34]; excesso sobre o placebo **−0,30%** [−0,69, +0,07]; prêmio médio 2,41% do spot. Metades +0,24% / −0,28%. CPI −0,01% (n=65), payroll +0,20% (n=65), FOMC −0,37% (n=44; excesso −0,65% [−1,36, −0,00]). Saída em 4h (descritivo): −0,37% [−0,49, −0,25]. Cinco piores: −13,8%, −9,8%, −8,8%, −7,2%, −7,1%.
+
+**Veredito: NÃO PASSA.** O prêmio de 2,4% é consumido pelo movimento realizado e o evento pior que um dia comum (excesso negativo, nunca positivo). Ressalva: o preço é sintético (DVOL de 30 dias, sem a curva a termo nem o spread real), então o nível absoluto é incerto. Não variar vencimento, antecedência nem tipo de evento sobre estes dados.
+
+## Estudo 106 (04/12/2026) — o fim de semana nos perpétuos de ação/ETF da Binance — NÃO PASSA
+
+`monitor/replay_fimdesemana_acoes.py` (pré-registro no docstring, commit `29c2468`, antes de baixar qualquer candle desses símbolos) · log `claude/fimdesemana_acoes.log`. Dado novo: perpétuos de ação/ETF existem na Binance desde 2026. W = movimento do perpétuo da sexta 16:00 NY à segunda 09:00 NY; com |W| ≥ 1% opera 2h (segunda 09:00–11:00 NY), contra (F) ou a favor (C), custo 0,18%, placebo de terça a quinta no mesmo horário, bootstrap por fim de semana, IC97,5% (Bonferroni 2). Universo de 30 tickers americanos fixado pelo nome.
+
+519 observações em 43 fins de semana: F bruto −0,11%, líquido −0,29% [−0,73, +0,17]; C bruto +0,11%, líquido −0,07% [−0,53, +0,37]; excessos −0,29% e −0,07%, ambos cruzando zero. Metades de F negativas (−0,06/−0,51); C inconsistente (−0,30/+0,15). Metais e energia (descritivo, 49 fins de semana): F líquido −0,36% com IC < 0; C ≈ 0.
+
+**Veredito: NÃO PASSA nos dois.** O centro bruto é ±0,1%, abaixo do custo, e o sinal muda de lado entre F e C sem que nenhum se sustente: o perpétuo não devolve nem prolonga o movimento do fim de semana nas 2 primeiras horas de bolsa. Limitações: só 43 fins de semana (IC largo, ±0,45%), correlacionados entre símbolos (o bootstrap por fim de semana já trata isso), e o custo de 0,18% pode ser alto para ações (spread real desconhecido). Não variar limiar, janela ou horário sobre estes dados.
+
+
+## Estudo 107 (04/12/2026) — troca de contrato / rebranding / redenominação anunciada pela Binance, vender o perpétuo — NÃO PASSA
+
+`monitor/replay_troca_token.py` (pré-registro no docstring, commit `1ac9eb98`, antes de medir qualquer retorno) · log `claude/troca_token.log`. Anúncios "Binance Will Support ... Swap/Rebranding/Redenomination/Migration" dos catálogos 48/49/161, 2020-01 a 2026-11; venda do perpétuo 60 min depois, saída em 7 dias, custo 0,18% + funding, placebo de 5 dias aleatórios.
+
+70 anúncios, mas só 21 com perpétuo (48 sem perpétuo, 1 sem candle), abaixo do n ≥ 30 pré-fixado. Líquido **−5,2%** IC95 [−27, +9]; excesso −5,0% [−28, +11]; mediana +3,3%, acerto 62%, pior SXP −199% (rebranding para Solar, mar/2023). Metades +4,6% / −14,2%. Por tipo (descritivo): swap +6,0% (n=12), rebranding −41% (n=5), redenominação +6,2% (n=4).
+
+**Veredito: NÃO PASSA (amostra curta e cauda de squeeze).** Mesmo filme dos estudos 28, 37 e 101: mediana positiva, cauda que destrói. "Só swap" foi visto depois do dado e tem n=12; não testar.
+
+## Estudo 108 (06/12/2026) — fim da competição de trading da Binance, vender o perpétuo — NÃO PASSA
+
+`monitor/replay_competicao.py`, pré-registrado, tentativa única. Avisos de "Trading Competition/Tournament" com um ticker (catálogos 93 e 49; `cache_anuncios/cat93.json`, corpos em `competicao_corpos.json`); fim = maior data dos "Period:" do corpo. Vendido de fim+1h a +7 dias, custo 0.18% e funding real.
+
+- n=85 (71 em 2026). **liq −0.56% IC95 [−5.5, +4.2]**, excesso +1.57% [−3.2, +6.3]; medianas +2.6% / +5.1%, pior −90%.
+- Descritivos: só Alpha (n=31) excesso +5.9% [−1.4, +13.1]; saída 3d +0.8%; placebo −30d −6.5% (IC < 0: os tokens sobem no mês antes do fim).
+- Achado lateral: **comprado durante a competição** perde −7.0% [−13.6, 0.0], excesso −9.9% [−16.8, −2.5] — o token cai enquanto a competição roda, não depois. É descritivo sobre estes eventos; vender no anúncio só pode ser testado em dado novo (anúncios a partir de 07/12/2026), não aqui.
+
+## Estudo 109 (06/12/2026) — devolução depois da listagem em KRW na Upbit, vender o perpétuo — NÃO PASSA
+
+`monitor/replay_upbit_devolucao.py`, pré-registrado, tentativa única. Eventos do estudo 41 (braço KRW, feed atualizado em 06/12), vendido de anúncio+24h a +7 dias, custo 0.18% e funding real.
+
+- n=44. **liq +1.96% IC95 [−5.0, +8.1]**, excesso +5.10% [−1.0, +9.9]; mediana +2.8%, pior −83%.
+- A alta existe (anúncio → +24h: +10.9%, IC > 0), mas **o placebo de 30 dias antes dá excesso +4.3% [+1.0, +7.7]**, quase o mesmo do sinal: o que aparece é a deriva comum das alts contra as majors, não devolução da listagem.
+- Descritivos com IC > 0 no excesso (entrada +2h +7.9%, saída 14d +8.8%) não decidem e esbarram no mesmo placebo. Não variar janela sobre estes eventos.
+- A ideia 2 da lista de 06/12 (alerta de investimento da Upbit) era repetição do estudo 39 e não foi rodada.
+
+**Papel do 108 (06/12/2026):** a pedido do Gabriel, a variante descritiva "vender no anúncio, recomprar no fim da competição" (n=78: líquido +6.7% [−0.4, +13.3], excesso +9.9% [+2.5, +16.8]) foi congelada e vai para papel só com anúncios novos: `monitor/competicao_paper.py` → `claude/competicao-paper.md`, meta 30 trades (~5–6 meses). Regra escolhida depois de ver o dado; não variar sobre os 78 eventos.
+
+## Estudo 110 (06/12/2026) — fim da margem na Binance, comprar até o fechamento forçado — SEM AMOSTRA
+
+`monitor/replay_fim_margem.py`, pré-registrado. No aviso "Binance Margin (And Loan) Will Delist", a Binance fecha à força as posições de margem e os empréstimos do token na hora marcada (empréstimo novo suspenso 3 dias antes): compra forçada de quem está vendido. Comprado no perp de aviso+1h até o corte; fora tokens com deslistagem de spot/perp colada.
+
+- **Correções de extração** (antes de olhar preço além da contagem): o filtro pegava avisos de futuros "USDT-Margined"; remoção só de par (fim do BUSD, X/BTC) não força recompra e saiu; regex de ticker corrigido.
+- Dos 42 avisos da Margem, **só 26** tiram o token da margem ou do empréstimo; com perp, **13 trades em 10 avisos**. Abaixo do mínimo de 30 avisos: SEM AMOSTRA.
+- Para registro (não decide): liq +6.6% IC [+1.0, +13.8] por aviso, excesso +2.6% [−3.6, +11.6]; 2025–26 (n=9) liq +2.2%, excesso 0; placebo −30d em zero. O líquido é puxado por 2022–23 e não sobrevive ao excesso.
+- A Binance faz ~5 avisos por ano com perp; não há amostra nem para papel em prazo razoável.
+
+## Estudo 111 (06/12/2026) — abertura do perp na Binance muito acima do pré-mercado da Hyperliquid, vender — SEM AMOSTRA
+
+`monitor/replay_premarket_hl.py`, pré-registrado (limiar de gap ≥ +20% contra o preço da Hyperliquid 24h antes; vendido 7d). Velas de 4h da HL em `monitor/cache_hl/velas4h/`.
+
+- Só **8 tokens** tiveram pré-mercado real na Hyperliquid ≥ 3 dias antes da abertura na Binance (2 com gap ≥ 20%). Em 69 a HL lista no mesmo dia que a Binance; em 119 a Binance vem antes (o bloco de −24,5 dias é o corte de 5.000 velas da API da HL, não pré-mercado).
+- Descritivo dos 8: liq +14% IC [−12, +35], mediana +21%, pior −70%. Não decide.
+- Em 2026 a Binance faz o próprio pré-mercado (estudo 101), então o caso "HL antes da Binance" tende a sumir. Sem papel.
+
+## Estudo 112 (06/12/2026) — perpétuo novo de moeda que já negociava no spot, vender até +24h — NÃO PASSA
+
+`monitor/replay_perp_moeda_antiga.py` (pré-registro no docstring). Ideia vinda de levantamento chinês (Odaily/Tencent, 19 casos: o pico vem no 1º minuto do anúncio). Anúncios "Futures Will Launch ... Perpetual" do catálogo 48 (até 01/10/2026); conta só moeda com spot USDT na Binance com volume no anúncio e 30 dias antes, e perp sem candle antes do anúncio. Vende o perp novo na 1ª hora cheia com volume (≥ anúncio+1h), recompra em anúncio+24h; custo 0.18% + funding; bootstrap por anúncio.
+
+- 77 trades em 70 anúncios. **Líquido +2.64% IC95 [−1.38, +6.73]; excesso +3.38% [−0.47, +7.31].**
+- Descritivos: o spot sobe +14.9% (mediana +9.7%) do anúncio até a entrada, ou seja, o movimento existe; mediana do trade +5.3%. Saídas 72h/7d: mediana +8 a +10%, mas squeezes até −269% zeram a média. Placebo −30d ≈ 0. Só 2025-26: n=16, +4.1%.
+- Mesmo padrão de sempre: trade típico ganha, cauda de squeeze no vendido destrói. Não variar a janela sobre estes eventos.
+
+## Estudo 113 (06/12/2026) — saída da Upbit, vender o perp da Binance do aviso até o fim real — SEM AMOSTRA
+
+`monitor/replay_upbit_ate_fim.py` (pré-registro no docstring). Eventos do estudo 40 (fim de suporte na Upbit); fim = data "(M/D HH:MM)" do título (KST), mediana 31 dias depois do aviso. Vendido de aviso+1h até floor(fim), custo 0.18% + funding, bootstrap por aviso. Só 23 avisos com perpétuo (< 30): SEM AMOSTRA.
+
+- Descritivo: líquido +5.6% [+0.8, +10.5] (mediana +1.4%), excesso +17.1% [+9.0, +25.6].
+- **Mas o placebo de 30 dias antes dá o mesmo ou mais** (líquido +12.2%, excesso +17.4%): é a deriva das alts esquecidas contra os majors, não o aviso. Mesma armadilha do 109. Não vale papel.

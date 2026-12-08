@@ -1,0 +1,17 @@
+==========================================================================================
+ESTUDO 107 -- troca de contrato/rebranding na Binance, vendido 7 dias
+==========================================================================================
+  anuncios 70 | descartados {'sem perpetuo': 48, 'sem candle': 1}
+  liquido   -5.22%  IC95 [-27.29, +9.19]  n=21
+  excesso   -5.01%  IC95 [-28.47, +11.33]  n=21
+  bruto -4.53% | mediana +3.27% | acerto 62% | pior -198.7%
+  metades: 1a +4.61% | 2a -14.15%
+  sem os 3 maiores: -10.66%
+  swap: +5.99%  IC95 [-2.43, +14.68]  n=12
+  rebranding: -41.26%  IC95 [-122.71, +7.91]  n=5
+  redenominacao: +6.21%  IC95 [-0.03, +12.44]  n=4
+  por ano: 2021 +5.29 (5) | 2022 -3.48 (3) | 2023 -22.86 (7) | 2024 +5.73 (6)
+  pior: SXPUSDT 2023-03-28 -198.7%
+  pior: FRONTUSDT 2024-08-19 -27.6%
+  pior: GALAUSDT 2023-05-10 -17.8%
+  DECISAO: NAO PASSA
