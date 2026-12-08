@@ -1,0 +1,15 @@
+Listagens HL desde 07/2023: sem perp Binance 33, perp novo 119, trades 4
+  DECIDE liq (vendido 7d)    semanas=4 trades=4 media +2.98% IC95 [-12.21, +18.40]
+  DECIDE excesso vs cesta    semanas=4 trades=4 media +6.06% IC95 [-7.48, +17.37]
+
+  descritivos (por trade):
+  liq 7d                             n=  4 media   +2.98% IC95 [ -12.21,  +18.40] mediana  +5.48% pior   -18.1% melhor  +24.5%
+  liq 1d                             n=  4 media   +4.76% IC95 [  -1.95,  +15.58] mediana  +1.46% pior    -3.1% melhor  +20.8%
+  exc 1d                             n=  4 media   +5.05% IC95 [  -0.47,  +13.64] mediana  +2.85% pior    -0.7% melhor  +18.3%
+  liq 3d                             n=  4 media   +2.76% IC95 [ -10.94,  +18.48] mediana  +1.57% pior   -15.1% melhor  +24.7%
+  exc 3d                             n=  4 media   +2.64% IC95 [  -6.70,  +13.95] mediana  +3.26% pior   -10.0% melhor  +19.2%
+  liq placebo -30d                   n=  4 media   +5.32% IC95 [  -2.45,  +13.08] mediana +10.11% pior    -4.9% melhor  +16.1%
+  exc placebo -30d                   n=  4 media   +1.14% IC95 [  -4.90,   +8.57] mediana  +1.80% pior    -6.4% melhor  +12.6%
+  por ano: 2023: +0.0% (n=1)  2024: -18.1% (n=1)  2025: +5.5% (n=1)  2026: +24.5% (n=1)
+
+DECISAO: SEM AMOSTRA

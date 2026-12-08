@@ -2090,3 +2090,7 @@ liq **−2.97%** IC95 [−7.9, +1.5]; excesso −1.66% [−5.5, +2.0]; 91 trades
 `monitor/replay_funding_condicional.py` (pré-registro no docstring), log `claude/funding_condicional.log`. Ramo "reversão" de Shek ([SSRN 7520320](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7520320)); o ramo "continuação" é o estudo 27. Mesmo funding, janela e pisos do 27; vender com funding ≥ p95 e fechamento acima do de ontem, comprar no espelho; 3 dias.
 
 Universo DE, 9.345 trades em 314 semanas: abs **+0.61%** IC95 [−0.48, +1.80]; excesso +0.27% [−0.02, +0.61]. Placebo (funding de 365 dias antes) dá quase o mesmo (abs +0.62%, excesso +0.15%): o pouco que aparece vem do filtro de preço, não do funding. H=1 e H=7 ≈ 0. Fora de BTC/ETH/SOL igual à primária. "Só compras" abs +1.5% com IC>0 é beta e excesso zero. Família funding como timing (27, 103, 104, 115) encerrada.
+
+## Estudo 116 (08/12/2026) — vender o perp da Binance quando a Hyperliquid lista o token — SEM AMOSTRA
+
+`monitor/replay_listagem_hl.py` (pré-registro no docstring), log `claude/listagem_hl.log`, datas em `cache_anuncios/hl_listagens.json` (1ª vela diária de cada moeda da HL, inclusive deslistadas). Desde 07/2023: 33 sem perp na Binance, **119 com perp da Binance com menos de 30 dias ou inexistente na data** (a HL lista primeiro: WIF, TAO, HYPE, VIRTUAL…), só 4 trades. Liq +3.0% IC [−12, +18]. Mecanismo inviável: a HL é quem lista na frente. O caminho inverso (HL primeiro → listagem na Binance depois) é a família do estudo 30/91 e do perp novo.
