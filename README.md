@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 08/12 20:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 08/12 21:07 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -10,7 +10,7 @@ _Nada pendente._
 
 | Estratégia | Abertos | Fechados | Média |
 |---|---|---|---|
-| [Desbloqueio](claude/unlock-paper.md) | 4 | 48/150 | +1.04% |
+| [Desbloqueio](claude/unlock-paper.md) | 5 | 48/150 | +1.04% |
 | [Perpétuo novo](claude/novos-paper.md) | 0 | 1/100 | +64.20% |
 | [Rompimento 48h](claude/continuacao-paper.md) · encerrado em 30/10/2026 | — | 33 | -9.12% |
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 2/24 | +6.19% |
@@ -26,23 +26,24 @@ _Nada pendente._
 
 <sub>Desde o fechamento das 21h (Brasília).</sub>
 
-_Nada abriu nem fechou._
+- Desbloqueio: vendeu ARB a 0.10357 (desbloqueio 16/12)
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.003653 | **+17.28%** | com hedge +5.28%; recompra 10/12 |
-| Desbloqueio | SEI | 07/12 | 0.03104 | 0.03141 | -1.19% | com hedge -1.82%; recompra 14/12 |
-| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.00237 | -7.53% | com hedge -4.50%; recompra 12/12 |
-| Desbloqueio | BB | 05/12 | 0.003523 | 0.004004 | **-13.65%** | com hedge -10.63%; recompra 12/12 |
+| Desbloqueio | MOVE | 03/12 | 0.004416 | 0.00368 | **+16.67%** | com hedge +4.53%; recompra 10/12 |
+| Desbloqueio | ARB | 09/12 | 0.10357 | 0.10324 | +0.32% | com hedge +0.36%; recompra 16/12 |
+| Desbloqueio | SEI | 07/12 | 0.03104 | 0.03129 | -0.81% | com hedge -1.59%; recompra 14/12 |
+| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.002368 | -7.44% | com hedge -4.58%; recompra 12/12 |
+| Desbloqueio | BB | 05/12 | 0.003523 | 0.004007 | **-13.74%** | com hedge -10.88%; recompra 12/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
 ## Próximos eventos
 
-- 09/12 · Desbloqueio: venda prevista de ARB
 - 10/12 · Desbloqueio: recompra de MOVE
+- 10/12 · Desbloqueio: venda prevista de IR
 - 11/12 · Sábado: entrada da cesta (21h)
 - 12/12 · Desbloqueio: recompra de BB, PUMP
 
