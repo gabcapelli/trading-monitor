@@ -6,7 +6,7 @@
 > **Regra escolhida depois de ver o dado** (descritivo do estudo 108); só vale o que for medido aqui.
 > **Só reavaliar com 30 trades fechados.**
 
-_Atualizado em 10/12/2026 08:06 (Brasília)._
+_Atualizado em 10/12/2026 09:06 (Brasília)._
 
 **Trades fechados:** 0 de 30 (0%)
 
@@ -15,4 +15,9 @@ _Referência (estudo 108, descritivo, n=78): +6.7% líquido, +9.9% de excesso, m
 | Token | Status | Venda em | Preço | Recompra em |
 |---|---|---|---|---|
 | BILL | aberto | 08/12/2026 08:06 | 0.003911 | 22/12/2026 10:00 |
-| STRN | agendado | 10/12/2026 08:06 | — | 24/12/2026 10:00 |
+
+<details><summary>Descartados (1)</summary>
+
+- Binance Alpha Trading Competition: Trade Saturn (STRN) and Share $200K (10/12/2026 08:00): sem perpetuo na hora da entrada
+
+</details>

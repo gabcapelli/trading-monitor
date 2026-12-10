@@ -83,9 +83,10 @@
    "titulo": "Binance Alpha Trading Competition: Trade Saturn (STRN) and Share $200K Worth of Rewards (2026-12-10)",
    "release": 1796900412204,
    "token": "STRN",
-   "status": "agendado",
+   "status": "descartado",
    "entrada_ts": 1796900760000,
-   "saida_ts": 1798117200000
+   "saida_ts": 1798117200000,
+   "motivo": "sem perpetuo na hora da entrada"
   }
  }
 }
