@@ -71,11 +71,13 @@
 "AMGNUSDT": 20755,
 "AMZNUSDT": 20493,
 "ANCUSDT": 19059,
+"ANDDUSDT": 20795,
 "ANETUSDT": 20714,
 "ANIMEUSDT": 20111,
 "ANKRUSDT": 18653,
 "ANTHROPICUSDT": 20606,
 "ANTUSDT": 18988,
+"ANUUUSDT": 20795,
 "APEUSDT": 19068,
 "API3USDT": 19045,
 "APLDUSDT": 20714,
@@ -251,6 +253,7 @@
 "CYBERUSDT": 19590,
 "CYPHUSDT": 20714,
 "CYSUSDT": 20434,
+"DAMDUSDT": 20795,
 "DAMUSDT": 20318,
 "DARUSDT": 19111,
 "DASHUSDT": 18296,
@@ -583,6 +586,7 @@
 "NUUSDT": 18921,
 "NVDAUSDT": 20538,
 "NVDLUSDT": 20698,
+"NVDUSDT": 20795,
 "NVOUSDT": 20605,
 "NXPCUSDT": 20223,
 "OBOLUSDT": 20215,
@@ -998,6 +1002,22 @@
 "status": "descartado",
 "tipo": "EQUITY"
 },
+"ANDDUSDT": {
+"d0": 20795,
+"entrada": 20797,
+"motivo": "nao-cripto (EQUITY)",
+"par": "ANDDUSDT",
+"status": "descartado",
+"tipo": "EQUITY"
+},
+"ANUUUSDT": {
+"d0": 20795,
+"entrada": 20797,
+"motivo": "nao-cripto (EQUITY)",
+"par": "ANUUUSDT",
+"status": "descartado",
+"tipo": "EQUITY"
+},
 "ARTYUSDT": {
 "d0": 20775,
 "entrada": 20777,
@@ -1205,6 +1225,14 @@
 "stop_px": 95.78999999999999,
 "tipo": "EQUITY"
 },
+"DAMDUSDT": {
+"d0": 20795,
+"entrada": 20797,
+"motivo": "nao-cripto (EQUITY)",
+"par": "DAMDUSDT",
+"status": "descartado",
+"tipo": "EQUITY"
+},
 "EIDOUSDT": {
 "d0": 20752,
 "entrada": 20754,
@@ -1407,6 +1435,14 @@
 "px_in": 35.49,
 "status": "descartado",
 "stop_px": 53.235,
+"tipo": "EQUITY"
+},
+"NVDUSDT": {
+"d0": 20795,
+"entrada": 20797,
+"motivo": "nao-cripto (EQUITY)",
+"par": "NVDUSDT",
+"status": "descartado",
 "tipo": "EQUITY"
 },
 "OKLOUSDT": {
@@ -1747,5 +1783,5 @@
 "tipo": "EQUITY"
 }
 },
-"ultimo_scan": 20796
+"ultimo_scan": 20797
 }

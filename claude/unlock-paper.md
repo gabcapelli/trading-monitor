@@ -7,11 +7,11 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-09 (calendário de 2026-12-09)._
+_Atualizado em 2026-12-10 (calendário de 2026-12-10)._
 
-**Trades fechados:** 48 de 150 (32%)
+**Trades fechados:** 49 de 150 (33%)
 
-**Média por trade:** puro +6.27% · com hedge +1.04% · hedge positivo em 27/48 (56%)
+**Média por trade:** puro +6.44% · com hedge +1.12% · hedge positivo em 28/49 (57%)
 
 _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.1%._
 
@@ -19,7 +19,6 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 
 | Token | Desbloqueio | % da oferta | Venda em (abertura) | Preço de entrada |
 |---|---|---|---|---|
-| MOVE | 2026-12-10 | 3.4% | 2026-12-03 | 0.004416 |
 | BB | 2026-12-12 | 2.2% | 2026-12-05 | 0.003523 |
 | PUMP | 2026-12-12 | 1.3% | 2026-12-05 | 0.002204 |
 | SEI | 2026-12-14 | 1.5% | 2026-12-07 | 0.03104 |
@@ -29,7 +28,6 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 
 | Token | Desbloqueio | % da oferta | % insiders | Entrada prevista |
 |---|---|---|---|---|
-| IR | 2026-12-17 | 12.1% | 79% | 2026-12-10 |
 | ZK | 2026-12-18 | 2.3% | 100% | 2026-12-11 |
 | KAITO | 2026-12-20 | 3.4% | 53% | 2026-12-13 |
 | LISTA | 2026-12-21 | 4.9% | 76% | 2026-12-14 |
@@ -43,6 +41,7 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | MAV | 2027-01-01 | 4.0% | 84% | 2026-12-25 |
 | ZETA | 2027-01-02 | 2.5% | 51% | 2026-12-26 |
 | STO | 2027-01-03 | 4.3% | 61% | 2026-12-27 |
+| MOVE | 2027-01-09 | 3.3% | 70% | 2027-01-02 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 
@@ -50,6 +49,7 @@ _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só 
 
 | Token | Desbloqueio | % da oferta | Retorno do token | Cesta | Puro | Com hedge | Obs. |
 |---|---|---|---|---|---|---|---|
+| MOVE | 2026-12-10 | 3.4% | -16.69% | -9.98% | +14.96% | +4.86% |  |
 | WET | 2026-12-04 | 45.6% | -2.13% | -1.17% | +2.19% | +0.84% |  |
 | STO | 2026-12-03 | 4.5% | -0.98% | -0.52% | +1.00% | +0.28% |  |
 | ZETA | 2026-12-02 | 2.6% | +8.07% | +3.46% | -8.04% | -4.78% |  |
@@ -99,7 +99,7 @@ _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só 
 | GUN | 2026-10-01 | 7.0% | +1.06% | +2.42% | -1.03% | +1.13% |  |
 | ZORA | 2026-09-30 | 3.0% | -15.97% | -2.09% | +16.00% | +13.64% |  |
 
-<details><summary>Descartados (8)</summary>
+<details><summary>Descartados (9)</summary>
 
 - SPK 2026-10-15: conhecido tarde
 - OMNI 2026-10-18: perpetuo inativo (contrato liquidado; corrigido em 12/11/2026)
@@ -109,5 +109,6 @@ _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só 
 - ARB 2026-11-26: conhecido tarde
 - FF 2026-11-29: conhecido tarde
 - FF 2026-11-30: conhecido tarde
+- IR 2026-12-17: perpetuo inativo
 
 </details>
