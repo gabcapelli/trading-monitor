@@ -61,7 +61,8 @@
   292067,
   292098,
   292119,
-  292134
+  292134,
+  292151
  ],
  "trades": {
   "291880": {
@@ -75,6 +76,16 @@
    "saida_ts": 1797944400000,
    "sym": "BILLUSDT",
    "p_in": 0.003911
+  },
+  "292151": {
+   "anuncio_id": 292151,
+   "code": "c60cf576f4f84d258e62300547caf88b",
+   "titulo": "Binance Alpha Trading Competition: Trade Saturn (STRN) and Share $200K Worth of Rewards (2026-12-10)",
+   "release": 1796900412204,
+   "token": "STRN",
+   "status": "agendado",
+   "entrada_ts": 1796900760000,
+   "saida_ts": 1798117200000
   }
  }
 }
