@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 10/12 20:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 10/12 21:07 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -10,7 +10,7 @@ _Nada pendente._
 
 | Estratégia | Abertos | Fechados | Média |
 |---|---|---|---|
-| [Desbloqueio](claude/unlock-paper.md) | 4 | 49/150 | +1.12% |
+| [Desbloqueio](claude/unlock-paper.md) | 5 | 49/150 | +1.12% |
 | [Perpétuo novo](claude/novos-paper.md) | 0 | 1/100 | +64.20% |
 | [Rompimento 48h](claude/continuacao-paper.md) · encerrado em 30/10/2026 | — | 33 | -9.12% |
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 2/24 | +6.19% |
@@ -26,24 +26,25 @@ _Nada pendente._
 
 <sub>Desde o fechamento das 21h (Brasília).</sub>
 
-- Desbloqueio: recomprou MOVE: puro +14.96%, com hedge +4.86%
+- Desbloqueio: vendeu ZK a 0.005781 (desbloqueio 18/12)
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09675 | +6.58% | com hedge +4.56%; recompra 16/12 |
-| Desbloqueio | SEI | 07/12 | 0.03104 | 0.02974 | +4.19% | com hedge +1.14%; recompra 14/12 |
-| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.002379 | -7.94% | com hedge -7.42%; recompra 12/12 |
-| Desbloqueio | BB | 05/12 | 0.003523 | 0.00403 | **-14.39%** | com hedge -13.87%; recompra 12/12 |
+| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09692 | +6.42% | com hedge +4.29%; recompra 16/12 |
+| Desbloqueio | SEI | 07/12 | 0.03104 | 0.0296 | +4.64% | com hedge +1.51%; recompra 14/12 |
+| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005766 | +0.26% | com hedge +0.14%; recompra 18/12 |
+| Desbloqueio | PUMP | 05/12 | 0.002204 | 0.002377 | -7.85% | com hedge -7.42%; recompra 12/12 |
+| Desbloqueio | BB | 05/12 | 0.003523 | 0.003959 | **-12.38%** | com hedge -11.95%; recompra 12/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
 ## Próximos eventos
 
-- 11/12 · Desbloqueio: venda prevista de ZK
 - 11/12 · Sábado: entrada da cesta (21h)
 - 12/12 · Desbloqueio: recompra de BB, PUMP
+- 13/12 · Desbloqueio: venda prevista de KAITO
 - 14/12 · Desbloqueio: recompra de SEI
 
 ## Outros
