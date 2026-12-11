@@ -1,4 +1,4 @@
-# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-11 07:06 BRT
+# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-11 08:06 BRT
 
 > Gerado por `monitor/fetch_and_check.py` via GitHub Actions, sem chamar a API do Claude. Registra fatos objetivos; a interpretacao qualitativa fica a seu criterio (ou cole este arquivo + o log numa conversa do Claude).
 
@@ -8,13 +8,13 @@
 
 | Par | Tendencia 4h | Close 1h | Funding | Zona / setup candidato | Status |
 |---|---|---|---|---|---|
-| BTC/USDT | alta | 46837.8 | -0.0057% | Setup B (compra) 46055.9-46297.3 (1/3 toques, 1/8 candles) | zona_mapeada_setup_B |
-| ETH/USDT | alta | 1453.7 | 0.0009% | — | sem_zona |
-| SOL/USDT | alta | 57.30 | 0.0018% | — | sem_zona |
-| XRP/USDT | alta | 0.78170 | 0.0035% | — | descartado_rr_baixo_setup_B |
-| DOGE/USDT | alta | 0.04736 | 0.0053% | Setup B (compra) 0.04756-0.04782 (0/3 toques, 5/8 candles) | zona_mapeada_setup_B |
-| ARB/USDT | lateral | 0.09530 | -0.0063% | — | sem_zona |
-| WLD/USDT | lateral | 0.20090 | -0.0311% | — | descartado_rr_baixo_setup_B |
-| SUI/USDT | lateral | 0.57310 | -0.0014% | — | sem_zona |
-| UNI/USDT | baixa | 3.7460 | 0.0011% | — | sem_zona |
-| LINK/USDT | alta | 7.0920 | -0.0060% | — | sem_zona |
+| BTC/USDT | alta | 46816.8 | -0.0046% | Setup B (compra) 46055.9-46297.3 (1/3 toques, 2/8 candles) | zona_mapeada_setup_B |
+| ETH/USDT | alta | 1460.3 | 0.0008% | — | sem_zona |
+| SOL/USDT | alta | 57.32 | 0.0014% | — | sem_zona |
+| XRP/USDT | alta | 0.78030 | 0.0051% | — | sem_zona |
+| DOGE/USDT | alta | 0.04754 | 0.0065% | — | invalidado_setup_B |
+| ARB/USDT | lateral | 0.09688 | -0.0005% | — | sem_zona |
+| WLD/USDT | lateral | 0.20150 | -0.0275% | Setup B (compra) 0.19882-0.20018 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| SUI/USDT | lateral | 0.57770 | 0.0004% | Setup B (compra) 0.57693-0.58027 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| UNI/USDT | baixa | 3.7960 | -0.0006% | — | sem_zona |
+| LINK/USDT | alta | 7.0960 | -0.0061% | — | sem_zona |
