@@ -4,7 +4,7 @@
     "BTC-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1796961600000,
+      "last_1h_ts": 1796965200000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -20,7 +20,7 @@
     "ETH-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1796961600000,
+      "last_1h_ts": 1796965200000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -36,7 +36,7 @@
     "SOL-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1796961600000,
+      "last_1h_ts": 1796965200000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -52,7 +52,7 @@
     "XRP-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1796961600000,
+      "last_1h_ts": 1796965200000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "compra": {
@@ -73,12 +73,12 @@
         "level": 0.04769,
         "zone_low": 0.04756017857142857,
         "zone_high": 0.047819821428571434,
-        "candles_since_creation": 0,
+        "candles_since_creation": 1,
         "touches": 0,
         "created_at": 1796961600000,
         "last_touch_ts": 1796961600000
       },
-      "last_1h_ts": 1796961600000,
+      "last_1h_ts": 1796965200000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -94,7 +94,7 @@
     "ARB-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1796961600000,
+      "last_1h_ts": 1796965200000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -115,12 +115,12 @@
         "level": 0.1995,
         "zone_low": 0.1987732142857143,
         "zone_high": 0.20022678571428573,
-        "candles_since_creation": 1,
-        "touches": 0,
+        "candles_since_creation": 0,
+        "touches": 1,
         "created_at": 1796958000000,
-        "last_touch_ts": 1796958000000
+        "last_touch_ts": 1796965200000
       },
-      "last_1h_ts": 1796961600000,
+      "last_1h_ts": 1796965200000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "compra": {
@@ -142,11 +142,11 @@
         "zone_low": 0.5703946428571429,
         "zone_high": 0.5738053571428572,
         "candles_since_creation": 0,
-        "touches": 1,
+        "touches": 2,
         "created_at": 1796958000000,
-        "last_touch_ts": 1796961600000
+        "last_touch_ts": 1796965200000
       },
-      "last_1h_ts": 1796961600000,
+      "last_1h_ts": 1796965200000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -160,9 +160,19 @@
       }
     },
     "UNI-USDT-SWAP": {
-      "status": "sem_zona",
-      "zone": null,
-      "last_1h_ts": 1796961600000,
+      "status": "zona_mapeada_setup_A",
+      "zone": {
+        "setup": "A",
+        "direction": "venda",
+        "level": 3.693,
+        "zone_low": 3.6813928571428574,
+        "zone_high": 3.7046071428571428,
+        "candles_since_creation": 0,
+        "touches": 0,
+        "created_at": 1796965200000,
+        "last_touch_ts": 1796965200000
+      },
+      "last_1h_ts": 1796965200000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -176,19 +186,9 @@
       }
     },
     "LINK-USDT-SWAP": {
-      "status": "zona_mapeada_setup_B",
-      "zone": {
-        "setup": "B",
-        "direction": "compra",
-        "level": 7.104,
-        "zone_low": 7.082892857142857,
-        "zone_high": 7.125107142857143,
-        "candles_since_creation": 0,
-        "touches": 1,
-        "created_at": 1796958000000,
-        "last_touch_ts": 1796961600000
-      },
-      "last_1h_ts": 1796961600000,
+      "status": "invalidado_setup_B",
+      "zone": null,
+      "last_1h_ts": 1796965200000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -196,8 +196,8 @@
           "until_ts": 1796832000000
         },
         "compra": {
-          "level": 7.965,
-          "until_ts": 1796450400000
+          "level": 7.104,
+          "until_ts": 1796994000000
         }
       }
     }
