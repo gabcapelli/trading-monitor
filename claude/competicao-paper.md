@@ -6,7 +6,7 @@
 > **Regra escolhida depois de ver o dado** (descritivo do estudo 108); só vale o que for medido aqui.
 > **Só reavaliar com 30 trades fechados.**
 
-_Atualizado em 11/12/2026 09:06 (Brasília)._
+_Atualizado em 11/12/2026 10:06 (Brasília)._
 
 **Trades fechados:** 0 de 30 (0%)
 
