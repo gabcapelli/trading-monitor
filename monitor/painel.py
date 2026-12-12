@@ -64,7 +64,7 @@ def _hm(ms):
     return datetime.fromtimestamp(ms / 1000, BRT).strftime("%d/%m %H:%M")
 
 
-def hoje_e_abertos(hoje, un, nv, mt, ct, sb_est, px, lp=(), vm=(), ad=(), cp=()):
+def hoje_e_abertos(hoje, un, nv, mt, ct, sb_est, px, lp=(), vm=(), ad=(), cp=(), fo=()):
     """Linhas de 'Hoje' (o que abriu/fechou desde as 21h de Brasilia = dia UTC) e
     'Abertos agora' (cada posicao aberta a preco de mercado, bruto)."""
     dia_ms = lambda ms: ms // 86_400_000
@@ -96,11 +96,19 @@ def hoje_e_abertos(hoje, un, nv, mt, ct, sb_est, px, lp=(), vm=(), ad=(), cp=())
             ev.append("Virada do mês: comprar WIN no fechamento de hoje")
         if br(t["venda"]) == dia_br and t["status"] in ("aberto", "fechado"):
             ev.append("Virada do mês: vender WIN no fechamento de hoje")
+    for t in fo:
+        if br(t["venda"]) == dia_br and t["status"] in ("aguardando", "aberto"):
+            ev.append(f"Follow-on B3: vender {t['ticker']} no fechamento de hoje")
+        if br(t["recompra"]) == dia_br and t["status"] in ("aberto", "fechado"):
+            ev.append(f"Follow-on B3: recomprar {t['ticker']} no fechamento de hoje")
 
     linhas = []          # (estrategia, ativo, desde, entrada, retorno bruto ou None, obs)
     for t in vm:
         if t["status"] == "aberto":
             linhas.append(("Virada do mês", "Ibovespa", br(t["compra"]), t["p_in"], None, f"saída {br(t['venda'])}"))
+    for t in fo:
+        if t["status"] == "aberto":
+            linhas.append(("Follow-on B3", t["ticker"], br(t["venda"]), t["p_in"], None, f"vendido; recompra {br(t['recompra'])}"))
     ret = lambda sym, p0, lado: (lado * (px[sym] / p0 - 1)) if sym in px and p0 else None
     for t in un:
         if t["status"] != "aberto":
@@ -165,6 +173,10 @@ def main():
     vm_ab = [t for t in vm if t["status"] == "aberto"]
     vm_fe = [t for t in vm if t["status"] == "fechado"]
     m_vm = (sum(t["liq"] for t in vm_fe) / len(vm_fe)) if vm_fe else None
+    fo = list(_json("followon_paper_state.json").get("trades", {}).values())
+    fo_ab = [t for t in fo if t["status"] == "aberto"]
+    fo_fe = [t for t in fo if t["status"] == "fechado"]
+    m_fo = (sum(t["liq"] for t in fo_fe) / len(fo_fe)) if fo_fe else None
     ct = _json("continuacao_paper_state.json").get("trades", [])
     ct_ab = [t for t in ct if t["status"] == "aberto"]
     ct_fe = [t for t in ct if t["status"] == "fechado"]
@@ -220,6 +232,8 @@ def main():
           f"{'—' if m_cp is None else _pct(m_cp / 100)} |",
           f"| [Virada do mês](claude/virada-mes-paper.md) | {len(vm_ab)} | {len(vm_fe)}/24 | "
           f"{'—' if m_vm is None else _pct(m_vm / 100)} |",
+          f"| [Follow-on B3](claude/followon-paper.md) | {len(fo_ab)} | {len(fo_fe)}/30 | "
+          f"{'—' if m_fo is None else _pct(m_fo / 100)} |",
           f"| [Sábado](claude/sabado-paper.md) · encerrado em 12/12/2026 | — | {len(sab)} | {'—' if m_sb is None else _pct(m_sb)} |",
           (f"| [Setup A/B](claude/estudos-avulsos.md#setups-ab--encerrado-em-25092026) · encerrado | — | {len(fech)} | "
            f"{'—' if m_d is None else f'{m_d:+.2f}R'} |" if M.SETUP_AB_ENCERRADO else
@@ -227,10 +241,10 @@ def main():
            f"{'—' if m_d is None else f'{m_d:+.2f}R'} |"),
           "",
           "<sub>Média: Setup A/B em R por trade; desbloqueio com hedge; perpétuo novo com stop; "
-          "Monitoring Tag, Launchpool, Airdrop e Competição líquidos (Monitoring Tag fechado em anúncios); virada do mês líquida do CDI; sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>"]
+          "Monitoring Tag, Launchpool, Airdrop e Competição líquidos (Monitoring Tag fechado em anúncios); virada do mês líquida do CDI; follow-on B3 líquido (com BTC real); sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>"]
 
     hoje = int(agora.timestamp()) // 86400
-    L += hoje_e_abertos(hoje, list(un), list(nv), mt, ct, sb_est, precos(), lp, vm, ad, cp)
+    L += hoje_e_abertos(hoje, list(un), list(nv), mt, ct, sb_est, precos(), lp, vm, ad, cp, fo)
 
     prox = []            # (dia, texto), os mais proximos primeiro
     for d in sorted({t["t0"] for t in un_ab}):
@@ -247,6 +261,9 @@ def main():
     prox += [(epoca(t["compra"]), "Virada do mês: comprar WIN no fechamento") for t in vm
              if t["status"] == "aguardando" and epoca(t["compra"]) > hoje]
     prox += [(epoca(t["venda"]), "Virada do mês: vender WIN no fechamento") for t in vm_ab]
+    prox += [(epoca(t["venda"]), f"Follow-on B3: vender {t['ticker']} no fechamento") for t in fo
+             if t["status"] == "aguardando" and epoca(t["venda"]) > hoje]
+    prox += [(epoca(t["recompra"]), f"Follow-on B3: recomprar {t['ticker']} no fechamento") for t in fo_ab]
     for nome, ts in (("Monitoring Tag", mt_ab), ("Launchpool", lp_ab), ("Airdrop", ad_ab), ("Competição", cp_ab)):
         for t in ts:
             prox.append((t["saida_ts"] // 86_400_000, f"{nome}: saída de {t['sym'][:-4]} ({_hm(t['saida_ts'])})"))
