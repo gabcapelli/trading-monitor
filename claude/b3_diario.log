@@ -1,0 +1,39 @@
+
+=== ESTUDO 119: REVERSAO DO SPREAD ON/PN ===
+  PETR: n= 178 liq -0.35% bruto +0.22% desde 2000
+  ITUB: n=  57 liq -0.71% bruto -0.12% desde 2010
+  BBDC: n=  91 liq -0.56% bruto +0.02% desde 2009
+  GGBR: n=   9 liq -0.48% bruto +0.12% desde 2006
+  CMIG: n=  29 liq -1.29% bruto -0.70% desde 2012
+  USIM: n=  51 liq +0.81% bruto +1.37% desde 2006
+  BRAP: n=  31 liq +0.81% bruto +1.33% desde 2000
+  GOAU: sem trade (liquidez)
+  ITSA: sem trade (liquidez)
+Descartados por erro de dado: 1
+LIQUIDO (decide)      n=  446 media  -0.29% IC [ -0.63,  +0.07]
+bruto                 n=  446 media  +0.28% IC [ -0.05,  +0.63]
+liquido 2015-2026     n=  216 media  -0.47% IC [ -1.00,  +0.15]
+liquido ate 2014      n=  230 media  -0.12% IC [ -0.54,  +0.29]
+duracao mediana 20.0 pregoes | positivos 200/446
+DECISAO 119: NAO PASSA
+
+=== ESTUDO 120: VIRADA DO MES NO IBOVESPA ===
+Eventos: 323 | media diaria fora da janela +0.016%
+LIQUIDO (decide)      n=  323 media  +0.51% IC [ +0.13,  +0.89]
+EXCESSO (decide)      n=  323 media  +0.68% IC [ +0.30,  +1.06]
+bruto                 n=  323 media  +0.74% IC [ +0.36,  +1.12]
+excesso 2000-2014     n=  180 media  +0.90% IC [ +0.36,  +1.43]
+liquido 2000-2014     n=  180 media  +0.70% IC [ +0.16,  +1.24]
+excesso 2015-2026     n=  143 media  +0.41% IC [ -0.08,  +0.91]
+liquido 2015-2026     n=  143 media  +0.27% IC [ -0.22,  +0.77]
+DECISAO 120: PASSA
+
+=== ESTUDO 121: VENCIMENTO MENSAL DAS OPCOES SOBRE IBOVESPA ===
+Vencimentos: 323 | quartas de controle: 1042
+PRE: evento +0.071% | controle +0.095% | direcao VENDIDO
+  excesso (IC98.75) n=  323 media  -0.02% IC [ -0.28,  +0.22] | 2015-2026 -0.043%
+  liquido (IC98.75) n=  323 media  -0.08% IC [ -0.32,  +0.18]
+POS: evento -0.070% | controle +0.059% | direcao VENDIDO
+  excesso (IC98.75) n=  323 media  -0.13% IC [ -0.38,  +0.11] | 2015-2026 -0.106%
+  liquido (IC98.75) n=  323 media  +0.07% IC [ -0.17,  +0.31]
+DECISAO 121: NAO PASSA

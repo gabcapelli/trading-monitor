@@ -2123,3 +2123,29 @@ Universo DE, 9.345 trades em 314 semanas: abs **+0.61%** IC95 [−0.48, +1.80]; 
 Descritivo, sem poder de decisão e sem poder virar regra sobre estes eventos: o braço B (vendido do upgrade até +24h) deu **excesso +0.84% [+0.28, +1.40]**, mas o líquido fica em +0.11% [−0.58, +0.81], e o placebo de −30 dias do braço A deu excesso −1.21% [−2.16, −0.27], ou seja, os mesmos tokens já rendiam menos que o BTC na mesma janela 30 dias antes. Provável deriva de token fraco (leitura do estudo 37), não testada aqui. Família "upgrade de rede" encerrada.
 
 **Varredura do GitHub (12/12/2026) — o que ela mostrou:** nenhum repositório público trouxe regra nova que passasse. Os repositórios de pesquisa pré-registrada achados (viter999, Rickhaar, rjneibi, Gordo-LAS) dão nulo nas mesmas famílias dos estudos 27, 31, 34, 44, 52, 56, 74/75 e 103/104. O do viter999 inclusive reprova a arbitragem de funding Hyperliquid × Binance (−63.8 bps por par depois de 84 bps de custo), o que reforça a fragilidade do 44. Quase todo o resto é bot sem validação.
+
+## Estudos 119 a 121 (12/12/2026) — bateria na B3 com dado diário
+
+`monitor/replay_b3_diario.py` (pré-registro no commit `96951492`, antes de calcular retorno), log `claude/b3_diario.log`, dado congelado em `monitor/cache_b3/` (Yahoo diário e CDI do BC, até 11/12/2026).
+
+### 119, reversão do spread ON/PN — NÃO PASSA
+9 pares, entrada em |z| ≥ 2 (janela de 60 dias), saída no z = 0 ou em 20 pregões, custo 0.40% mais aluguel de 3% a.a. 446 trades: líquido −0.29% [−0.63, +0.07], bruto +0.28% [−0.05, +0.63], 2015–26 −0.47%. Metade sai pelo tempo (duração mediana 20 pregões). USIM e BRAP positivos; não escolher par depois de ver o dado.
+
+### 120, virada do mês no Ibovespa — PASSA (enfraquecido nos últimos anos)
+Compra no fechamento do penúltimo pregão do mês e vende no fechamento do 3º pregão do mês seguinte, 2000–2026, líquido do CDI e de 0.05% (operação em WIN). 323 eventos.
+
+| Medida | Média por evento | IC95 |
+|---|---|---|
+| **Líquido (decide)** | +0.51% | [+0.13, +0.89] |
+| **Excesso sobre os outros dias (decide)** | +0.68% | [+0.30, +1.06] |
+| Excesso 2015–2026 | +0.41% | [−0.08, +0.91] |
+| Líquido 2015–2026 | +0.27% | [−0.22, +0.77] |
+
+**Veredito: PASSA** pelo critério fixado (líquido e excesso com IC > 0 e excesso de 2015–26 positivo). É a primeira regra da B3 a passar, e é um efeito conhecido na literatura (Lakonishok e Smidt).
+
+Checagens descritivas depois do resultado (nenhuma mudou a regra): o Ipeadata dá o mesmo +0.51% nos 323 meses; o BOVA11 dá +0.34% contra +0.35% do índice em 216 meses; mediana +0.31%, 171 de 323 positivos; sem os 10 melhores meses sobra +0.19%. Por período: 2000–04 +1.07%, 2005–09 +1.03%, 2010–14 +0.01%, 2015–19 +0.58%, **2020–26 +0.05%**.
+
+Fragilidades: o efeito recente é pequeno e o IC de 2015–26 cruza zero; em 12 eventos por ano dá cerca de +6% ao ano acima do CDI na média histórica e +3% em 2015–26, sem alavancagem, abaixo da meta de 20–50%. **Não variar a janela (outros dias, filtro por mês) sobre estes dados.**
+
+### 121, vencimento mensal das opções sobre Ibovespa — NÃO PASSA
+323 vencimentos contra 1042 quartas de controle, IC98.75. Antes: excesso −0.02% [−0.28, +0.22]. Depois: excesso −0.13% [−0.38, +0.11]. Família encerrada.
