@@ -2094,3 +2094,32 @@ Universo DE, 9.345 trades em 314 semanas: abs **+0.61%** IC95 [−0.48, +1.80]; 
 ## Estudo 116 (08/12/2026) — vender o perp da Binance quando a Hyperliquid lista o token — SEM AMOSTRA
 
 `monitor/replay_listagem_hl.py` (pré-registro no docstring), log `claude/listagem_hl.log`, datas em `cache_anuncios/hl_listagens.json` (1ª vela diária de cada moeda da HL, inclusive deslistadas). Desde 07/2023: 33 sem perp na Binance, **119 com perp da Binance com menos de 30 dias ou inexistente na data** (a HL lista primeiro: WIF, TAO, HYPE, VIRTUAL…), só 4 trades. Liq +3.0% IC [−12, +18]. Mecanismo inviável: a HL é quem lista na frente. O caminho inverso (HL primeiro → listagem na Binance depois) é a família do estudo 30/91 e do perp novo.
+
+## Estudo 118 (12/12/2026) — vencimento mensal das opções da Deribit, só calendário — NÃO PASSA
+
+`monitor/replay_vencimento_deribit.py` (pré-registro no commit `92099681`, antes de qualquer preço), log `claude/vencimento_deribit.log`. Ideia vinda da varredura do GitHub e dos estudos 32/42 (o vencimento de opções ficou de fora do 32 por falta de dado; sem interesse aberto por strike só dá para testar o calendário). 83 vencimentos (última sexta do mês, 08:00 UTC, 2020-01 a 2026-11) contra 274 sextas de controle, perpétuo de BTC e ETH, janelas de 24h antes e depois, custo 0.18% mais funding, IC98.75 bilateral (Bonferroni para 2 janelas e 2 direções).
+
+| Janela | BTC excesso (IC98.75) | BTC líquido | ETH confirma |
+|---|---|---|---|
+| 24h antes | +0.28% [−0.52, +1.03] | −0.27% [−1.07, +0.48] | não |
+| 24h depois | −0.03% [−0.86, +0.70] | −0.22% [−0.95, +0.61] | não |
+
+**Veredito: NÃO PASSA.** Nenhum excesso exclui zero, nem no BTC nem no ETH, e o sinal muda de ano para ano (BTC trimestrais antes: +1.3% em 2020, −1.9% em 2025). Descritivo, sem poder de decisão: a volatilidade absoluta é menor nos dias de vencimento do que nas outras sextas (BTC antes: 2.02% contra 2.51%), compatível com "grudar", mas isso não gera direção. Família do vencimento de opções (calendário) encerrada; só voltaria com interesse aberto por strike, que não há grátis.
+
+## Estudo 117 (12/12/2026) — upgrade de rede / hard fork anunciado pela Binance, comprado do aviso ao upgrade — NÃO PASSA
+
+`monitor/replay_upgrade_rede.py` (pré-registro no commit `92099681`, antes de qualquer preço), logs `claude/upgrade_rede_contagem.log` e `claude/upgrade_rede.log`, catálogo 157 e corpos em `cache_anuncios/` (`cat157.json`, `upgrade_corpos.json`). Ideia da varredura do GitHub: a família "evento agendado conhecido" (desbloqueio, Launchpool) era o que mais passou, e o upgrade de rede nunca tinha sido usado como evento. **253 eventos** (2022: 35, 2023: 60, 2024: 57, 2025: 74, 2026: 27) de 400 candidatos; saíram 72 sem hora do upgrade no corpo e 75 sem perpétuo na Binance. Comprado do aviso +60 min até a hora do upgrade (mediana 35 h), custo 0.5% + funding.
+
+| Medida | Média | IC95 |
+|---|---|---|
+| **Líquido (decide)** | −0.10% | [−1.30, +1.20] |
+| **Excesso sobre o BTC (decide)** | +0.08% | [−0.88, +1.06] |
+| Bruto | +0.31% | [−0.93, +1.65] |
+| Líquido com custo de 0.18% | +0.22% | [−0.98, +1.52] |
+| Movimento entre o aviso e a entrada | +0.28% | [+0.11, +0.45] |
+
+**Veredito: NÃO PASSA.** Líquido positivo em só 110 de 253. Por ano o sinal troca (2023 +1.93% com IC > 0, 2022 −1.65%, 2025 −1.13%), e só "hard fork" ou só "sem fork" não muda nada.
+
+Descritivo, sem poder de decisão e sem poder virar regra sobre estes eventos: o braço B (vendido do upgrade até +24h) deu **excesso +0.84% [+0.28, +1.40]**, mas o líquido fica em +0.11% [−0.58, +0.81], e o placebo de −30 dias do braço A deu excesso −1.21% [−2.16, −0.27], ou seja, os mesmos tokens já rendiam menos que o BTC na mesma janela 30 dias antes. Provável deriva de token fraco (leitura do estudo 37), não testada aqui. Família "upgrade de rede" encerrada.
+
+**Varredura do GitHub (12/12/2026) — o que ela mostrou:** nenhum repositório público trouxe regra nova que passasse. Os repositórios de pesquisa pré-registrada achados (viter999, Rickhaar, rjneibi, Gordo-LAS) dão nulo nas mesmas famílias dos estudos 27, 31, 34, 44, 52, 56, 74/75 e 103/104. O do viter999 inclusive reprova a arbitragem de funding Hyperliquid × Binance (−63.8 bps por par depois de 84 bps de custo), o que reforça a fragilidade do 44. Quase todo o resto é bot sem validação.

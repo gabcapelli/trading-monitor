@@ -1,0 +1,35 @@
+ESTUDO 117 UPGRADE DE REDE / HARD FORK ANUNCIADO PELA BINANCE
+Eventos: 253 | fora: {'sem hora do upgrade no corpo': 72, 'sem perpetuo': 75}
+Por ano: {2022: 35, 2023: 60, 2024: 57, 2025: 74, 2026: 27}
+Tickers: {'SEI': 16, 'CTK': 14, 'EGLD': 13, 'ZEN': 12, 'LUNC': 12, 'RUNE': 12, 'INJ': 10, 'POL': 10, 'IOTX': 9, 'KAVA': 8, 'ATOM': 7, 'FIL': 7, 'NTRN': 7, 'ONE': 6, 'ZIL': 6}
+Horas entre a entrada e o upgrade: mediana 34.9, min 1.3, max 806.5
+Montagem: {'ok': 253}
+
+COMPRADO no perpetuo, entrada +60 min, saida na hora do upgrade (positivo = ganhou)
+  LIQUIDO, custo 0.5% + funding (decide)         n= 253 an=225 media   -0.10% IC95 [  -1.30,   +1.20] mediana  -0.53%
+  EXCESSO sobre o BTC (decide)                   n= 253 an=225 media   +0.08% IC95 [  -0.88,   +1.06] mediana  -0.28%
+  bruto                                          n= 253 an=225 media   +0.31% IC95 [  -0.93,   +1.65] mediana  +0.00%
+  liquido, custo 0.18% + funding                 n= 253 an=225 media   +0.22% IC95 [  -0.98,   +1.52] mediana  -0.21%
+  liquido, entrada +2 min                        n= 253 an=225 media   -0.15% IC95 [  -1.37,   +1.18] mediana  -0.50%
+  excesso, entrada +2 min                        n= 253 an=225 media   +0.04% IC95 [  -0.91,   +1.03] mediana  -0.45%
+  movimento entre o aviso e a entrada            n= 253 an=225 media   +0.28% IC95 [  +0.11,   +0.45] mediana  +0.08%
+  PLACEBO -30d: excesso                          n= 252 an=224 media   -1.21% IC95 [  -2.16,   -0.27] mediana  -0.66%
+  PLACEBO -30d: bruto                            n= 252 an=224 media   -0.71% IC95 [  -1.95,   +0.52] mediana  +0.00%
+  BRACO B vendido upgrade->+24h: liquido         n= 253 an=225 media   +0.11% IC95 [  -0.58,   +0.81] mediana  -0.08%
+  BRACO B vendido upgrade->+24h: excesso         n= 253 an=225 media   +0.84% IC95 [  +0.28,   +1.40] mediana  +1.05%
+  liquido, so 2024-26                     n= 158 an=142 media   -0.54% IC95 [  -2.34,   +1.33] mediana  -0.66%
+  excesso, so 2024-26                     n= 158 an=142 media   -0.33% IC95 [  -1.73,   +1.06] mediana  -0.32%
+  liquido, so Hard Fork                   n= 150 an=128 media   +0.19% IC95 [  -1.75,   +2.15] mediana  -0.57%
+  excesso, so Hard Fork                   n= 150 an=128 media   +0.30% IC95 [  -1.22,   +1.81] mediana  -0.09%
+  liquido, so Network Upgrade (sem fork)  n= 103 an= 97 media   -0.54% IC95 [  -1.75,   +0.71] mediana  -0.50%
+  excesso, so Network Upgrade (sem fork)  n= 103 an= 97 media   -0.26% IC95 [  -1.19,   +0.66] mediana  -0.32%
+  liquido 2022                                   n=  35 an= 32 media   -1.65% IC95 [  -3.80,   +0.63] mediana  -2.00%
+  liquido 2023                                   n=  60 an= 51 media   +1.93% IC95 [  +0.57,   +3.47] mediana  +0.91%
+  liquido 2024                                   n=  57 an= 48 media   +0.10% IC95 [  -2.77,   +3.46] mediana  -0.53%
+  liquido 2025                                   n=  74 an= 67 media   -1.13% IC95 [  -3.81,   +1.43] mediana  -0.83%
+  liquido 2026                                   n=  27 an= 27 media   -0.25% IC95 [  -3.74,   +4.14] mediana  -0.50%
+  liquido positivo em 110/253
+
+  DECISAO ESTUDO 117: NAO PASSA
+
+[921s]
