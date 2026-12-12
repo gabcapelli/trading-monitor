@@ -20,3 +20,6 @@ monitor/cache_b3/
 
 # COTAHIST da B3 (~1 GB; baixar de novo se preciso)
 monitor/cache_b3/cotahist/
+
+# Dado de forex (FRED, BIS, HistData); baixar de novo com replay_forex.py --baixar
+monitor/cache_forex/
