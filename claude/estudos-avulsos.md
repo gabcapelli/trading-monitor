@@ -2151,3 +2151,17 @@ Fragilidades: o efeito recente é pequeno e o IC de 2015–26 cruza zero; em 12 
 
 ### 121, vencimento mensal das opções sobre Ibovespa — NÃO PASSA
 323 vencimentos contra 1042 quartas de controle, IC98.75. Antes: excesso −0.02% [−0.28, +0.22]. Depois: excesso −0.13% [−0.38, +0.11]. Família encerrada.
+
+## Estudos 122 a 124 (12/12/2026) — regras com muitas operações na B3 — nenhuma passa
+
+Pedido do Gabriel: a virada do mês (120) opera pouco. `monitor/replay_b3_frequente.py` (pré-registro no commit `ce50550f`, antes de calcular retorno), log `claude/b3_frequente.log`. Fonte nova: **COTAHIST da B3 de 2000 a 2026** (1489 papéis, inclui os que saíram da bolsa; zips em `cache_b3/cotahist/`, fora do git). Universo: 60 ações de maior volume em cada data; 2154 retornos neutralizados como desdobramento/grupamento; dividendo não ajustado.
+
+| Estudo | Operações | Bruto | Líquido (decide) | Excesso | Veredito |
+|---|---|---|---|---|---|
+| 122, overnight no BOVA11 (2009–26) | 4443 (247/ano) | +0.06% [+0.03, +0.09] | −0.02% [−0.05, +0.01] | — | NÃO PASSA |
+| 123, IFR2 < 10 acima da MM200 | 8338 (309/ano) | +0.40% [+0.20, +0.59] | +0.03% [−0.18, +0.22] | +0.19% [+0.10, +0.29] | NÃO PASSA |
+| 124, reversão semanal das 6 piores | 1392 (52/ano) | +0.32% [+0.08, +0.56] | −0.10% [−0.34, +0.15] | +0.09% [−0.05, +0.23] | NÃO PASSA |
+
+Líquido = bruto − CDI do período − custo (0.05% no índice, 0.20% em ações).
+
+**Leitura:** o efeito bruto existe nos três, e no 123 o excesso sobre o universo se sustenta nas duas metades (2000–14 +0.22%, 2015–26 +0.17%, IC > 0). O que falta é sobrar dinheiro: CDI mais custo consomem o ganho. É o mesmo padrão dos estudos 49, 52 e 53 em cripto. O 124 perdeu o excesso depois de 2015. **Não variar custo, limiar de IFR, saída ou tamanho do universo sobre estes dados.**

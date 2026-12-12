@@ -1,0 +1,34 @@
+
+=== ESTUDO 122: OVERNIGHT NO IBOVESPA (BOVA11) ===
+  LIQUIDO (decide)                  n= 4443 media  -0.02% IC [ -0.05,  +0.01]
+  bruto                             n= 4443 media  +0.06% IC [ +0.03,  +0.09]
+  liquido com custo de 0.02%        n= 4443 media  +0.01% IC [ -0.02,  +0.04]
+  intradiario (abertura->fech.)     n= 4443 media  -0.02% IC [ -0.05,  +0.02]
+  liquido 2019-2026                 n= 1976 media  -0.03% IC [ -0.08,  +0.02]
+  bruto 2019-2026                   n= 1976 media  +0.06% IC [ +0.01,  +0.10]
+  operacoes: 4443 (247 por ano) | positivas (liq) 47%
+DECISAO 122: NAO PASSA
+
+Acoes: 1489 papeis, 6680 pregoes (2000-01-03 a 2026-12-11); retornos neutralizados por evento: 2154
+
+=== ESTUDO 123: IFR2 < 10 EM TENDENCIA DE ALTA ===
+  LIQUIDO (decide)                  n= 8338 media  +0.03% IC [ -0.18,  +0.22]
+  EXCESSO (decide)                  n= 8338 media  +0.19% IC [ +0.10,  +0.29]
+  bruto                             n= 8338 media  +0.40% IC [ +0.20,  +0.59]
+  liquido ate 2014                  n= 4340 media  +0.07% IC [ -0.20,  +0.33]
+  excesso ate 2014                  n= 4340 media  +0.22% IC [ +0.10,  +0.34]
+  liquido 2015-2026                 n= 3998 media  -0.01% IC [ -0.32,  +0.26]
+  excesso 2015-2026                 n= 3998 media  +0.17% IC [ +0.03,  +0.31]
+  operacoes: 8338 (309 por ano) | positivas (liq) 60%
+DECISAO 123: NAO PASSA
+
+=== ESTUDO 124: REVERSAO SEMANAL DAS 6 PIORES ===
+  LIQUIDO (decide)                  n= 1392 media  -0.10% IC [ -0.34,  +0.15]
+  EXCESSO (decide)                  n= 1392 media  +0.09% IC [ -0.05,  +0.23]
+  bruto                             n= 1392 media  +0.32% IC [ +0.08,  +0.56]
+  liquido ate 2014                  n=  770 media  +0.04% IC [ -0.27,  +0.34]
+  excesso ate 2014                  n=  770 media  +0.20% IC [ +0.03,  +0.37]
+  liquido 2015-2026                 n=  622 media  -0.26% IC [ -0.65,  +0.15]
+  excesso 2015-2026                 n=  622 media  -0.05% IC [ -0.29,  +0.21]
+  operacoes: 1392 (52 por ano) | positivas (liq) 50%
+DECISAO 124: NAO PASSA
