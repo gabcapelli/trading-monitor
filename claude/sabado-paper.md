@@ -6,7 +6,11 @@
 > fechamento de sábado. Custo de 0.06% e funding já descontados.
 > **Só reavaliar com 104 sábados novos (~2 anos).** Antes disso é ruído.
 
-## Aberto agora
+## Encerrado em 12/12/2026
+
+**O Gabriel encerrou o papel com 11 sábados fechados (3 positivos, média −1.29% por sábado, bem longe dos 104 pedidos).** O workflow não roda mais o script, e o semanal `sabado-paper.yml` foi apagado. A cesta aberta em 11/12 foi descartada, sem registro. Não reabrir variando a regra sobre esses dados.
+
+## Aberto agora (descartada no encerramento)
 
 Cesta comprada no fechamento de sexta (11/12, 21h em Brasília); saída no fechamento de sábado (21h de 12/12 em Brasília).
 

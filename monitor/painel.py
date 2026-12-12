@@ -64,7 +64,7 @@ def _hm(ms):
     return datetime.fromtimestamp(ms / 1000, BRT).strftime("%d/%m %H:%M")
 
 
-def hoje_e_abertos(hoje, un, nv, mt, ct, sb_est, px, lp=()):
+def hoje_e_abertos(hoje, un, nv, mt, ct, sb_est, px, lp=(), vm=()):
     """Linhas de 'Hoje' (o que abriu/fechou desde as 21h de Brasilia = dia UTC) e
     'Abertos agora' (cada posicao aberta a preco de mercado, bruto)."""
     dia_ms = lambda ms: ms // 86_400_000
@@ -88,14 +88,19 @@ def hoje_e_abertos(hoje, un, nv, mt, ct, sb_est, px, lp=()):
                 ev.append(f"{nome}: {lado} {curto(t['sym'])} a {t['p_in']:g} ({_hm(t['entrada_ts'])})")
             if t["status"] == "fechado" and dia_ms(t["saida_ts"]) == hoje:
                 ev.append(f"{nome}: fechou {curto(t['sym'])}: líquido {t['liq']:+.2f}%")
-    janela = sb_est.get("janela")
-    if janela and janela["dia"] == hoje:
-        ev.append("Sábado: comprou a cesta")
-    for s in sb_est.get("sabados", []):
-        if s["dia"] + 1 == hoje:
-            ev.append(f"Sábado: vendeu a cesta: {_pct(s['principal'])}")
+
+    br = lambda iso: f"{iso[8:]}/{iso[5:7]}"
+    dia_br = _data(hoje)
+    for t in vm:
+        if br(t["compra"]) == dia_br and t["status"] in ("aguardando", "aberto"):
+            ev.append("Virada do mês: comprar WIN no fechamento de hoje")
+        if br(t["venda"]) == dia_br and t["status"] in ("aberto", "fechado"):
+            ev.append("Virada do mês: vender WIN no fechamento de hoje")
 
     linhas = []          # (estrategia, ativo, desde, entrada, retorno bruto ou None, obs)
+    for t in vm:
+        if t["status"] == "aberto":
+            linhas.append(("Virada do mês", "Ibovespa", br(t["compra"]), t["p_in"], None, f"saída {br(t['venda'])}"))
     ret = lambda sym, p0, lado: (lado * (px[sym] / p0 - 1)) if sym in px and p0 else None
     for t in un:
         if t["status"] != "aberto":
@@ -115,10 +120,6 @@ def hoje_e_abertos(hoje, un, nv, mt, ct, sb_est, px, lp=()):
                 lado = t.get("lado", -1)
                 linhas.append((nome, t["sym"], _hm(t["entrada_ts"]), t["p_in"], ret(t["sym"], t["p_in"], lado),
                                f"{'comprado' if lado > 0 else 'vendido'}; saída {_hm(t['saida_ts'])}"))
-    if janela and janela.get("precos"):
-        rs = [px[s] / p0 - 1 for s, p0 in janela["precos"].items() if s in px and p0]
-        linhas.append(("Sábado", f"cesta ({len(janela['precos'])})", _data(janela["dia"] - 1) + " 21:00", None,
-                       sum(rs) / len(rs) if rs else None, "comprado; saída sábado 21h"))
 
     L = ["", "## Hoje", "", "<sub>Desde o fechamento das 21h (Brasília).</sub>", ""]
     L += [f"- {e}" for e in ev] if ev else ["_Nada abriu nem fechou._"]
@@ -160,12 +161,15 @@ def main():
     cp_ab = [t for t in cp if t["status"] == "aberto"]
     cp_fe = [t for t in cp if t["status"] == "fechado"]
     m_cp = (sum(t["liq"] for t in cp_fe) / len(cp_fe)) if cp_fe else None
+    vm = list(_json("virada_mes_paper_state.json").get("trades", {}).values())
+    vm_ab = [t for t in vm if t["status"] == "aberto"]
+    vm_fe = [t for t in vm if t["status"] == "fechado"]
+    m_vm = (sum(t["liq"] for t in vm_fe) / len(vm_fe)) if vm_fe else None
     ct = _json("continuacao_paper_state.json").get("trades", [])
     ct_ab = [t for t in ct if t["status"] == "aberto"]
     ct_fe = [t for t in ct if t["status"] == "fechado"]
     sb_est = _json("sabado_paper_state.json")
     sab = sb_est.get("sabados", [])
-    janela = sb_est.get("janela")      # cesta de sabado aberta (ainda nao registrada)
 
     media = lambda xs: sum(xs) / len(xs) if xs else None
     m_d, m_un, m_nv, m_sb = (media(fech), media([t["hedge"] for t in un_fe]),
@@ -208,17 +212,19 @@ def main():
           f"{'—' if m_ad is None else _pct(m_ad / 100)} |",
           f"| [Competição de trading](claude/competicao-paper.md) | {len(cp_ab)} | {len(cp_fe)}/30 | "
           f"{'—' if m_cp is None else _pct(m_cp / 100)} |",
-          f"| [Sábado](claude/sabado-paper.md) | {1 if janela else 0} | {len(sab)}/104 | {'—' if m_sb is None else _pct(m_sb)} |",
+          f"| [Virada do mês](claude/virada-mes-paper.md) | {len(vm_ab)} | {len(vm_fe)}/24 | "
+          f"{'—' if m_vm is None else _pct(m_vm / 100)} |",
+          f"| [Sábado](claude/sabado-paper.md) · encerrado em 12/12/2026 | — | {len(sab)} | {'—' if m_sb is None else _pct(m_sb)} |",
           (f"| [Setup A/B](claude/estudos-avulsos.md#setups-ab--encerrado-em-25092026) · encerrado | — | {len(fech)} | "
            f"{'—' if m_d is None else f'{m_d:+.2f}R'} |" if M.SETUP_AB_ENCERRADO else
            f"| [Setup A/B](claude/sinais.md) | {ab_d}/2 | {len(fech)} (meta 30) | "
            f"{'—' if m_d is None else f'{m_d:+.2f}R'} |"),
           "",
           "<sub>Média: Setup A/B em R por trade; desbloqueio com hedge; perpétuo novo com stop; "
-          "Monitoring Tag e Launchpool líquidos (fechados em anúncios); sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>"]
+          "Monitoring Tag e Launchpool líquidos (fechados em anúncios); virada do mês líquida do CDI; sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>"]
 
     hoje = int(agora.timestamp()) // 86400
-    L += hoje_e_abertos(hoje, list(un), list(nv), mt, ct, sb_est, precos(), lp)
+    L += hoje_e_abertos(hoje, list(un), list(nv), mt, ct, sb_est, precos(), lp, vm)
 
     prox = []            # (dia, texto), os mais proximos primeiro
     for d in sorted({t["t0"] for t in un_ab}):
@@ -231,11 +237,10 @@ def main():
     if fut:
         prox.append((fut[0][0], f"Desbloqueio: venda prevista de {', '.join(p for d, p in fut if d == fut[0][0])}"))
     prox += [(t["entrada"] + 30, f"Perpétuo novo: saída de {t['par'][:-4]} (stop {t['stop_px']:g})") for t in nv_ab]
-    if janela:
-        prox.append((janela["dia"], "Sábado: saída da cesta (21h) e resultado"))
-    else:              # proxima entrada: fechamento de sexta = 00:00 UTC de sabado
-        sab_prox = hoje + (5 - datetime(1970, 1, 1).weekday() - hoje) % 7   # 5 = sabado
-        prox.append((sab_prox - 1, "Sábado: entrada da cesta (21h)"))
+    epoca = lambda iso: (datetime.fromisoformat(iso) - datetime(1970, 1, 1)).days
+    prox += [(epoca(t["compra"]), "Virada do mês: comprar WIN no fechamento") for t in vm
+             if t["status"] == "aguardando" and epoca(t["compra"]) > hoje]
+    prox += [(epoca(t["venda"]), "Virada do mês: vender WIN no fechamento") for t in vm_ab]
     prox = [f"- {_data(d)} · {txt}" for d, txt in sorted(prox)[:4]]
     if prox:
         L += ["", "## Próximos eventos", ""] + prox

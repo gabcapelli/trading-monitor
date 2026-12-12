@@ -2147,5 +2147,7 @@ Checagens descritivas depois do resultado (nenhuma mudou a regra): o Ipeadata d�
 
 Fragilidades: o efeito recente é pequeno e o IC de 2015–26 cruza zero; em 12 eventos por ano dá cerca de +6% ao ano acima do CDI na média histórica e +3% em 2015–26, sem alavancagem, abaixo da meta de 20–50%. **Não variar a janela (outros dias, filtro por mês) sobre estes dados.**
 
+**Em papel desde 12/12/2026** (decisão do Gabriel): `monitor/virada_mes_paper.py` → `claude/virada-mes-paper.md`. Regra congelada no docstring; reavaliar só com 24 eventos fechados. Primeira entrada em 29/12/2026.
+
 ### 121, vencimento mensal das opções sobre Ibovespa — NÃO PASSA
 323 vencimentos contra 1042 quartas de controle, IC98.75. Antes: excesso −0.02% [−0.28, +0.22]. Depois: excesso −0.13% [−0.38, +0.11]. Família encerrada.

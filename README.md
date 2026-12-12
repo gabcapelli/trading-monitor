@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 12/12 11:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 12/12 13:07 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -17,10 +17,11 @@ _Nada pendente._
 | [Launchpool](claude/launchpool-paper.md) | 0 | 0/20 | — |
 | [Airdrop / token novo](claude/airdrop-paper.md) | 0 | 0/30 | — |
 | [Competição de trading](claude/competicao-paper.md) | 1 | 0/30 | — |
-| [Sábado](claude/sabado-paper.md) | 1 | 11/104 | -1.29% |
+| [Virada do mês](claude/virada-mes-paper.md) | 0 | 0/24 | — |
+| [Sábado](claude/sabado-paper.md) · encerrado em 12/12/2026 | — | 11 | -1.29% |
 | [Setup A/B](claude/estudos-avulsos.md#setups-ab--encerrado-em-25092026) · encerrado | — | 34 | -0.13R |
 
-<sub>Média: Setup A/B em R por trade; desbloqueio com hedge; perpétuo novo com stop; Monitoring Tag e Launchpool líquidos (fechados em anúncios); sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>
+<sub>Média: Setup A/B em R por trade; desbloqueio com hedge; perpétuo novo com stop; Monitoring Tag e Launchpool líquidos (fechados em anúncios); virada do mês líquida do CDI; sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>
 
 ## Hoje
 
@@ -28,25 +29,23 @@ _Nada pendente._
 
 - Desbloqueio: recomprou BB: puro -16.42%, com hedge -15.03%
 - Desbloqueio: recomprou PUMP: puro -6.66%, com hedge -5.26%
-- Sábado: comprou a cesta
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | SEI | 07/12 | 0.03104 | 0.02926 | +5.73% | com hedge +4.33%; recompra 14/12 |
-| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09804 | +5.34% | com hedge +4.97%; recompra 16/12 |
-| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005686 | +1.64% | com hedge +3.25%; recompra 18/12 |
-| Sábado | cesta (20) | 11/12 21:00 | — | — | +0.79% | comprado; saída sábado 21h |
+| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09838 | +5.01% | com hedge +4.94%; recompra 16/12 |
+| Desbloqueio | SEI | 07/12 | 0.03104 | 0.02952 | +4.90% | com hedge +3.80%; recompra 14/12 |
+| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005708 | +1.26% | com hedge +3.18%; recompra 18/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
 ## Próximos eventos
 
-- 12/12 · Sábado: saída da cesta (21h) e resultado
 - 13/12 · Desbloqueio: venda prevista de KAITO
 - 14/12 · Desbloqueio: recompra de SEI
 - 16/12 · Desbloqueio: recompra de ARB
+- 18/12 · Desbloqueio: recompra de ZK
 
 ## Outros
 
