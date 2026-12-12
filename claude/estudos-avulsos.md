@@ -2183,3 +2183,24 @@ Braço 1 (WIN comprado D−2 → D): liq **+0.25%** IC97.5 [−0.09, +0.62], dif
 liq **+1.97%** IC95 [+0.29, +3.59] (mediana +1.60%, pior −32.4%, melhor +52.4%); excesso sobre vender o Ibovespa **+2.34%** IC95 [+0.70, +3.95] (mediana +2.13%). Com custo de 0.60%: liq **+1.72%** [+0.04, +3.34]. Placebo (−30du): liq **−3.41%** [−5.29, −1.75], excesso **−2.16%** [−3.92, −0.59] (as empresas fazem follow-on depois de subir, e caem durante o bookbuilding). Dose-resposta econômica limpa: **Primária** (diluição real, n=120) liq +2.56% [+0.48, +4.73], exc +3.10% [+1.07, +5.24] vs. **Secundária** (n=33) liq −0.69%, exc −0.56%. No regime atual (**RCVM 160**, 2023–26, n=41): liq +3.25% [−0.10, +6.94], excesso **+4.43%** [+1.10, +8.28]. Bootstrap agrupado por mês (96 meses): liq [+0.47, +3.46], exc [+0.87, +3.89]. Sem os 3 maiores trades (`AZUL4`, `IRBR3`, `POSI3`), a média segue em +1.23% líq. / +1.59% exc.
 
 **Ressalvas da auditoria:** (1) `COTAHIST` é nominal; 9 trades tiveram mudança de `DISMES` na janela (2 deles, `LEVE3` e `CURY3`, com queda ex-dividendo que o vendido pagaria). Removendo todos os 9 (`n=159`), o excesso segue significativo em qualquer bootstrap (`+2.00%`, por trade `[+0.33, +3.62]`, por mês `[+0.40, +3.65]`) e o líquido fica em `+1.67%` (por mês `[+0.15, +3.23]`, por trade `[−0.04, +3.32]`); (2) o custo e a disponibilidade reais de aluguel (BTC) em ofertas muito dilutivas (`AZUL4`, `IRBR3`) são mais altos que 0.35% — precisa medir aluguel/disponibilidade real antes de capital real; (3) ritmo recente é ~10 ofertas/ano na RCVM 160; (4) na ICVM 476 (2010–22) a CVM registrava apenas ofertas que avançaram para início/encerramento (na RCVM 160, ofertas caducadas já entram). **Não variar parâmetros (ex.: "só Primária") sobre esta amostra.** Próximo passo: registro em papel lendo `oferta_resolucao_160.csv` da CVM + taxa real de BTC da B3 (`BTBLoanBalance`).
+
+## Estudos 127 a 129 (12/12/2026) — regras com muitas operações na B3 — nenhuma passa
+
+> Numeração: nos scripts, logs e commits estes quatro estudos aparecem como 122 a 125. Duas sessões numeraram
+> em paralelo em 12/12/2026; aqui eles são 127 a 130.
+
+Pedido do Gabriel: a virada do mês (120) opera pouco. `monitor/replay_b3_frequente.py` (pré-registro no commit `ce50550f`, antes de calcular retorno), log `claude/b3_frequente.log`. Fonte nova: **COTAHIST da B3 de 2000 a 2026** (1489 papéis, inclui os que saíram da bolsa; zips em `cache_b3/cotahist/`, fora do git). Universo: 60 ações de maior volume em cada data; 2154 retornos neutralizados como desdobramento/grupamento; dividendo não ajustado.
+
+| Estudo | Operações | Bruto | Líquido (decide) | Excesso | Veredito |
+|---|---|---|---|---|---|
+| 127, overnight no BOVA11 (2009–26) | 4443 (247/ano) | +0.06% [+0.03, +0.09] | −0.02% [−0.05, +0.01] | — | NÃO PASSA |
+| 128, IFR2 < 10 acima da MM200 | 8338 (309/ano) | +0.40% [+0.20, +0.59] | +0.03% [−0.18, +0.22] | +0.19% [+0.10, +0.29] | NÃO PASSA |
+| 129, reversão semanal das 6 piores | 1392 (52/ano) | +0.32% [+0.08, +0.56] | −0.10% [−0.34, +0.15] | +0.09% [−0.05, +0.23] | NÃO PASSA |
+
+Líquido = bruto − CDI do período − custo (0.05% no índice, 0.20% em ações).
+
+**Leitura:** o efeito bruto existe nos três, e no 128 o excesso sobre o universo se sustenta nas duas metades (2000–14 +0.22%, 2015–26 +0.17%, IC > 0). O que falta é sobrar dinheiro: CDI mais custo consomem o ganho. É o mesmo padrão dos estudos 49, 52 e 53 em cripto. O 129 perdeu o excesso depois de 2015. **Não variar custo, limiar de IFR, saída ou tamanho do universo sobre estes dados.**
+
+## Estudo 130 (12/12/2026) — comprar na data ex de dividendo/JCP na B3 — NÃO PASSA
+
+`monitor/replay_b3_data_ex.py` (pré-registro no commit `d6ba1cfb`, só os marcadores contados antes), log `claude/b3_data_ex.log`. Compra na abertura da data ex, venda 10 pregões depois, universo das 100 mais líquidas, custo 0.20% + CDI. 5349 eventos (198/ano): bruto +0.60% [+0.20, +0.97], **líquido −0.02% [−0.42, +0.36]**, **excesso −0.01% [−0.18, +0.16]**. O bruto é o mercado: o excesso é zero nas duas metades e tanto em dividendo quanto em JCP. **NÃO PASSA.** Não variar prazo, universo nem separar por tipo de provento sobre estes dados.
