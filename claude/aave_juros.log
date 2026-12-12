@@ -1,0 +1,39 @@
+Estudo 135 — Alavancagem On-Chain: APY de Stablecoins na Aave v3 -> BTC/ETH (2023-2026)
+Dias com APY Aave v3 (USDC+USDT): 1399 (2023-02-13 .. 2026-12-12)
+Eventos Braco A (APY >= p90, vendido 7d): 124 | Braco B (APY <= p10, comprado 7d): 68
+
+  DECIDE Braco A: APY>=p90 (vendido 7d) n= 124 ( 62 sem) media  -0.05% IC97.5 [ -1.73,  +1.61] med  +0.99% pior  -17.8% melh  +13.4%
+  CONTROLE dias fora (Braco A)         n=2154 (178 sem) media  -0.74% IC97.5 [ -1.82,  +0.32] med  -0.28% pior  -47.5% melh  +35.0%
+  DECIDE Braco A - fora                diff    +0.68% IC97.5 [ -1.44,  +2.64]
+
+  DECIDE Braco B: APY<=p10 (comprado 7d) n=  68 ( 34 sem) media  +0.68% IC97.5 [ -1.51,  +2.94] med  +0.83% pior  -13.2% melh  +16.5%
+  CONTROLE dias fora (Braco B)         n=2194 (169 sem) media  +0.17% IC97.5 [ -0.93,  +1.25] med  -0.31% pior  -35.4% melh  +47.1%
+  DECIDE Braco B - fora                diff    +0.51% IC97.5 [ -2.03,  +3.02]
+
+  descritivos (IC95):
+  A r3                                 n= 124 ( 62 sem) media  +0.45% IC95.0 [ -0.53,  +1.42] med  +0.52% pior  -18.7% melh  +10.7%
+  A r3 - fora                          diff    +0.89% IC95.0 [ -0.21,  +1.95]
+  A r14                                n= 122 ( 61 sem) media  -0.06% IC95.0 [ -2.16,  +2.01] med  +0.57% pior  -30.7% melh  +21.6%
+  A r14 - fora                         diff    +1.28% IC95.0 [ -1.37,  +3.94]
+  A 2023-2024                          n=  82 ( 41 sem) media  -0.86% IC95.0 [ -2.79,  +1.07] med  +0.07% pior  -17.8% melh  +13.4%
+  A 2023-2024 - fora                   diff    +0.77% IC95.0 [ -1.59,  +3.19]
+  A 2025-2026                          n=  42 ( 21 sem) media  +1.52% IC95.0 [ -0.36,  +3.49] med  +2.17% pior  -12.9% melh  +11.9%
+  A 2025-2026 - fora                   diff    +1.58% IC95.0 [ -0.77,  +3.97]
+  A so BTC                             n=  62 ( 62 sem) media  -0.12% IC95.0 [ -1.52,  +1.29] med  +0.99% pior  -16.3% melh  +11.9%
+  A so BTC - fora                      diff    +0.75% IC95.0 [ -0.94,  +2.36]
+  A so ETH                             n=  62 ( 62 sem) media  +0.02% IC95.0 [ -1.66,  +1.75] med  +1.44% pior  -17.8% melh  +13.4%
+  A so ETH - fora                      diff    +0.62% IC95.0 [ -1.56,  +2.67]
+  B r3                                 n=  68 ( 34 sem) media  -0.01% IC95.0 [ -1.92,  +1.87] med  +0.33% pior  -19.3% melh  +14.3%
+  B r3 - fora                          diff    +0.02% IC95.0 [ -1.98,  +1.95]
+  B r14                                n=  66 ( 33 sem) media  +1.50% IC95.0 [ -1.44,  +4.56] med  +1.59% pior  -21.0% melh  +41.6%
+  B r14 - fora                         diff    +1.08% IC95.0 [ -2.18,  +4.55]
+  B 2023-2024                          n=  20 ( 10 sem) media  +0.38% IC95.0 [ -4.87,  +5.72] med  +3.79% pior  -13.2% melh  +16.5%
+  B 2023-2024 - fora                   diff    -0.82% IC95.0 [ -6.22,  +4.62]
+  B 2025-2026                          n=  48 ( 24 sem) media  +0.81% IC95.0 [ -0.82,  +2.54] med  +0.83% pior  -12.3% melh  +12.6%
+  B 2025-2026 - fora                   diff    +1.64% IC95.0 [ -0.62,  +3.84]
+  B so BTC                             n=  34 ( 34 sem) media  +1.24% IC95.0 [ -0.53,  +3.10] med  +0.83% pior   -9.8% melh  +16.5%
+  B so BTC - fora                      diff    +0.99% IC95.0 [ -1.02,  +3.05]
+  B so ETH                             n=  34 ( 34 sem) media  +0.13% IC95.0 [ -2.13,  +2.34] med  +1.31% pior  -13.2% melh  +12.6%
+  B so ETH - fora                      diff    +0.03% IC95.0 [ -2.59,  +2.58]
+
+DECISAO: NAO PASSA

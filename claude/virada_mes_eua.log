@@ -1,0 +1,37 @@
+Estudo 136 — Virada do Mes (Turn-of-the-Month) nos EUA: SPY e QQQ
+
+=== SPY (S&P 500, DECIDE) (1995-01-30 a 2026-11-04) ===
+  DECIDE liq (virada 4du - TBill)      n= 382 media  +0.26% IC95 [ +0.04,  +0.48] med  +0.38% pos 217/382 (57%) pior   -8.0%
+  CONTROLE 4du fora da virada          n=4589 media  +0.05% IC95 [ -0.01,  +0.11] med  +0.22% pos 2577/4589 (56%) pior  -16.9%
+  DECIDE excesso vs fora               diff    +0.21% IC95 [ -0.02,  +0.43]
+  sem os 10 melhores meses: media +0.12%
+  por periodo:
+    liq 1995-2004                      n= 120 media  +0.45% IC95 [ +0.01,  +0.89] med  +0.81% pos 75/120 (62%) pior   -8.0%
+    exc 1995-2004                      diff    +0.43% IC95 [ -0.02,  +0.88]
+    liq 2005-2014                      n= 120 media  +0.14% IC95 [ -0.23,  +0.51] med  +0.23% pos 64/120 (53%) pior   -5.2%
+    exc 2005-2014                      diff    +0.10% IC95 [ -0.29,  +0.48]
+    liq 2015-2019                      n=  60 media  +0.07% IC95 [ -0.40,  +0.50] med  +0.31% pos 32/60 (53%) pior   -6.4%
+    exc 2015-2019                      diff    -0.03% IC95 [ -0.52,  +0.41]
+    liq 2020-2026                      n=  82 media  +0.29% IC95 [ -0.15,  +0.71] med  +0.24% pos 46/82 (56%) pior   -5.2%
+    exc 2020-2026                      diff    +0.24% IC95 [ -0.22,  +0.69]
+    liq 2015-2026                      n= 142 media  +0.20% IC95 [ -0.11,  +0.50] med  +0.28% pos 78/142 (55%) pior   -6.4%
+    exc 2015-2026                      diff    +0.12% IC95 [ -0.21,  +0.45]
+
+=== QQQ (Nasdaq 100, descritivo) (1999-03-30 a 2026-11-04) ===
+  liq (virada 4du - TBill)             n= 332 media  +0.34% IC95 [ +0.00,  +0.70] med  +0.30% pos 181/332 (55%) pior  -12.7%
+  CONTROLE 4du fora da virada          n=3983 media  +0.08% IC95 [ -0.01,  +0.18] med  +0.29% pos 2174/3983 (55%) pior  -19.9%
+  excesso vs fora                      diff    +0.26% IC95 [ -0.09,  +0.62]
+  sem os 10 melhores meses: media +0.07%
+  por periodo:
+    liq 1995-2004                      n=  70 media  +0.71% IC95 [ -0.51,  +1.98] med  +1.22% pos 37/70 (53%) pior  -12.7%
+    exc 1995-2004                      diff    +0.84% IC95 [ -0.46,  +2.11]
+    liq 2005-2014                      n= 120 media  +0.20% IC95 [ -0.22,  +0.63] med  +0.25% pos 64/120 (53%) pior   -7.4%
+    exc 2005-2014                      diff    +0.10% IC95 [ -0.35,  +0.54]
+    liq 2015-2019                      n=  60 media  +0.15% IC95 [ -0.41,  +0.65] med  +0.28% pos 32/60 (53%) pior   -6.8%
+    exc 2015-2019                      diff    -0.05% IC95 [ -0.62,  +0.46]
+    liq 2020-2026                      n=  82 media  +0.38% IC95 [ -0.22,  +0.97] med  +0.43% pos 48/82 (59%) pior   -7.5%
+    exc 2020-2026                      diff    +0.24% IC95 [ -0.38,  +0.85]
+    liq 2015-2026                      n= 142 media  +0.28% IC95 [ -0.12,  +0.68] med  +0.36% pos 80/142 (56%) pior   -7.5%
+    exc 2015-2026                      diff    +0.11% IC95 [ -0.32,  +0.54]
+
+DECISAO: NAO PASSA

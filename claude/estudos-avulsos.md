@@ -2244,3 +2244,21 @@ Braço A (base `<= p10`, comprado 7d, n=162 / 100 semanas): liq **−1.00%** IC9
 `monitor/replay_dvol_extremo.py` (pré-registro no commit `5d976750`, antes de qualquer retorno), log `claude/dvol_extremo.log`. DVOL diário oficial da Deribit (2.080 dias por ativo, 03/2021 a 12/2026); sinal `DVOL(d) >= 1.25 × SMA20`, comprado 7d no perpétuo da Binance, custo 0.18% + funding real, bootstrap por semana.
 
 **32 eventos** (21 semanas): liq **−1.80%** IC95 [−5.85, +1.99], diff vs. dias fora **−1.82%** [−5.86, +1.98] (mediana −0.86%). No recorte de pânico baixista (`ret_3d < 0`, n=16), cai **−5.64%** (mediana −5.98%, pior −36.6%): em cripto, diferente do VIX em ações, o primeiro pico de DVOL na queda tende a marcar o início de liquidações em cascata, não o fundo. Complacência (`DVOL <= p10`, vendido 7d, n=178): +0.37% [−1.25, +2.04]. Família "volatilidade implícita como timing direcional" encerrada.
+
+## Estudo 135 (12/12/2026) — alavancagem on-chain (APY de stablecoins na Aave v3 → BTC/ETH) — NÃO PASSA
+
+`monitor/replay_aave_juros.py` (pré-registro no commit `c42e9523`, antes de qualquer retorno), log `claude/aave_juros.log`. Média diária de `apyBase` de USDC e USDT na Aave v3 Ethereum (`yields.llama.fi`, 1.399 dias, 02/2023 a 12/2026); percentis móveis de 180d, entrada em `d+2`, saída 7d, custo 0.18% + funding real, bootstrap por semana, Bonferroni IC 97.5% para 2 braços.
+
+Braço A (`APY >= p90`, vendido 7d, n=124 / 62 semanas): liq **−0.05%** IC97.5 [−1.73, +1.61], diff vs. fora +0.68% [−1.44, +2.64]. Braço B (`APY <= p10`, comprado 7d, n=68 / 34 semanas): liq **+0.68%** [−1.51, +2.94], diff +0.51% [−2.03, +3.02]. Sinal na direção econômica esperada, mas pequeno e sem significância estatística.
+
+## Estudo 136 (12/12/2026) — virada do mês (*Turn-of-the-Month*) nos EUA (`SPY` e `QQQ`) — NÃO PASSA
+
+`monitor/replay_virada_mes_eua.py` (pré-registro no commit `c42e9523`, antes de qualquer retorno), log `claude/virada_mes_eua.log`. Mesma regra do estudo 120 (penúltimo pregão do mês → 3º pregão do mês seguinte, 4 pregões), `SPY` total return (`adjclose`, 1995–2026, **382 meses**) líquido de T-Bill 3m (`^IRX`) e custo 0.04%.
+
+`SPY`: liq **+0.26%** IC95 [+0.04, +0.48] (mediana +0.38%, 57% positivos), mas excesso sobre as 4.589 janelas de 4du fora da virada fica em **+0.21%** IC95 **[−0.02, +0.43]** (falha por um fio). Por período: 1995–2004 +0.45% (exc +0.43%), 2005–14 +0.14% (exc +0.10%), 2015–19 +0.07% (exc −0.03%), 2020–26 +0.29% (exc +0.24%). `QQQ` (1999–2026, n=332, descritivo): liq +0.34% [+0.00, +0.70], exc +0.26% [−0.09, +0.62]. Efeito clássico real (~+3%/ano sem alavancagem), mas menor que no Ibovespa e longe da meta de 20–50%/ano.
+
+## Estudo 137 (12/12/2026) — rolagem mecânica de commodities ("Goldman Roll", `USO` e `UNG`) — NÃO PASSA
+
+`monitor/replay_goldman_roll.py` (pré-registro no commit `c42e9523`, antes de qualquer retorno), log `claude/goldman_roll.log`. Janela pública de rolagem de índices/ETFs de commodities (dias úteis 5 a 9 do mês) em `USO` e `UNG` (2006–2026, **482 eventos / 247 meses**), líquido de T-Bill (`^IRX`) e custo 0.06%, bootstrap por mês, Bonferroni IC 97.5% para 2 braços.
+
+Braço A (durante o roll du 5–9, vendido): liq **−0.23%** IC97.5 [−0.91, +0.45], diff vs. placebo fim de mês −0.38% [−1.30, +0.54]. Braço B (pós-roll du 10–14, comprado): liq **−0.66%** [−1.35, +0.02], diff −0.40% [−1.38, +0.54]. Igual em `USO`, `UNG`, `CL=F` (2000–26), pré-roll du 1–4 (+0.00%) e nas duas metades. O efeito da rolagem existe no spread entre vencimentos (calendar spread), não na direção do contrato frontal.
