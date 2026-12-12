@@ -1,0 +1,29 @@
+
+=== 131: CARRY ===
+  LIQUIDO (decide)                  n= 332 media +0.128% IC95 [-0.107, +0.357]
+  bruto                             n= 332 media +0.298% IC95 [+0.063, +0.528]
+  liquido sem spread de swap        n= 332 media +0.295% IC95 [+0.060, +0.524]
+  liquido 1999-2014                 n= 190 media +0.206% IC95 [-0.141, +0.541]
+  liquido 2015-2026                 n= 142 media +0.024% IC95 [-0.287, +0.335]
+  liquido ao ano +1.26% | queda maxima -33.3% | 1999-03 a 2026-10
+DECISAO 131: NAO PASSA
+
+=== 132: TENDENCIA 12 MESES ===
+  LIQUIDO (decide)                  n= 321 media +0.009% IC95 [-0.205, +0.230]
+  bruto                             n= 321 media +0.099% IC95 [-0.114, +0.321]
+  liquido sem spread de swap        n= 321 media +0.092% IC95 [-0.121, +0.313]
+  liquido 1999-2014                 n= 179 media +0.091% IC95 [-0.251, +0.411]
+  liquido 2015-2026                 n= 142 media -0.095% IC95 [-0.375, +0.183]
+  liquido ao ano -0.14% | queda maxima -39.9% | 2000-02 a 2026-10
+DECISAO 132: NAO PASSA
+
+=== 133: FLUXO DO FIX DE FIM DE MES ===
+  LIQUIDO 12h-16h (decide)          n= 291 media +0.040% IC95 [+0.008, +0.073]
+  EXCESSO 12h-16h (decide)          n= 291 media +0.060% IC95 [+0.028, +0.092]
+  excesso 2002-2014                 n= 150 media +0.080% IC95 [+0.030, +0.129]
+  excesso 2015-2026                 n= 141 media +0.038% IC95 [-0.002, +0.079]
+  liquido 15h-16h                   n= 290 media +0.030% IC95 [+0.009, +0.053]
+  excesso 15h-16h                   n= 290 media +0.051% IC95 [+0.029, +0.073]
+  liquido reversao 16h-20h          n= 287 media +0.003% IC95 [-0.019, +0.025]
+  excesso reversao 16h-20h          n= 287 media +0.026% IC95 [+0.004, +0.048]
+DECISAO 133: PASSA

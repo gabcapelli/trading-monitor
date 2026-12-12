@@ -6,7 +6,11 @@ DADO
 - Spot diario: FRED H.10 (9 moedas contra o dolar), 1998 a 2026.
 - Juro: taxa de politica monetaria dos bancos centrais (BIS, mensal; buraco =
   ultimo valor).
-- Intradiario: HistData, candles de 1 minuto (horario EST fixo = UTC-5).
+- Intradiario: HistData, candles de 1 minuto (horario de Nova York).
+  CORRECAO de 12/12/2026, depois da 1a rodada: eu assumi UTC-5 fixo, mas o salto do
+  payroll aparece as 08:30 no verao e no inverno, entao o arquivo segue o horario de
+  verao dos EUA. Na 1a rodada (claude/forex_fuso_errado.log) a janela do 133 ficou
+  13h-17h de Londres no verao. Corrigida so a conversao de horario; a regra nao mudou.
 - S&P 500 diario: Yahoo ^GSPC.
 
 MOEDAS (131 e 132): EUR, GBP, AUD, NZD, JPY, CAD, CHF, NOK, SEK, todas como valor
@@ -96,13 +100,18 @@ def _le(nome):
 
 # --------------------------------------------------------------------------- dado
 
-def londres_para_est(d, hora):
-    """datetime (EST fixo) correspondente a `hora` de Londres no dia d."""
-    def ultimo_domingo(mes):
+def londres_para_arquivo(d, hora):
+    """Carimbo do HistData (hora de Nova York, COM horario de verao) para `hora` de Londres."""
+    def domingo(mes, n):
+        """n-esimo domingo do mes; n = -1 e o ultimo."""
+        if n > 0:
+            x = date(d.year, mes, 1)
+            return x + timedelta((6 - x.weekday()) % 7 + 7 * (n - 1))
         x = date(d.year, mes, 31)
         return x - timedelta((x.weekday() + 1) % 7)
-    bst = ultimo_domingo(3) <= d < ultimo_domingo(10)
-    return datetime(d.year, d.month, d.day, hora) - timedelta(hours=5 + bst)
+    bst = domingo(3, -1) <= d < domingo(10, -1)
+    eua = (domingo(3, 2) <= d < domingo(11, 1)) if d.year >= 2007 else (domingo(4, 1) <= d < domingo(10, -1))
+    return datetime(d.year, d.month, d.day, hora) - timedelta(hours=bst + (4 if eua else 5))
 
 
 def horarios(par, ano, mes=None):
@@ -129,7 +138,7 @@ def horarios(par, ano, mes=None):
             continue
         px = {}
         for hora in (12, 15, 16, 20):
-            alvo = londres_para_est(d, hora)
+            alvo = londres_para_arquivo(d, hora)
             k = alvo.strftime("%Y%m%d %H%M%S")
             i = bisect.bisect_right(chaves, k) - 1
             # preco no horario, ou o ultimo ate 15 minutos antes
@@ -161,7 +170,7 @@ def baixar():
                            for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]) if c})
     print("diarios ok")
     for par in PARES:
-        destino = os.path.join(DIR, f"{par}.json.gz")
+        destino = os.path.join(DIR, f"{par}_ny.json.gz")
         if os.path.exists(destino):
             continue
         tudo, falhas = {}, []
@@ -171,7 +180,7 @@ def baixar():
             except Exception as e:
                 falhas.append((ano, mes, str(e)[:60]))
             time.sleep(1)
-        _grava(f"{par}.json.gz", tudo)
+        _grava(f"{par}_ny.json.gz", tudo)
         print(par, len(tudo), "dias | falhas:", falhas)
 
 
@@ -294,7 +303,7 @@ def estudo133():
     print("\n=== 133: FLUXO DO FIX DE FIM DE MES ===")
     spx = _le("spx.json.gz")
     dias_spx = sorted(spx)
-    px = {p: _le(f"{p}.json.gz") for p in PARES}
+    px = {p: _le(f"{p}_ny.json.gz") for p in PARES}
     por_mes = {}
     for d in dias_spx:
         por_mes.setdefault(d[:7], []).append(d)

@@ -2238,3 +2238,19 @@ Versão de giro menor do estudo 49, a única que o registro permitia, em dado nu
 - **Limites:** só 86 perpétuos tinham preço no período (45 elegíveis por semana), e os rótulos de corretora são os de hoje.
 
 **Encerra o depósito em corretoras.** Não há mais dado não visto antes de 2026, e não se deve variar o desenho sobre 2020–2026.
+
+## Estudos 131 a 133 (12/12/2026) — forex, rodada única — só o 133 passa, com retorno mínimo
+
+Script `monitor/replay_forex.py` (pré-registro `fafe8f8e`), log `claude/forex.log`. Spot do FRED, juro dos bancos centrais (BIS), 1 minuto do HistData. Custo de varejo incluído.
+
+| Estudo | n | Líquido por período | IC95 | Decisão |
+|---|---|---|---|---|
+| 131 carry (9 moedas, 3 contra 3) | 332 meses | +0.13%/mês (+1.3%/ano, queda −33%) | [−0.11, +0.36] | NÃO PASSA |
+| 132 tendência de 12 meses | 321 meses | +0.01%/mês (−0.1%/ano, queda −40%) | [−0.21, +0.23] | NÃO PASSA |
+| 133 fix de fim de mês (12h–16h de Londres) | 291 meses | +0.04% por evento | [+0.008, +0.073] | **PASSA** |
+
+- **131:** o bruto tem IC > 0 (+0.30%/mês), mas o spread de swap da corretora de varejo leva mais da metade. Em 2015–26 dá ~0.
+- **133, correção de dado:** na 1ª rodada eu assumi que o HistData usava UTC−5 fixo. O salto do payroll aparece às 08:30 no verão e no inverno (2004, 2015, 2024), então o arquivo segue o horário de Nova York, e no verão a janela tinha ficado em 13h–17h de Londres. Naquela rodada (`claude/forex_fuso_errado.log`) o líquido era +0.015% [−0.013, +0.044], NÃO PASSA. Só a conversão de horário mudou, mas o primeiro resultado já tinha sido visto.
+- **133, economia:** ~0.5%/ano sem alavancagem, ~1.4%/ano com 3×. Em 2015–26 o líquido cai para +0.018% por evento (+0.2%/ano, 52% positivos; recorte descritivo), e o excesso tem IC cruzando zero. O efeito está encolhendo.
+
+**Não variar** janela, moedas, sinal ou horizonte sobre estes dados.
