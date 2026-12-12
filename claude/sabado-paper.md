@@ -6,6 +6,37 @@
 > fechamento de sábado. Custo de 0.06% e funding já descontados.
 > **Só reavaliar com 104 sábados novos (~2 anos).** Antes disso é ruído.
 
+## Aberto agora
+
+Cesta comprada no fechamento de sexta (11/12, 21h em Brasília); saída no fechamento de sábado (21h de 12/12 em Brasília).
+
+| Par | Entrada |
+|---|---|
+| BTC ★ | 46940.7 |
+| ETH ★ | 1448.9 |
+| SOL ★ | 57.27 |
+| XRP ★ | 0.7742 |
+| DOGE ★ | 0.0473 |
+| ARB | 0.0974 |
+| WLD | 0.2027 |
+| SUI | 0.5771 |
+| UNI | 3.771 |
+| LINK | 7.227 |
+| BNB | 445.91 |
+| TRX | 0.26756 |
+| ZEC | 717.14 |
+| HYPE | 59.816 |
+| ADA | 0.125 |
+| XLM | 0.12357 |
+| NEAR | 2.565 |
+| AVAX | 5.68 |
+| LTC | 38.65 |
+| BCH | 188.6 |
+
+<sub>★ = cesta secundária (5 maiores). Abertura diária da Binance (UTC).</sub>
+
+## Registrados
+
 **Sábados registrados:** 11 de 104 necessários (11%)
 
 **Acumulado (20 majors):** -14.14% | positivos: 3/11 (27%)
