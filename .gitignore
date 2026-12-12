@@ -17,6 +17,8 @@ monitor/cache_coinbase/
 monitor/cache_wiki/
 monitor/cache_hacks/
 monitor/cache_b3/
+monitor/cache_llama/
 
 # COTAHIST da B3 (~1 GB; baixar de novo se preciso)
-monitor/cache_b3/cotahist/
+monitor/cache_b3/
+monitor/cache_llama/cotahist/
