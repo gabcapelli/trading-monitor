@@ -16,13 +16,15 @@ aluguel (BTC) e proventos ex-data na janela.
 REGRA
 -----
 - Fonte: `oferta_resolucao_160.csv` dentro de `oferta_distribuicao.zip` da CVM
-  (verificado 1x por dia) + mapa CNPJ -> ticker via CVM FCA (`fca_cia_aberta`).
+  (a cada execucao, baixado quando a CVM gera um arquivo novo) + mapa CNPJ ->
+  ticker via CVM FCA (`fca_cia_aberta`).
 - Evento: `Valor_Mobiliario` de acoes/units com `Oferta_inicial != 'S'`.
   Mesmo CNPJ com oferta a menos de 60 dias corridos: descartado.
 - Seja D0 o primeiro pregao B3 >= `Data_requerimento`.
   * Venda (entrada): fechamento do pregao seguinte (D+1).
   * Recompra (saida): fechamento de 10 pregoes apos a entrada (D+11).
-  * Oferta descoberta depois da data de venda (conhecida tarde): descartada.
+  * Oferta descoberta depois da data de venda, ou no proprio dia a partir das
+    17h (conhecida tarde): descartada.
 - Filtro previo (100% passado, nos 20 pregoes anteriores a D0):
   >= 15 pregoes com negocio e volume financeiro medio >= R$ 5M/dia. Entre mais
   de um ticker do mesmo CNPJ, escolhe o de maior volume medio.
@@ -79,6 +81,7 @@ MIN_VOL_DIA = 5_000_000.0
 META = 30
 HORA_AVISO = 10          # Brasilia
 HORA_FECHOU = 19         # fechamento do pregao lido depois disto
+HORA_TARDE = 17          # descoberta no dia da venda a partir daqui ja perdeu o leilao
 DESISTE_DIAS = 10
 
 URL_OFERTAS = "https://dados.cvm.gov.br/dados/OFERTA/DISTRIB/DADOS/oferta_distribuicao.zip"
@@ -154,6 +157,17 @@ def baixar_mapa_cnpj(ano):
         except Exception as e:
             print(f"[followon_paper] FCA {a}: {e}")
     return {k: sorted(v) for k, v in mapa.items()} if ok else None
+
+
+def versao_ofertas():
+    """Last-Modified do arquivo da CVM, ou None se o servidor nao responder."""
+    try:
+        req = urllib.request.Request(URL_OFERTAS, method="HEAD", headers={"User-Agent": "Mozilla/5.0 trading-monitor"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.headers.get("Last-Modified")
+    except Exception as e:
+        print(f"[followon_paper] CVM HEAD: {e}")
+        return None
 
 
 def baixar_ofertas_r160():
@@ -282,7 +296,7 @@ def escolher_ticker_liquido(cands, d0):
     return melhor_tk, round(melhor_vol)
 
 
-def registra_oferta(estado, ev, hoje):
+def registra_oferta(estado, ev, hoje, hora=0):
     chave = ev["req_id"]
     if chave in estado["trades"]:
         return
@@ -297,7 +311,7 @@ def registra_oferta(estado, ev, hoje):
             if abs((d_req - date.fromisoformat(t["t0"])).days) < DEDUP_DIAS:
                 estado["trades"][chave] = {**base, "status": "descartado", "motivo": "cnpj com oferta a < 60 dias"}
                 return
-    if hoje > venda:
+    if hoje > venda or (hoje == venda and hora >= HORA_TARDE):
         estado["trades"][chave] = {**base, "status": "descartado", "motivo": "conhecido tarde (apos D+1)"}
         return
     cands = (estado.get("mapa_cnpj") or {}).get(ev["cnpj"]) or []
@@ -328,7 +342,7 @@ def processa(estado, agora, avisos, ofertas=None, mapa_cnpj=None):
                 if ev["req_id"] in vistos:
                     continue
                 if ev["t0"] >= estado["iniciado"]:
-                    registra_oferta(estado, ev, hoje)
+                    registra_oferta(estado, ev, hoje, agora.hour)
                 vistos.add(ev["req_id"])
             estado["vistos"] = sorted(vistos)
             estado["ultimo_scan"] = hoje.isoformat()
@@ -512,14 +526,17 @@ def main(argv):
                 processa(estado, datetime(dt.year, dt.month, dt.day, 20, tzinfo=BRT), avisos)
     else:
         estado = carrega()
-        hoje_iso = agora.date().isoformat()
         mapa_cnpj = None
         ult_fca = estado.get("ultimo_fca")
         if not estado.get("mapa_cnpj") or not ult_fca or (agora.date() - date.fromisoformat(ult_fca)).days >= 7:
             mapa_cnpj = baixar_mapa_cnpj(agora.year)
-        ofertas = None
-        if estado.get("ultimo_scan") != hoje_iso:
+        # A CVM regrava o arquivo de madrugada (visto as 05:25 UTC). Consultar uma vez por
+        # dia, logo apos a meia-noite, lia sempre o da vespera e perdia a data da venda.
+        ofertas, versao = None, versao_ofertas()
+        if versao is None or versao != estado.get("arquivo_cvm"):
             ofertas = baixar_ofertas_r160()
+            if ofertas is not None:
+                estado["arquivo_cvm"] = versao
         processa(estado, agora, avisos, ofertas=ofertas, mapa_cnpj=mapa_cnpj)
         if avisos:
             import fetch_and_check as M
