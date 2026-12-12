@@ -2220,3 +2220,15 @@ Líquido = bruto − CDI do período − custo (0.05% no índice, 0.20% em açõ
 ## Estudo 130 (12/12/2026) — comprar na data ex de dividendo/JCP na B3 — NÃO PASSA
 
 `monitor/replay_b3_data_ex.py` (pré-registro no commit `d6ba1cfb`, só os marcadores contados antes), log `claude/b3_data_ex.log`. Compra na abertura da data ex, venda 10 pregões depois, universo das 100 mais líquidas, custo 0.20% + CDI. 5349 eventos (198/ano): bruto +0.60% [+0.20, +0.97], **líquido −0.02% [−0.42, +0.36]**, **excesso −0.01% [−0.18, +0.16]**. O bruto é o mercado: o excesso é zero nas duas metades e tanto em dividendo quanto em JCP. **NÃO PASSA.** Não variar prazo, universo nem separar por tipo de provento sobre estes dados.
+
+## Estudo 131 (12/12/2026) — choque de receita/taxas reais on-chain (DefiLlama Fees) — NÃO PASSA
+
+`monitor/replay_llama_fees.py` (pré-registro no commit `9a31458d`, antes de qualquer retorno), log `claude/llama_fees.log`. 138 protocolos-pai DeFi (agrupados por `parentProtocol`, sem CEX/stablecoins) com perpétuo na Binance (vivos e deslistados no S3, 2020–2026). Sinal: média de 7d das taxas reais ≥ 3× a média dos 90d anteriores (com piso US\$ 100k/dia na semana e US\$ 10k/dia nos 90d), cooldown 30d; comprado de `d+2` até `d+9` (7d), custo 0.18% + funding real, bootstrap por semana.
+
+**129 eventos** (93 semanas): liq **−0.07%** IC95 [−3.36, +3.51] (mediana −1.78%); excesso sobre os 20 majors **−1.19%** IC95 [−3.90, +1.92] (mediana −2.88%). Igual em 3d (exc −0.29%), 14d (exc −0.96%), `>= 5x` (exc −0.67%) e 2024–26 (exc −2.04%). Placebo −30d deu liq +3.70%: o rali acontece antes/durante o pico de taxas. Descritivo (sem poder de decisão): o espelho (queda abrupta de taxas `<= 1/3`, vendido 7d, n=114) deu liq +2.30% [−0.23, +4.90] e excesso +2.58% [+0.94, +4.20] (mediana +3.22%), mas sem validação fora da amostra e sujeito à deriva negativa típica de altcoins DeFi contra os majors.
+
+## Estudo 132 (12/12/2026) — fuga súbita de TVL on-chain ("bank run silencioso", DefiLlama TVL) — NÃO PASSA
+
+`monitor/replay_llama_tvl.py` (pré-registro no commit `9a31458d`, antes de qualquer retorno), log `claude/llama_tvl.log`. 234 protocolos-pai DeFi com perpétuo na Binance (vivos e deslistados, 2020–2026). Sinal: TVL ≥ US\$ 10M caindo ≥ 30% em 7d e pelo menos 20 p.p. pior que o BTC; vendido de `d+2` até `d+9` (7d), custo 0.18% + funding real, bootstrap por semana.
+
+**215 eventos** (130 semanas): liq **+0.56%** IC95 [−1.96, +3.10] (mediana +1.50%, pior −115.4%); excesso sobre os 20 majors **+1.31%** IC95 [−0.58, +3.12] (mediana +2.57%). Descritivos: em 14d o excesso sobe para +3.56% [+0.86, +6.25] (liq +2.50% [−0.91, +5.89]) e em fuga forte (`<= −40%`, n=92) dá excesso +2.82% [+0.70, +5.11] (liq +1.88% [−0.80, +5.07]), com "silencioso" (token caiu < 15% na semana) melhor que "token já caiu" (+1.90% vs. +0.38%). Porém os short squeezes (−58% a −115%) mantêm o líquido cruzando zero e o placebo de −30d já tem mediana de excesso de +2.65% para o vendido (deriva estrutural de altcoins DeFi contra os 20 majors). Espelho (alta de TVL `>= +50%`, comprado 7d): excesso −1.31%. **Não otimizar limiar nem horizonte sobre estes dados.**

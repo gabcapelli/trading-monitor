@@ -1,0 +1,29 @@
+Estudo 132 — Fuga Subita de TVL On-Chain (DefiLlama TVL, 2020-2026)
+Protocolos-pai DeFi com perp Binance: 234
+Sinais brutos fuga (<= -30% e <= BTC-20pp, TVL >= $10M): 460 | entrada subita (descritivo): 364
+Operaveis (perp >= 30d e janela completa): 215 (entrada subita descritivo: 116)
+
+  DECIDE liq (vendido 7d)              n=215 (130 sem) media   +0.56% IC95 [  -1.96,   +3.10] med  +1.50% pior -115.4% melh  +50.3%
+  DECIDE excesso vs 20 majors          n=214 (129 sem) media   +1.31% IC95 [  -0.58,   +3.12] med  +2.57% pior  -78.8% melh  +31.5%
+
+  descritivos (sem poder de decisao):
+  liq saida 3d                         n=215 (130 sem) media   -0.56% IC95 [  -2.60,   +1.47] med  +0.25% pior -114.6% melh  +42.7%
+  exc saida 3d                         n=214 (129 sem) media   -0.02% IC95 [  -1.74,   +1.51] med  +1.18% pior -102.9% melh  +43.4%
+  liq saida 14d                        n=209 (128 sem) media   +2.50% IC95 [  -0.91,   +5.89] med  +4.21% pior  -96.2% melh  +53.2%
+  exc saida 14d                        n=208 (127 sem) media   +3.56% IC95 [  +0.86,   +6.25] med  +4.94% pior  -92.6% melh  +66.9%
+  liq placebo -30d                     n=215 (130 sem) media   -3.23% IC95 [  -8.05,   +0.83] med  -0.25% pior -252.6% melh  +41.2%
+  exc placebo -30d                     n=215 (130 sem) media   -1.00% IC95 [  -5.34,   +2.48] med  +2.65% pior -249.8% melh  +57.3%
+  liq ate 2023                         n= 84 ( 48 sem) media   +1.55% IC95 [  -2.23,   +5.84] med  +2.43% pior  -78.2% melh  +50.3%
+  exc ate 2023                         n= 83 ( 47 sem) media   +0.37% IC95 [  -2.49,   +3.25] med  +1.88% pior  -78.8% melh  +27.4%
+  liq 2024-2026                        n=131 ( 82 sem) media   -0.07% IC95 [  -3.30,   +2.98] med  +0.63% pior -115.4% melh  +46.8%
+  exc 2024-2026                        n=131 ( 82 sem) media   +1.91% IC95 [  -0.37,   +4.09] med  +3.20% pior  -67.5% melh  +31.5%
+  liq silencioso (tk 7d > -15%)        n=132 ( 99 sem) media   +1.14% IC95 [  -1.79,   +3.80] med  +2.77% pior  -79.7% melh  +50.3%
+  exc silencioso (tk 7d > -15%)        n=131 ( 98 sem) media   +1.90% IC95 [  -0.59,   +3.96] med  +3.18% pior  -78.8% melh  +29.9%
+  liq tk ja caiu (<= -15%)             n= 83 ( 53 sem) media   -0.35% IC95 [  -4.59,   +3.67] med  -0.75% pior -115.4% melh  +46.8%
+  exc tk ja caiu (<= -15%)             n= 83 ( 53 sem) media   +0.38% IC95 [  -2.17,   +3.34] med  +1.26% pior  -67.3% melh  +31.5%
+  liq fuga forte (<= -40%)             n= 92 ( 68 sem) media   +1.88% IC95 [  -0.80,   +5.07] med  +3.13% pior  -57.8% melh  +50.3%
+  exc fuga forte (<= -40%)             n= 92 ( 68 sem) media   +2.82% IC95 [  +0.70,   +5.11] med  +3.95% pior  -58.9% melh  +31.5%
+  espelho: alta TVL >=+50% (comprado 7d) liq n=116 ( 93 sem) media   +1.54% IC95 [  -2.37,   +5.84] med  -1.40% pior  -37.5% melh +155.1%
+  espelho: alta TVL >=+50% (comprado 7d) exc n=115 ( 92 sem) media   -1.31% IC95 [  -4.50,   +2.50] med  -2.44% pior  -49.7% melh +151.9%
+
+DECISAO: NAO PASSA
