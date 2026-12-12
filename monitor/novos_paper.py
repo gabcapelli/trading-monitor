@@ -90,11 +90,11 @@ def tipos():
 
 
 def novos_eventos(estado, hoje):
-    """Descobre perpetuos novos (estreia com entrada >= inicio)."""
+    """Descobre perpetuos novos (estreia com entrada >= inicio). False se vision falhou."""
     perps = sorted(p for p in U.todos_os_perpetuos() if p.endswith("USDT"))
     if not perps:
         print("  listagem do vision indisponivel")
-        return
+        return False
     falta = [p for p in perps if p not in estado["estreia"]]
     with ThreadPoolExecutor(8) as ex:
         for p, d in zip(falta, ex.map(lambda s: U.estreia(s, {}), falta)):
@@ -119,6 +119,7 @@ def novos_eventos(estado, hoje):
             motivo = f"nao-cripto ({tipo})"
         estado["trades"][p] = {"par": p, "d0": d0, "entrada": d0 + ENTRADA, "tipo": tipo,
                                "status": "descartado" if motivo else "aguardando", "motivo": motivo}
+    return True
 
 
 def revalida_tipo(estado):
@@ -285,8 +286,8 @@ def main():
         estado["inicio"] = hoje
         print(f"iniciando registro em {U._data(hoje)}")
     if estado.get("ultimo_scan") != hoje:
-        novos_eventos(estado, hoje)
-        estado["ultimo_scan"] = hoje
+        if novos_eventos(estado, hoje):
+            estado["ultimo_scan"] = hoje
     abertos, fechados = processa(estado, hoje)
     for t in abertos:
         print(f"  ABRE  {t['par']} a {t['px_in']:g} (stop {t['stop_px']:g})")

@@ -155,21 +155,25 @@ def agenda(trades, chave, base, ent, gatilho):
 
 
 def listagem_tardia(estado, a):
-    """Anuncio 'Binance Will List ... (TK)' para trade aguardando listagem."""
+    """Anuncio 'Binance Will List ... (TK)' para trade aguardando listagem.
+    False = corpo inacessivel, tentar de novo na proxima execucao."""
     if not re.search(r"Will List", a["title"]):
-        return
+        return True
     for chave, t in estado["trades"].items():
         if t["status"] == "aguardando_listagem" and f"({t['token']})" in a["title"]:
             texto, _ = LP.corpo(a["code"])
+            if texto is None:
+                return False
             spot = abertura_spot(texto)
             base = {k: t[k] for k in ("anuncio_id", "code", "titulo", "release", "token")}
             if spot is not None:
                 agenda(estado["trades"], chave, base, spot // MIN * MIN + ATRASO, "anuncio de listagem")
+    return True
 
 
 def abre(estado, agora):
     abertos = []
-    for t in estado["trades"].values():
+    for t in estado.get("trades", {}).values():
         if t["status"] != "agendado" or agora < t["entrada_ts"] + 2 * MIN:
             continue
         for sym in (f"{t['token']}USDT", f"1000{t['token']}USDT"):
@@ -186,7 +190,7 @@ def abre(estado, agora):
 
 def fecha(estado, agora):
     fechados = []
-    for t in estado["trades"].values():
+    for t in estado.get("trades", {}).values():
         if t["status"] != "aberto" or agora < t["saida_ts"] + 2 * MIN:
             continue
         p_out = MP.abertura_1m(t["sym"], t["saida_ts"])
@@ -210,7 +214,10 @@ def processa(estado, agora, arts):
     estado["_agora"] = agora
     vistos = set(estado["vistos"])
     for a in sorted((a for a in arts if a["id"] not in vistos), key=lambda a: a["releaseDate"]):
-        listagem_tardia(estado, a)
+        if a["id"] in vistos:
+            continue
+        if not listagem_tardia(estado, a):
+            continue
         if not RE_TITULO.search(a["title"]) or registra(estado, a):
             vistos.add(a["id"])
     estado["vistos"] = sorted(vistos)
@@ -308,10 +315,10 @@ def main(argv):
     else:
         arts = LP.anuncios()
         if arts is None:
-            print("[airdrop_paper] feed de anuncios inacessivel; nada processado")
-            escreve_ledger(estado, agora)
-            return
-        abertos, fechados = processa(estado, agora, arts)
+            print("[airdrop_paper] feed de anuncios inacessivel; so aberturas/fechamentos processados")
+            abertos, fechados = abre(estado, agora), fecha(estado, agora)
+        else:
+            abertos, fechados = processa(estado, agora, arts)
         notifica(abertos, fechados)
     salva(estado)
     escreve_ledger(estado, agora)

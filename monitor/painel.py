@@ -64,7 +64,7 @@ def _hm(ms):
     return datetime.fromtimestamp(ms / 1000, BRT).strftime("%d/%m %H:%M")
 
 
-def hoje_e_abertos(hoje, un, nv, mt, ct, sb_est, px, lp=(), vm=()):
+def hoje_e_abertos(hoje, un, nv, mt, ct, sb_est, px, lp=(), vm=(), ad=(), cp=()):
     """Linhas de 'Hoje' (o que abriu/fechou desde as 21h de Brasilia = dia UTC) e
     'Abertos agora' (cada posicao aberta a preco de mercado, bruto)."""
     dia_ms = lambda ms: ms // 86_400_000
@@ -81,7 +81,7 @@ def hoje_e_abertos(hoje, un, nv, mt, ct, sb_est, px, lp=(), vm=()):
             ev.append(f"Perpétuo novo: vendeu {curto(t['par'])} a {t['px_in']:g} (stop {t['stop_px']:g})")
         if t["status"] == "fechado" and t.get("dia_saida_stop") == hoje:
             ev.append(f"Perpétuo novo: recomprou {curto(t['par'])}: com stop {_pct(t['com_stop'])}")
-    for nome, ts in (("Monitoring Tag", mt), ("Launchpool", lp)):   # Rompimento 48h encerrado em 30/10/2026
+    for nome, ts in (("Monitoring Tag", mt), ("Launchpool", lp), ("Airdrop", ad), ("Competição", cp)):   # Rompimento 48h encerrado em 30/10/2026
         for t in ts:
             if t["status"] in ("aberto", "fechado") and dia_ms(t["entrada_ts"]) == hoje:
                 lado = "comprou" if t.get("lado", -1) > 0 else "vendeu"
@@ -114,7 +114,7 @@ def hoje_e_abertos(hoje, un, nv, mt, ct, sb_est, px, lp=(), vm=()):
         if t["status"] == "aberto":
             linhas.append(("Perpétuo novo", t["par"], _data(t["entrada"]), t["px_in"], ret(t["par"], t["px_in"], -1),
                            f"stop {t['stop_px']:g}; saída {_data(t['entrada'] + 30)}"))
-    for nome, ts in (("Monitoring Tag", mt), ("Launchpool", lp)):   # Rompimento 48h encerrado em 30/10/2026
+    for nome, ts in (("Monitoring Tag", mt), ("Launchpool", lp), ("Airdrop", ad), ("Competição", cp)):   # Rompimento 48h encerrado em 30/10/2026
         for t in ts:
             if t["status"] == "aberto":
                 lado = t.get("lado", -1)
@@ -172,7 +172,7 @@ def main():
     sab = sb_est.get("sabados", [])
 
     media = lambda xs: sum(xs) / len(xs) if xs else None
-    m_d, m_un, m_nv, m_sb = (media(fech), media([t["hedge"] for t in un_fe]),
+    m_d, m_un, m_nv, m_sb = (media(fech), media([t["hedge"] for t in un_fe if "hedge" in t]),
                              media([t["com_stop"] for t in nv_fe]), media([s["principal"] for s in sab]))
     m_mt = media([t["liq"] for t in mt_fe])
     m_ct = media([t["liq"] for t in ct_fe])
@@ -181,16 +181,22 @@ def main():
          f"_Atualizado em {agora:%d/%m %H:%M} (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._", ""]
 
     L += ["## Precisa de você", ""]
-    fapi = _json("saude_fontes.json").get("fapi", {})
+    saude = _json("saude_fontes.json")
+    fapi = saude.get("fapi", {})
+    cms = saude.get("cms", {})
     fapi_fora = bool(fapi) and not fapi.get("ok", True) and fapi.get("falhas", 0) >= 2
+    cms_fora = bool(cms) and not cms.get("ok", True) and cms.get("falhas", 0) >= 2
     if fapi_fora:
         L += [f"- **Proxy da fapi fora** desde {fapi.get('desde')} ({fapi.get('erro')}): registros em papel "
               "com tipo e funding pendentes até voltar. Ver `proxy-vercel/`.", ""]
+    if cms_fora:
+        L += [f"- **Feed de anúncios (/cms) fora** desde {cms.get('desde')} ({cms.get('erro')}): "
+              "Monitoring Tag, Launchpool, Airdrop e Competição sem novos anúncios até voltar.", ""]
     if recentes:
         L += [f"- **#{i}** {par.replace('/USDT', '')} Setup {st}, {dr}, R:R {rr:.2f} ({dt[8:10]}/{dt[5:7]} {dt[11:]})"
               for i, dt, par, st, dr, rr in recentes]
         L.append(f"- → marcar status e checks em [sinais.md](claude/sinais.md)")
-    elif not fapi_fora:
+    elif not fapi_fora and not cms_fora:
         L.append("_Nada pendente._")
     antigos = len(cand) - len(recentes)
     if antigos:
@@ -221,10 +227,10 @@ def main():
            f"{'—' if m_d is None else f'{m_d:+.2f}R'} |"),
           "",
           "<sub>Média: Setup A/B em R por trade; desbloqueio com hedge; perpétuo novo com stop; "
-          "Monitoring Tag e Launchpool líquidos (fechados em anúncios); virada do mês líquida do CDI; sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>"]
+          "Monitoring Tag, Launchpool, Airdrop e Competição líquidos (Monitoring Tag fechado em anúncios); virada do mês líquida do CDI; sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>"]
 
     hoje = int(agora.timestamp()) // 86400
-    L += hoje_e_abertos(hoje, list(un), list(nv), mt, ct, sb_est, precos(), lp, vm)
+    L += hoje_e_abertos(hoje, list(un), list(nv), mt, ct, sb_est, precos(), lp, vm, ad, cp)
 
     prox = []            # (dia, texto), os mais proximos primeiro
     for d in sorted({t["t0"] for t in un_ab}):
@@ -241,6 +247,9 @@ def main():
     prox += [(epoca(t["compra"]), "Virada do mês: comprar WIN no fechamento") for t in vm
              if t["status"] == "aguardando" and epoca(t["compra"]) > hoje]
     prox += [(epoca(t["venda"]), "Virada do mês: vender WIN no fechamento") for t in vm_ab]
+    for nome, ts in (("Monitoring Tag", mt_ab), ("Launchpool", lp_ab), ("Airdrop", ad_ab), ("Competição", cp_ab)):
+        for t in ts:
+            prox.append((t["saida_ts"] // 86_400_000, f"{nome}: saída de {t['sym'][:-4]} ({_hm(t['saida_ts'])})"))
     prox = [f"- {_data(d)} · {txt}" for d, txt in sorted(prox)[:4]]
     if prox:
         L += ["", "## Próximos eventos", ""] + prox

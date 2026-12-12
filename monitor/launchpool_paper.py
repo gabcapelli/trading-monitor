@@ -137,6 +137,8 @@ def inicio_farming(texto):
     h = int(h)
     if ampm == "PM" and h < 12:
         h += 12
+    if ampm == "AM" and h == 12:
+        h = 0
     return int(datetime(int(a), int(mes), int(d), h % 24, int(mi), tzinfo=timezone.utc).timestamp() * 1000)
 
 
@@ -182,7 +184,7 @@ def abre(estado, a, agora):
 
 def fecha(estado, agora):
     fechados = []
-    for t in estado["trades"].values():
+    for t in estado.get("trades", {}).values():
         if t["status"] != "aberto" or agora < t["saida_ts"] + 2 * MIN:
             continue
         p_out, b_out = MP.abertura_1m(SYM, t["saida_ts"]), MP.abertura_1m("BTCUSDT", t["saida_ts"])
@@ -208,6 +210,8 @@ def processa(estado, agora, arts):
     vistos = set(estado["vistos"])
     abertos = []
     for a in sorted((a for a in arts if a["id"] not in vistos), key=lambda a: a["releaseDate"]):
+        if a["id"] in vistos:
+            continue
         if not RE_TITULO.search(a["title"]):
             vistos.add(a["id"])
             continue
@@ -301,10 +305,10 @@ def main(argv):
     else:
         arts = anuncios()
         if arts is None:
-            print("[launchpool_paper] feed de anuncios inacessivel; nada processado")
-            escreve_ledger(estado, agora)
-            return
-        abertos, fechados = processa(estado, agora, arts)
+            print("[launchpool_paper] feed de anuncios inacessivel; so fechamentos processados")
+            abertos, fechados = [], fecha(estado, agora)
+        else:
+            abertos, fechados = processa(estado, agora, arts)
         notifica(abertos, fechados)
     salva(estado)
     escreve_ledger(estado, agora)

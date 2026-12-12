@@ -27,6 +27,7 @@ import unlock_paper as U
 
 ARQ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "saude_fontes.json")
 FALHAS_PARA_AVISAR = 2
+CMS_LISTA = "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=48&pageNo=1&pageSize=1"
 
 
 def checar_fapi():
@@ -42,37 +43,64 @@ def checar_fapi():
     e = U._json(f"{U.FAPI}/exchangeInfo")
     if not (isinstance(e, dict) and e.get("symbols")):
         return "exchangeInfo sem resposta"
+    p = U._json(f"{U.FAPI}/premiumIndex?symbol=BTCUSDT")
+    if not (isinstance(p, dict) and p.get("markPrice")):
+        return "premiumIndex sem resposta"
     return None
 
 
-def main():
-    est = json.load(open(ARQ, encoding="utf-8")) if os.path.exists(ARQ) else {}
-    fapi = est.get("fapi", {"ok": True, "falhas": 0, "avisado": False})
-    agora = datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m %H:%M (Brasília)")
+def checar_cms():
+    """None se o feed de anuncios responder (direto ou via proxy /cms)."""
+    proxy = U.FAPI.replace("/fapi/v1", "/cms") if "/fapi/v1" in U.FAPI and "fapi.binance.com" not in U.FAPI else None
+    d = U._json(CMS_LISTA)
+    if not (isinstance(d, dict) and (d.get("data") or {}).get("catalogs")) and proxy:
+        d = U._json(f"{proxy}?catalogId=48&pageNo=1&pageSize=1")
+    if not (isinstance(d, dict) and (d.get("data") or {}).get("catalogs")):
+        return "feed de anuncios (/cms) sem resposta"
+    return None
+
+
+def _atualiza_fonte(est, chave, titulo_fora, titulo_voltou, msg_fora, msg_voltou, checar, agora):
+    item = est.get(chave, {"ok": True, "falhas": 0, "avisado": False})
     try:
-        erro = checar_fapi()
+        erro = checar()
     except Exception as ex:   # qualquer surpresa conta como falha, nunca derruba o job
         erro = f"excecao: {ex}"
 
     if erro is None:
-        if fapi.get("avisado"):
-            M.send_ntfy("Proxy da fapi voltou",
-                        f"Fora desde {fapi.get('desde')}. Os registros em papel reconsultam "
-                        "tipo e funding sozinhos nas proximas execucoes.")
-        fapi = {"ok": True, "falhas": 0, "avisado": False, "ultimo_ok": agora}
-        print("[saude] fapi ok")
+        if item.get("avisado"):
+            M.send_ntfy(titulo_voltou, f"Fora desde {item.get('desde')}. {msg_voltou}")
+        item = {"ok": True, "falhas": 0, "avisado": False, "ultimo_ok": agora}
+        print(f"[saude] {chave} ok")
     else:
-        fapi["falhas"] = fapi.get("falhas", 0) + 1
-        if fapi.get("ok", True):
-            fapi["desde"] = agora
-        fapi.update({"ok": False, "erro": erro})
-        print(f"::warning::fapi/proxy falhou ({fapi['falhas']}x seguidas): {erro}")
-        if fapi["falhas"] >= FALHAS_PARA_AVISAR and not fapi.get("avisado"):
-            M.send_ntfy("Proxy da fapi fora",
-                        f"{erro}. Desde {fapi['desde']}. Registros em papel ficam com tipo '?' e "
-                        "funding pendente ate voltar. Ver proxy-vercel/ e CLAUDE.md.", priority="high")
-            fapi["avisado"] = True
-    est["fapi"] = fapi
+        item["falhas"] = item.get("falhas", 0) + 1
+        if item.get("ok", True):
+            item["desde"] = agora
+        item.update({"ok": False, "erro": erro})
+        print(f"::warning::{chave} falhou ({item['falhas']}x seguidas): {erro}")
+        if item["falhas"] >= FALHAS_PARA_AVISAR and not item.get("avisado"):
+            M.send_ntfy(titulo_fora, f"{erro}. Desde {item['desde']}. {msg_fora}", priority="high")
+            item["avisado"] = True
+    est[chave] = item
+
+
+def main():
+    est = json.load(open(ARQ, encoding="utf-8")) if os.path.exists(ARQ) else {}
+    agora = datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m %H:%M (Brasília)")
+    _atualiza_fonte(
+        est, "fapi",
+        "Proxy da fapi fora", "Proxy da fapi voltou",
+        "Registros em papel ficam com tipo '?' e funding pendente ate voltar. Ver proxy-vercel/ e CLAUDE.md.",
+        "Os registros em papel reconsultam tipo e funding sozinhos nas proximas execucoes.",
+        checar_fapi, agora,
+    )
+    _atualiza_fonte(
+        est, "cms",
+        "Feed de anuncios (/cms) fora", "Feed de anuncios (/cms) voltou",
+        "Monitoring Tag, Launchpool, Airdrop e Competicao ficam sem novos anuncios ate voltar.",
+        "Monitoramento de anuncios normalizado.",
+        checar_cms, agora,
+    )
     with open(ARQ, "w", encoding="utf-8", newline="\n") as f:
         json.dump(est, f, indent=1, ensure_ascii=False)
 

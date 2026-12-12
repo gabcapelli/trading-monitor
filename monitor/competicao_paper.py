@@ -70,14 +70,17 @@ RE_FORA = re.compile(r"conclud|winner|extend|update|result", re.I)
 
 
 def anuncios():
-    out = []
+    out, vistos_id = [], set()
     for cat in CATS:
         d = U._json(LP.LISTA.format(cat))
         if not d and LP._proxy_cms():
             d = U._json(f"{LP._proxy_cms()}?catalogId={cat}&pageNo=1&pageSize=20")
         try:
-            out += [{"id": a["id"], "code": a["code"], "title": a["title"].strip(), "releaseDate": a["releaseDate"]}
-                    for c in d["data"]["catalogs"] for a in c["articles"]]
+            for c in d["data"]["catalogs"]:
+                for a in c["articles"]:
+                    if a["id"] not in vistos_id:
+                        vistos_id.add(a["id"])
+                        out.append({"id": a["id"], "code": a["code"], "title": a["title"].strip(), "releaseDate": a["releaseDate"]})
         except (TypeError, KeyError):
             return None
     return out
@@ -113,17 +116,9 @@ def registra(estado, a, agora):
     return True
 
 
-def processa(estado, agora, arts):
-    if not estado.get("iniciado"):
-        estado.update({"iniciado": agora, "vistos": sorted({a["id"] for a in arts}), "trades": {}})
-        return [], []
-    vistos = set(estado["vistos"])
-    for a in sorted((a for a in arts if a["id"] not in vistos), key=lambda a: a["releaseDate"]):
-        if not ticker(a["title"]) or registra(estado, a, agora):
-            vistos.add(a["id"])
-    estado["vistos"] = sorted(vistos)
+def abre(estado, agora):
     abertos = []
-    for t in estado["trades"].values():
+    for t in estado.get("trades", {}).values():
         if t["status"] != "agendado":
             continue
         sym = None
@@ -136,7 +131,21 @@ def processa(estado, agora, arts):
                 break
         if not sym and agora - t["entrada_ts"] > 10 * MIN:
             t.update({"status": "descartado", "motivo": "sem perpetuo na hora da entrada"})
-    return abertos, AP.fecha(estado, agora)
+    return abertos
+
+
+def processa(estado, agora, arts):
+    if not estado.get("iniciado"):
+        estado.update({"iniciado": agora, "vistos": sorted({a["id"] for a in arts}), "trades": {}})
+        return [], []
+    vistos = set(estado["vistos"])
+    for a in sorted((a for a in arts if a["id"] not in vistos), key=lambda a: a["releaseDate"]):
+        if a["id"] in vistos:
+            continue
+        if not ticker(a["title"]) or registra(estado, a, agora):
+            vistos.add(a["id"])
+    estado["vistos"] = sorted(vistos)
+    return abre(estado, agora), AP.fecha(estado, agora)
 
 
 def escreve_ledger(estado, agora):
@@ -214,10 +223,10 @@ def main(argv):
     else:
         arts = anuncios()
         if arts is None:
-            print("[competicao_paper] feed de anuncios inacessivel; nada processado")
-            escreve_ledger(estado, agora)
-            return
-        abertos, fechados = processa(estado, agora, arts)
+            print("[competicao_paper] feed de anuncios inacessivel; so aberturas/fechamentos processados")
+            abertos, fechados = abre(estado, agora), AP.fecha(estado, agora)
+        else:
+            abertos, fechados = processa(estado, agora, arts)
         notifica(abertos, fechados)
     salva(estado)
     escreve_ledger(estado, agora)

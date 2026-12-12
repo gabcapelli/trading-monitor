@@ -364,6 +364,8 @@ def fecha(t, estado):
         p1 = abertura(s, t["t0"])
         if p1:
             rc.append(p1 / p0 - 1)
+    if t["cesta_in"] and len(rc) < len(t["cesta_in"]) // 2:
+        return False
     t.update({"px_out": px, "ret": r, "ret_cesta": sum(rc) / len(rc) if rc else 0.0,
               "status": "fechado"})
     cal = estado["calendario"].get(f"{t['par']}|{t['t0']}", {})

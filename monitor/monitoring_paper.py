@@ -84,15 +84,18 @@ BRT = timezone(timedelta(hours=-3))
 
 def anuncios():
     """Lista de {id, title, releaseDate} dos catalogos 49 e 161, ou None se o feed falhar."""
-    out = []
+    out, vistos_id = [], set()
     proxy = U.FAPI.replace("/fapi/v1", "/cms") if "/fapi/v1" in U.FAPI and "fapi.binance.com" not in U.FAPI else None
     for cat in (49, 161):
         d = U._json(CMS.format(cat))
         if not d and proxy:
             d = U._json(f"{proxy}?catalogId={cat}&pageNo=1&pageSize=20")
         try:
-            out += [{"id": a["id"], "title": a["title"].strip(), "releaseDate": a["releaseDate"]}
-                    for c in d["data"]["catalogs"] for a in c["articles"]]
+            for c in d["data"]["catalogs"]:
+                for a in c["articles"]:
+                    if a["id"] not in vistos_id:
+                        vistos_id.add(a["id"])
+                        out.append({"id": a["id"], "title": a["title"].strip(), "releaseDate": a["releaseDate"]})
         except (TypeError, KeyError):
             return None
     return out
@@ -183,7 +186,7 @@ def abre_trades(estado, art, braco, tks, agora, perps):
 
 def fecha_trades(estado, agora):
     fechados = []
-    for t in estado["trades"].values():
+    for t in estado.get("trades", {}).values():
         if t["status"] != "aberto" or agora < t["saida_ts"] + 2 * MIN:
             continue
         p_out, b_out = abertura_1m(t["sym"], t["saida_ts"]), abertura_1m("BTCUSDT", t["saida_ts"])
@@ -209,6 +212,8 @@ def processa(estado, agora, arts):
     perps = info_perps() if pendentes else {}
     abertos = []
     for a in sorted(pendentes, key=lambda a: a["releaseDate"]):
+        if a["id"] in vistos:
+            continue
         for braco, padrao in (("principal", RE_TAG), ("deslistagem", RE_DELIST)):
             tks = tokens(a["title"], padrao)
             if not tks:
@@ -326,10 +331,10 @@ def main(argv):
     else:
         arts = anuncios()
         if arts is None:
-            print("[monitoring_paper] feed de anuncios inacessivel; nada processado")
-            escreve_ledger(estado, agora)
-            return
-        abertos, fechados = processa(estado, agora, arts)
+            print("[monitoring_paper] feed de anuncios inacessivel; so fechamentos processados")
+            abertos, fechados = [], fecha_trades(estado, agora)
+        else:
+            abertos, fechados = processa(estado, agora, arts)
         notifica(abertos, fechados)
     salva(estado)
     escreve_ledger(estado, agora)
