@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 12/12 13:10 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 12/12 13:31 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -18,10 +18,11 @@ _Nada pendente._
 | [Airdrop / token novo](claude/airdrop-paper.md) | 0 | 0/30 | — |
 | [Competição de trading](claude/competicao-paper.md) | 1 | 0/30 | — |
 | [Virada do mês](claude/virada-mes-paper.md) | 0 | 0/24 | — |
+| [Follow-on B3](claude/followon-paper.md) | 0 | 0/30 | — |
 | [Sábado](claude/sabado-paper.md) · encerrado em 12/12/2026 | — | 11 | -1.29% |
 | [Setup A/B](claude/estudos-avulsos.md#setups-ab--encerrado-em-25092026) · encerrado | — | 34 | -0.13R |
 
-<sub>Média: Setup A/B em R por trade; desbloqueio com hedge; perpétuo novo com stop; Monitoring Tag e Launchpool líquidos (fechados em anúncios); virada do mês líquida do CDI; sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>
+<sub>Média: Setup A/B em R por trade; desbloqueio com hedge; perpétuo novo com stop; Monitoring Tag, Launchpool, Airdrop e Competição líquidos (Monitoring Tag fechado em anúncios); virada do mês líquida do CDI; follow-on B3 líquido (com BTC real); sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>
 
 ## Hoje
 
@@ -34,9 +35,10 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09854 | +4.86% | com hedge +4.84%; recompra 16/12 |
-| Desbloqueio | SEI | 07/12 | 0.03104 | 0.02955 | +4.80% | com hedge +3.76%; recompra 14/12 |
-| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005718 | +1.09% | com hedge +3.07%; recompra 18/12 |
+| Competição | BILL | 08/12 08:06 | 0.003911 | 0.003823 | +2.25% | vendido; saída 22/12 10:00 |
+| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09826 | +5.13% | com hedge +4.85%; recompra 16/12 |
+| Desbloqueio | SEI | 07/12 | 0.03104 | 0.02945 | +5.12% | com hedge +3.82%; recompra 14/12 |
+| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005714 | +1.16% | com hedge +2.87%; recompra 18/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 

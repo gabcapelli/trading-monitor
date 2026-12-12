@@ -3,6 +3,12 @@
   "ok": true,
   "falhas": 0,
   "avisado": false,
-  "ultimo_ok": "12/12 13:10 (Brasília)"
+  "ultimo_ok": "12/12 13:30 (Brasília)"
+ },
+ "cms": {
+  "ok": true,
+  "falhas": 0,
+  "avisado": false,
+  "ultimo_ok": "12/12 13:30 (Brasília)"
  }
 }
