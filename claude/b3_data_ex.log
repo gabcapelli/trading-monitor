@@ -1,0 +1,13 @@
+=== ESTUDO 125: COMPRAR NA DATA EX (10 pregoes) ===
+  LIQUIDO (decide)                  n= 5349 media  -0.02% IC [ -0.42,  +0.36]
+  EXCESSO (decide)                  n= 5349 media  -0.01% IC [ -0.18,  +0.16]
+  bruto                             n= 5349 media  +0.60% IC [ +0.20,  +0.97]
+  dia ex, abertura->fechamento      n= 5349 media  -0.15% IC [ -0.23,  -0.07]
+  liquido ate 2014                  n= 2449 media  -0.09% IC [ -0.65,  +0.44]
+  excesso ate 2014                  n= 2449 media  -0.13% IC [ -0.39,  +0.13]
+  liquido 2015-2026                 n= 2900 media  +0.05% IC [ -0.52,  +0.62]
+  excesso 2015-2026                 n= 2900 media  +0.09% IC [ -0.12,  +0.31]
+  excesso so dividendo (ED)         n= 2221 media  -0.11% IC [ -0.39,  +0.17]
+  excesso so juros (EJ)             n= 2590 media  +0.03% IC [ -0.19,  +0.26]
+  operacoes: 5349 (198 por ano) | positivas (liq) 49%
+DECISAO 125: NAO PASSA

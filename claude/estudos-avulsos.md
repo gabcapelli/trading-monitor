@@ -2165,3 +2165,7 @@ Pedido do Gabriel: a virada do mês (120) opera pouco. `monitor/replay_b3_freque
 Líquido = bruto − CDI do período − custo (0.05% no índice, 0.20% em ações).
 
 **Leitura:** o efeito bruto existe nos três, e no 123 o excesso sobre o universo se sustenta nas duas metades (2000–14 +0.22%, 2015–26 +0.17%, IC > 0). O que falta é sobrar dinheiro: CDI mais custo consomem o ganho. É o mesmo padrão dos estudos 49, 52 e 53 em cripto. O 124 perdeu o excesso depois de 2015. **Não variar custo, limiar de IFR, saída ou tamanho do universo sobre estes dados.**
+
+## Estudo 125 (12/12/2026) — comprar na data ex de dividendo/JCP na B3 — NÃO PASSA
+
+`monitor/replay_b3_data_ex.py` (pré-registro no commit `d6ba1cfb`, só os marcadores contados antes), log `claude/b3_data_ex.log`. Compra na abertura da data ex, venda 10 pregões depois, universo das 100 mais líquidas, custo 0.20% + CDI. 5349 eventos (198/ano): bruto +0.60% [+0.20, +0.97], **líquido −0.02% [−0.42, +0.36]**, **excesso −0.01% [−0.18, +0.16]**. O bruto é o mercado: o excesso é zero nas duas metades e tanto em dividendo quanto em JCP. **NÃO PASSA.** Não variar prazo, universo nem separar por tipo de provento sobre estes dados.
