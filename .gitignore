@@ -18,7 +18,9 @@ monitor/cache_wiki/
 monitor/cache_hacks/
 monitor/cache_b3/
 monitor/cache_llama/
+monitor/cache_derivativos/
 
 # COTAHIST da B3 (~1 GB; baixar de novo se preciso)
 monitor/cache_b3/
-monitor/cache_llama/cotahist/
+monitor/cache_llama/
+monitor/cache_derivativos/cotahist/
