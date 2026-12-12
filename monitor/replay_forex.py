@@ -72,7 +72,8 @@ JANELAS = {"fix": (12, 16), "h1": (15, 16), "rev": (16, 20)}
 
 
 def _get(url, dados=None, extra=None, timeout=180):
-    req = urllib.request.Request(url, data=dados, headers={**UA, **(extra or {})})
+    base = {} if "stlouisfed" in url else UA      # o FRED trava com User-Agent de navegador
+    req = urllib.request.Request(url, data=dados, headers={**base, **(extra or {})})
     for t in range(4):
         try:
             return urllib.request.urlopen(req, timeout=timeout).read()
