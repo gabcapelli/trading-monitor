@@ -1,0 +1,42 @@
+Estudo 124 — Vencimento do Indice Futuro WIN/IND (Ibovespa 2000-01-01 a 2026-11-30)
+Vencimentos bimestrais: 161 | outras quartas-feiras (placebo): 1198
+
+  DECIDE Braco A: reversao V -> V+2    n= 161 media  +0.20% IC97.5 [ -0.19,  +0.58] mediana  +0.16% pior   -9.5% melhor   +8.5%
+  PLACEBO Braco A: reversao V -> V+2   n=1198 media  -0.11% IC97.5 [ -0.27,  +0.04] mediana  -0.11% pior  -10.4% melhor  +15.4%
+  DECIDE venc - placebo (rev2)         diff    +0.31% IC97.5 [ -0.11,  +0.71]
+
+  DECIDE Braco B: comprado V-3 -> V    n= 161 media  +0.10% IC97.5 [ -0.38,  +0.56] mediana  +0.36% pior   -7.0% melhor   +6.4%
+  PLACEBO Braco B: comprado V-3 -> V   n=1198 media  -0.05% IC97.5 [ -0.24,  +0.13] mediana  +0.03% pior  -19.2% melhor  +16.5%
+  DECIDE venc - placebo (pre3)         diff    +0.14% IC97.5 [ -0.36,  +0.63]
+
+  descritivos (sem poder de decisao, IC95):
+  venc reversao V -> V+1               n= 161 media  -0.00% IC95.0 [ -0.25,  +0.25] mediana  -0.02% pior   -5.1% melhor   +6.2%
+  diff reversao V -> V+1               diff    +0.12% IC95.0 [ -0.14,  +0.38]
+  venc reversao V -> V+3               n= 161 media  +0.14% IC95.0 [ -0.28,  +0.53] mediana  -0.00% pior   -9.5% melhor   +8.8%
+  diff reversao V -> V+3               diff    +0.24% IC95.0 [ -0.21,  +0.69]
+  venc reversao V -> V+2 (sem CDI)     n= 161 media  +0.20% IC95.0 [ -0.14,  +0.53] mediana  +0.16% pior   -9.4% melhor   +8.4%
+  diff reversao V -> V+2 (sem CDI)     diff    +0.31% IC95.0 [ -0.05,  +0.66]
+  venc comprado V-1 -> V               n= 161 media  +0.02% IC95.0 [ -0.25,  +0.26] mediana  +0.07% pior  -11.5% melhor   +4.2%
+  diff comprado V-1 -> V               diff    +0.02% IC95.0 [ -0.29,  +0.29]
+  venc comprado V-5 -> V               n= 161 media  +0.10% IC95.0 [ -0.45,  +0.65] mediana  +0.14% pior  -11.0% melhor  +10.2%
+  diff comprado V-5 -> V               diff    +0.17% IC95.0 [ -0.43,  +0.73]
+  venc comprado V-3 -> V (sem CDI)     n= 161 media  +0.23% IC95.0 [ -0.18,  +0.64] mediana  +0.47% pior   -6.8% melhor   +6.5%
+  diff comprado V-3 -> V (sem CDI)     diff    +0.15% IC95.0 [ -0.28,  +0.56]
+  venc comprado V -> V+2               n= 161 media  -0.51% IC95.0 [ -0.85,  -0.17] mediana  -0.30% pior   -9.5% melhor   +7.6%
+  diff comprado V -> V+2               diff    -0.55% IC95.0 [ -0.91,  -0.19]
+
+  estabilidade temporal (IC95):
+  rev2 2000-2012                       n=  78 media  +0.20% IC95.0 [ -0.44,  +0.85] mediana  +0.17% pior   -9.5% melhor   +8.5%
+  rev2 diff 2000-2012                  diff    +0.45% IC95.0 [ -0.24,  +1.13]
+  rev2 2013-2026                       n=  83 media  +0.20% IC95.0 [ -0.06,  +0.47] mediana  +0.16% pior   -2.0% melhor   +2.9%
+  rev2 diff 2013-2026                  diff    +0.18% IC95.0 [ -0.11,  +0.49]
+  rev2 2020-2026                       n=  41 media  +0.26% IC95.0 [ -0.09,  +0.64] mediana  +0.13% pior   -1.7% melhor   +2.9%
+  rev2 diff 2020-2026                  diff    +0.22% IC95.0 [ -0.19,  +0.64]
+  pre3 2000-2012                       n=  78 media  +0.07% IC95.0 [ -0.58,  +0.71] mediana  +0.53% pior   -7.0% melhor   +6.4%
+  pre3 diff 2000-2012                  diff    +0.20% IC95.0 [ -0.52,  +0.90]
+  pre3 2013-2026                       n=  83 media  +0.12% IC95.0 [ -0.37,  +0.61] mediana  +0.30% pior   -5.1% melhor   +6.1%
+  pre3 diff 2013-2026                  diff    +0.10% IC95.0 [ -0.45,  +0.62]
+  pre3 2020-2026                       n=  41 media  -0.06% IC95.0 [ -0.69,  +0.61] mediana  +0.01% pior   -3.9% melhor   +5.8%
+  pre3 diff 2020-2026                  diff    -0.14% IC95.0 [ -0.86,  +0.57]
+
+DECISAO: NAO PASSA

@@ -1,0 +1,38 @@
+Estudo 125 — Drift pre-COPOM em Ibovespa/WIN e Dolar/WDO (reunioes ordinarias)
+Reunioes ordinarias (2000-2026): 241 | Ibov validas: 241 | PTAX/WDO (2011-2026): 122
+
+  DECIDE Braco 1: WIN comprado D-2->D  n= 241 media  +0.25% IC97.5 [ -0.09,  +0.62] mediana  +0.15% pior   -6.1% melhor  +18.2%
+  PLACEBO WIN comprado (sem COPOM)     n=5704 media  -0.03% IC97.5 [ -0.10,  +0.04] mediana  -0.00% pior  -21.4% melhor  +17.8%
+  DECIDE WIN eventos - placebo         diff    +0.28% IC97.5 [ -0.07,  +0.65]
+
+  DECIDE Braco 2: WDO vendido J10(D-1)->J13(D) n= 122 media  -0.01% IC97.5 [ -0.25,  +0.22] mediana  -0.01% pior   -3.8% melhor   +3.8%
+  PLACEBO WDO vendido (sem COPOM)      n=3312 media  -0.05% IC97.5 [ -0.10,  -0.01] mediana  -0.03% pior   -8.7% melhor   +6.4%
+  DECIDE WDO eventos - placebo         diff    +0.04% IC97.5 [ -0.19,  +0.27]
+
+  descritivos Ibovespa (IC95):
+  copom WIN D-2->D sem CDI             n= 241 media  +0.34% IC95.0 [ +0.04,  +0.67] mediana  +0.20% pior   -6.0% melhor  +18.3%
+  diff  WIN D-2->D sem CDI             diff    +0.28% IC95.0 [ -0.03,  +0.60]
+  copom WIN D-1->D                     n= 241 media  +0.11% IC95.0 [ -0.12,  +0.33] mediana  +0.06% pior  -10.4% melhor   +5.3%
+  diff  WIN D-1->D                     diff    +0.15% IC95.0 [ -0.08,  +0.37]
+  copom WIN pos D->D+1                 n= 241 media  -0.04% IC95.0 [ -0.26,  +0.19] mediana  -0.10% pior   -5.4% melhor   +7.4%
+  diff  WIN pos D->D+1                 diff    +0.01% IC95.0 [ -0.22,  +0.23]
+  copom WIN pos D->D+2                 n= 241 media  -0.10% IC95.0 [ -0.40,  +0.21] mediana  +0.04% pior   -9.7% melhor   +9.2%
+  diff  WIN pos D->D+2                 diff    -0.06% IC95.0 [ -0.37,  +0.25]
+  WIN pre2 2000-2013                   n= 138 media  +0.28% IC95.0 [ -0.17,  +0.77] mediana  +0.23% pior   -5.5% melhor  +18.2%
+  WIN diff 2000-2013                   diff    +0.34% IC95.0 [ -0.12,  +0.84]
+  WIN pre2 2014-2026                   n= 103 media  +0.20% IC95.0 [ -0.16,  +0.55] mediana  +0.12% pior   -6.1% melhor   +4.9%
+  WIN diff 2014-2026                   diff    +0.20% IC95.0 [ -0.17,  +0.56]
+  WIN pre2 2020-2026                   n=  55 media  -0.04% IC95.0 [ -0.52,  +0.43] mediana  -0.04% pior   -6.1% melhor   +3.4%
+  WIN diff 2020-2026                   diff    -0.03% IC95.0 [ -0.52,  +0.42]
+
+  descritivos WDO/PTAX (IC95):
+  copom WDO J13(D-1)->J13(D)           n= 122 media  +0.01% IC95.0 [ -0.17,  +0.18] mediana  +0.00% pior   -3.0% melhor   +2.6%
+  diff  WDO J13(D-1)->J13(D)           diff    +0.04% IC95.0 [ -0.13,  +0.22]
+  copom WDO pos J13(D)->J13(D+1)       n= 122 media  -0.15% IC95.0 [ -0.32,  +0.03] mediana  -0.22% pior   -2.5% melhor   +2.6%
+  diff  WDO pos J13(D)->J13(D+1)       diff    -0.11% IC95.0 [ -0.30,  +0.06]
+  WDO pre 2011-2018                    n=  60 media  +0.02% IC95.0 [ -0.30,  +0.34] mediana  -0.21% pior   -2.9% melhor   +3.8%
+  WDO diff 2011-2018                   diff    +0.10% IC95.0 [ -0.23,  +0.44]
+  WDO pre 2019-2026                    n=  62 media  -0.04% IC95.0 [ -0.29,  +0.19] mediana  +0.05% pior   -3.8% melhor   +1.8%
+  WDO diff 2019-2026                   diff    -0.02% IC95.0 [ -0.26,  +0.22]
+
+DECISAO: NAO PASSA

@@ -2151,3 +2151,35 @@ Fragilidades: o efeito recente é pequeno e o IC de 2015–26 cruza zero; em 12 
 
 ### 121, vencimento mensal das opções sobre Ibovespa — NÃO PASSA
 323 vencimentos contra 1042 quartas de controle, IC98.75. Antes: excesso −0.02% [−0.28, +0.22]. Depois: excesso −0.13% [−0.38, +0.11]. Família encerrada.
+
+## Estudo 122 (12/12/2026) — vencimento mensal de opções na Deribit (BTC/ETH), reversão pós-08:00 UTC — NÃO PASSA
+
+`monitor/replay_deribit_expiry.py` (pré-registro no docstring), log `claude/deribit_expiry.log`. Complementar ao estudo 118 (calendário direcional): testa reversão 48h pós-08:00 UTC contra o movimento das 48h anteriores nos 83 vencimentos mensais (2020-01 a 2026-11) em BTCUSDT e ETHUSDT (bootstrap por data, custo 0.18% + funding real); placebo nas 278 outras sextas-feiras.
+
+liq **+0.28%** IC95 [−0.38, +0.95] (mediana +0.22%, 1ª metade +0.16%, 2ª +0.39%); placebo −0.79% [−1.22, −0.36]; diferença vencimentos − placebo **+1.06%** [+0.26, +1.87]. Nos horizontes 24h (+0.85%) e 72h (+1.37%) a diferença sobre o placebo também é positiva com IC > 0, mas o retorno líquido absoluto fica perto de zero (+0.27%) e nos vencimentos trimestrais (maior OI, n=27) dá **−0.01%**. O efeito relativo existe (quebra o momentum de curto prazo das sextas normais), mas não gera retorno absoluto operável (~3%/ano bruto com 12 eventos/ano).
+
+## Estudo 123 (12/12/2026) — propostas de governança DAO com fluxo de caixa (buyback / fee-switch / burn no Snapshot) — NÃO PASSA
+
+`monitor/replay_dao_buyback.py` (pré-registro no docstring), log `claude/dao_buyback.log`, cache `cache_anuncios/dao_buyback_propostas.json`. Varredura de todos os espaços verificados do Snapshot cujo token tem perpétuo USDT-M na Binance (141 espaços, inclusive deslistados); filtro de título sem lookahead (excluindo propostas de pausar/remover e meta-governança `cvx.eth`), dedup 30d e perp ≥ 30d → **38 eventos operáveis** (2020–2026). Comprado de `created + 1h` até +7d, custo 0.18% + funding real.
+
+liq **−1.64%** IC95 [−5.66, +2.57] (mediana −0.39%); excesso sobre os 20 majors **−3.02%** IC95 [−5.07, −1.10] (inteiramente negativo). Mesma direção em 3d (exc −1.01%), 14d (exc −1.89%), pós-votação 7d (exc −0.91%), até 2024 (exc −2.20%), 2025–26 (exc −3.62%) e tanto em buyback/burn (−3.75%) quanto em fee/revenue (−1.62%). O placebo de −30d já dá liq −1.92% e excesso **−2.21%**: DAOs propõem buyback/fee-switch quando o token já está em queda contra o mercado (e a discussão prévia nos fóruns antecipa o Snapshot). **Não inverter para vendido sobre estes dados** — descontando o placebo (−2.21%), sobra ruído (~−0.8%).
+
+## Estudo 124 (12/12/2026) — vencimento do índice futuro WIN/IND na B3 — NÃO PASSA
+
+`monitor/replay_vencimento_win.py` (pré-registro no docstring), log `claude/vencimento_win.log`. 161 vencimentos bimestrais (quarta-feira mais próxima do dia 15 dos meses pares, 2000–2026) no Ibovespa com carrego Meta Selic e custo 0.04%; placebo nas 1.198 outras quartas-feiras; Bonferroni IC 97.5% para 2 braços.
+
+Braço A (reversão V → V+2 contra V−2 → V): liq **+0.20%** IC97.5 [−0.19, +0.58], diff vs. placebo +0.31% [−0.11, +0.71]. Braço B (comprado V−3 → V): liq **+0.10%** [−0.38, +0.56], diff +0.14% [−0.36, +0.63]. Estável perto de zero nas duas metades e em 2020–26. Descritivo: comprado V → V+2 deu −0.51% IC95 [−0.85, −0.17] (diff −0.55%), mas escolhido após ver o dado e com apenas 6 eventos/ano (~3%/ano).
+
+## Estudo 125 (12/12/2026) — drift pré-COPOM em Ibovespa/WIN e Dólar/WDO — NÃO PASSA
+
+`monitor/replay_copom.py` (pré-registro no docstring), log `claude/copom.log`. Reuniões ordinárias oficiais do COPOM via API do BC (241 reuniões em Ibov 2000–2026; 122 em PTAX/WDO 2011–2026 via `cache_ptax/` com carrego CDI−FedFunds); Bonferroni IC 97.5% para 2 braços.
+
+Braço 1 (WIN comprado D−2 → D): liq **+0.25%** IC97.5 [−0.09, +0.62], diff vs. placebo +0.28% [−0.07, +0.65] — e em 2020–26 sumiu (**−0.04%**, diff −0.03%), igual ao pré-FOMC (estudo 32). Braço 2 (WDO vendido J10(D−1) → J13(D)): liq **−0.01%** [−0.25, +0.22], diff +0.04% [−0.19, +0.27]. Pós-COPOM (D → D+1/D+2) também zero nos dois ativos.
+
+## Estudo 126 (12/12/2026) — Follow-on (oferta subsequente de ações) na B3 — **PASSA**, com ressalvas operacionais
+
+`monitor/replay_followon_b3.py` (pré-registro no docstring), log `claude/followon_b3.log`. Ofertas subsequentes de ações da CVM (`oferta_distribuicao.csv` ICVM 400/476 2010–22 + `oferta_resolucao_160.csv` RCVM 160 2023–26, incluindo ofertas caducadas) cruzadas via `CNPJ → ticker` do FCA da CVM com preços diários oficiais do **COTAHIST** da B3 (zero viés de sobrevivência). Deduplicação de 60d por CNPJ e filtro prévio (≥ 15/20 pregões e volume médio ≥ R\$ 5M/dia nos 20 pregões anteriores) → **168 eventos válidos** (2010–2026). Vendido no fechamento de `idx0 + 1` até `idx0 + 11` (10 pregões), custo 0.35% (inclui aluguel BTC padrão).
+
+liq **+1.97%** IC95 [+0.29, +3.59] (mediana +1.60%, pior −32.4%, melhor +52.4%); excesso sobre vender o Ibovespa **+2.34%** IC95 [+0.70, +3.95] (mediana +2.13%). Com custo de 0.60%: liq **+1.72%** [+0.04, +3.34]. Placebo (−30du): liq **−3.41%** [−5.29, −1.75], excesso **−2.16%** [−3.92, −0.59] (as empresas fazem follow-on depois de subir, e caem durante o bookbuilding). Dose-resposta econômica limpa: **Primária** (diluição real, n=120) liq +2.56% [+0.48, +4.73], exc +3.10% [+1.07, +5.24] vs. **Secundária** (n=33) liq −0.69%, exc −0.56%. No regime atual (**RCVM 160**, 2023–26, n=41): liq +3.25% [−0.10, +6.94], excesso **+4.43%** [+1.10, +8.28]. Bootstrap agrupado por mês (96 meses): liq [+0.47, +3.46], exc [+0.87, +3.89]. Sem os 3 maiores trades (`AZUL4`, `IRBR3`, `POSI3`), a média segue em +1.23% líq. / +1.59% exc.
+
+**Ressalvas da auditoria:** (1) `COTAHIST` é nominal; 9 trades tiveram mudança de `DISMES` na janela (2 deles, `LEVE3` e `CURY3`, com queda ex-dividendo que o vendido pagaria). Removendo todos os 9 (`n=159`), o excesso segue significativo em qualquer bootstrap (`+2.00%`, por trade `[+0.33, +3.62]`, por mês `[+0.40, +3.65]`) e o líquido fica em `+1.67%` (por mês `[+0.15, +3.23]`, por trade `[−0.04, +3.32]`); (2) o custo e a disponibilidade reais de aluguel (BTC) em ofertas muito dilutivas (`AZUL4`, `IRBR3`) são mais altos que 0.35% — precisa medir aluguel/disponibilidade real antes de capital real; (3) ritmo recente é ~10 ofertas/ano na RCVM 160; (4) na ICVM 476 (2010–22) a CVM registrava apenas ofertas que avançaram para início/encerramento (na RCVM 160, ofertas caducadas já entram). **Não variar parâmetros (ex.: "só Primária") sobre esta amostra.** Próximo passo: registro em papel lendo `oferta_resolucao_160.csv` da CVM + taxa real de BTC da B3 (`BTBLoanBalance`).

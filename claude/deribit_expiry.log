@@ -1,0 +1,33 @@
+Estudo 122 — Vencimento mensal de opcoes na Deribit (BTC/ETH, 2020-01 a 2026-11)
+Datas geradas: 83 vencimentos mensais (27 trimestrais), 278 outras sextas (placebo)
+
+  DECIDE rev 48h (vencimentos)         n= 83 media   +0.28% IC95 [  -0.38,   +0.95] mediana  +0.22% pior   -8.9% melhor   +8.9%
+  PLACEBO rev 48h (outras sextas)      n=278 media   -0.79% IC95 [  -1.22,   -0.36] mediana  -0.41% pior  -15.0% melhor  +12.9%
+  DECIDE vencimentos - placebo         diff    +1.06% IC95 [  +0.26,   +1.87]
+
+  descritivos (sem poder de decisao):
+  rev 48h 1a metade (2020-01..2023-05) n= 41 media   +0.16% IC95 [  -0.98,   +1.30] mediana  -0.03% pior   -7.0% melhor   +8.9%
+  rev 48h 2a metade (2023-06..2026-11) n= 42 media   +0.39% IC95 [  -0.35,   +1.11] mediana  +0.55% pior   -8.9% melhor   +7.0%
+  rev 48h so trimestrais (mar/jun/set/dez) n= 27 media   -0.01% IC95 [  -1.03,   +1.06] mediana  +0.20% pior   -5.5% melhor   +8.9%
+  rev 48h mensais nao-trimestrais      n= 56 media   +0.41% IC95 [  -0.44,   +1.25] mediana  +0.34% pior   -8.9% melhor   +8.0%
+  rev 48h so BTCUSDT                   n= 83 media   +0.39% IC95 [  -0.33,   +1.09] mediana  +0.11% pior  -16.9% melhor   +8.7%
+  rev 48h so ETHUSDT                   n= 83 media   +0.16% IC95 [  -0.75,   +1.06] mediana  +0.50% pior  -12.5% melhor  +10.0%
+  rev 24h (vencimentos)                n= 83 media   +0.27% IC95 [  -0.23,   +0.81] mediana  -0.10% pior   -5.3% melhor   +7.2%
+  rev 24h venc - placebo               diff    +0.85% IC95 [  +0.24,   +1.48]
+  rev 72h (vencimentos)                n= 83 media   +0.27% IC95 [  -0.61,   +1.22] mediana  +0.25% pior  -13.2% melhor  +14.8%
+  rev 72h venc - placebo               diff    +1.37% IC95 [  +0.27,   +2.46]
+
+  hipotese alternativa (descritivo): sempre COMPRADO pos-vencimento + retorno pre-vencimento:
+  long 24h (vencimentos)               n= 83 media   +0.00% IC95 [  -0.68,   +0.61] mediana  +0.04% pior  -10.3% melhor   +6.2%
+  long 24h (outras sextas)             n=278 media   -0.12% IC95 [  -0.48,   +0.24] mediana  -0.04% pior  -16.0% melhor  +10.6%
+  long 24h venc - placebo              diff    +0.12% IC95 [  -0.62,   +0.82]
+  long 48h (vencimentos)               n= 83 media   +0.20% IC95 [  -0.57,   +0.97] mediana  +0.27% pior   -9.3% melhor  +11.2%
+  long 48h (outras sextas)             n=278 media   +0.06% IC95 [  -0.41,   +0.52] mediana  +0.02% pior  -15.0% melhor  +12.9%
+  long 48h venc - placebo              diff    +0.14% IC95 [  -0.76,   +1.05]
+  long 72h (vencimentos)               n= 83 media   +0.70% IC95 [  -0.33,   +1.76] mediana  +0.80% pior  -14.1% melhor  +16.5%
+  long 72h (outras sextas)             n=278 media   -0.02% IC95 [  -0.67,   +0.63] mediana  -0.18% pior  -23.0% melhor  +25.5%
+  long 72h venc - placebo              diff    +0.71% IC95 [  -0.52,   +1.93]
+  r_pre 48h (vencimentos)              n= 83 media   -0.36% IC95 [  -1.32,   +0.57] mediana  -0.26% pior  -13.0% melhor  +14.7%
+  r_pre 48h (outras sextas)            n=278 media   +0.25% IC95 [  -0.42,   +0.93] mediana  +0.19% pior  -33.9% melhor  +23.6%
+
+DECISAO: NAO PASSA

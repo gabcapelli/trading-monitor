@@ -16,3 +16,4 @@ monitor/cache_metrics/
 monitor/cache_coinbase/
 monitor/cache_wiki/
 monitor/cache_hacks/
+monitor/cache_b3/

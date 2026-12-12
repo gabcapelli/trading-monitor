@@ -1,0 +1,45 @@
+Estudo 126 — Follow-on (oferta subsequente de acoes na B3, 2010-2026)
+Ofertas deduplicadas (60d): 257 | tickers candidatos via FCA: 237
+Validas: 168 (sem_ticker=21, sem_liq/IPO=67, split_excluido=0, sem_janela=1)
+
+  DECIDE liq (vendido 10du, -0.35%)    n=168 media   +1.97% IC95 [  +0.29,   +3.59] mediana  +1.60% pior  -32.4% melhor  +52.4%
+  DECIDE excesso vs Ibov (10du)        n=168 media   +2.34% IC95 [  +0.70,   +3.95] mediana  +2.13% pior  -32.4% melhor  +57.3%
+
+  descritivos (sem poder de decisao):
+  liq custo 0.60% (10du)               n=168 media   +1.72% IC95 [  +0.04,   +3.34] mediana  +1.35% pior  -32.7% melhor  +52.1%
+  liq saida 5du                        n=168 media   +0.15% IC95 [  -0.84,   +1.16] mediana  +0.01% pior  -20.0% melhor  +31.7%
+  exc saida 5du                        n=168 media   +0.55% IC95 [  -0.41,   +1.52] mediana  +0.10% pior  -18.2% melhor  +29.3%
+  liq saida 20du                       n=166 media   +1.91% IC95 [  -0.24,   +4.03] mediana  +1.15% pior  -43.4% melhor  +64.0%
+  exc saida 20du                       n=166 media   +2.24% IC95 [  +0.17,   +4.36] mediana  +1.85% pior  -46.6% melhor  +72.0%
+  liq reacao 1o dia (idx0->idx0+1)     n=168 media   -1.16% IC95 [  -1.67,   -0.65] mediana  -1.14% pior  -13.7% melhor   +7.4%
+  exc reacao 1o dia                    n=168 media   -0.77% IC95 [  -1.24,   -0.31] mediana  -0.56% pior  -12.5% melhor   +7.6%
+  liq placebo -30du (10du)             n=167 media   -3.41% IC95 [  -5.29,   -1.75] mediana  -2.04% pior  -81.9% melhor  +46.6%
+  exc placebo -30du                    n=167 media   -2.16% IC95 [  -3.92,   -0.59] mediana  -1.05% pior  -77.0% melhor  +42.2%
+
+  recortes (descritivos):
+  liq sem mudanca DISMES               n=159 media   +1.67% IC95 [  -0.04,   +3.32] mediana  +1.57% pior  -32.4% melhor  +52.4%
+  exc sem mudanca DISMES               n=159 media   +2.00% IC95 [  +0.33,   +3.62] mediana  +1.40% pior  -32.4% melhor  +57.3%
+  liq 2010-2018                        n= 38 media   +0.20% IC95 [  -2.25,   +2.56] mediana  +0.63% pior  -18.8% melhor  +18.6%
+  exc 2010-2018                        n= 38 media   -0.54% IC95 [  -3.02,   +1.81] mediana  -0.43% pior  -21.6% melhor  +16.5%
+  liq 2019-2026                        n=130 media   +2.49% IC95 [  +0.57,   +4.56] mediana  +2.68% pior  -32.4% melhor  +52.4%
+  exc 2019-2026                        n=130 media   +3.18% IC95 [  +1.29,   +5.21] mediana  +2.44% pior  -32.4% melhor  +57.3%
+  liq RCVM 160 (2023-2026)             n= 41 media   +3.25% IC95 [  -0.10,   +6.94] mediana  +2.28% pior  -15.9% melhor  +52.4%
+  exc RCVM 160 (2023-2026)             n= 41 media   +4.43% IC95 [  +1.10,   +8.28] mediana  +3.99% pior  -13.7% melhor  +57.3%
+  liq Primaria                         n=120 media   +2.56% IC95 [  +0.48,   +4.73] mediana  +3.04% pior  -32.4% melhor  +52.4%
+  exc Primaria                         n=120 media   +3.10% IC95 [  +1.07,   +5.24] mediana  +3.23% pior  -32.4% melhor  +57.3%
+  liq Secundaria                       n= 33 media   -0.69% IC95 [  -3.04,   +1.73] mediana  +0.35% pior  -15.9% melhor  +18.6%
+  exc Secundaria                       n= 33 media   -0.56% IC95 [  -2.70,   +1.78] mediana  -1.67% pior  -13.7% melhor  +17.9%
+  liq Mista                            n= 15 media   +3.16% IC95 [  -0.07,   +6.86] mediana  +1.57% pior   -6.7% melhor  +21.7%
+  exc Mista                            n= 15 media   +2.69% IC95 [  -1.11,   +7.34] mediana  +3.46% pior  -7.7% melhor  +27.6%
+
+  auditoria (bootstrap por mes + outliers + DISMES):
+  p      (por mes, 96 meses):            media=+1.97% IC95=[+0.47, +3.46]
+  p_exc  (por mes, 96 meses):            media=+2.34% IC95=[+0.87, +3.89]
+  p      sem_dismes (por mes, 91 meses): media=+1.67% IC95=[+0.15, +3.23]
+  p_exc  sem_dismes (por mes, 91 meses): media=+2.00% IC95=[+0.40, +3.65]
+  sem top 1 (AZUL4):                     n=167 liq=+1.67% exc=+2.01%
+  sem top 3 (AZUL4, IRBR3, POSI3):       n=165 liq=+1.23% exc=+1.59%
+  sem top 5:                             n=163 liq=+0.98% exc=+1.31%
+  ICVM 400 (n=33): liq=-0.77% exc=-1.33% | ICVM 476 (n=94): liq=+2.38% exc=+2.72% | RCVM 160 (n=41): liq=+3.25% exc=+4.43%
+
+DECISAO: PASSA (com ressalvas de auditoria: proventos nominais em 9 DISMES e taxa real de aluguel BTC)

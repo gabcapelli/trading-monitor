@@ -1,0 +1,29 @@
+Estudo 123 — Governanca DAO (buyback / fee-switch / burn via Snapshot)
+Espacos verificados com perp Binance: 141
+Propostas casando regex: 76 | operaveis (dedup 30d + perp >= 30d): 38
+Com janela completa de preco: 38
+
+  DECIDE liq (comprado 7d)           n= 38 media   -1.64% IC95 [  -5.66,   +2.57] mediana  -0.39% pior   -24.3% melhor  +34.4%
+  DECIDE excesso vs cesta            n= 38 media   -3.02% IC95 [  -5.07,   -1.10] mediana  -2.27% pior   -21.7% melhor  +10.5%
+
+  descritivos:
+  liq saida 3d                       n= 38 media   +0.59% IC95 [  -2.32,   +3.69] mediana  -0.27% pior   -13.5% melhor  +25.4%
+  exc saida 3d                       n= 38 media   -1.01% IC95 [  -2.84,   +0.86] mediana  -1.51% pior   -18.9% melhor  +14.8%
+  liq saida 14d                      n= 38 media   -0.99% IC95 [  -6.81,   +4.84] mediana  -0.60% pior   -39.3% melhor  +42.9%
+  exc saida 14d                      n= 38 media   -1.89% IC95 [  -5.40,   +1.78] mediana  -2.28% pior   -27.6% melhor  +25.3%
+  liq placebo -30d                   n= 37 media   -1.92% IC95 [  -7.98,   +4.68] mediana  -1.25% pior   -43.8% melhor  +54.8%
+  exc placebo -30d                   n= 37 media   -2.21% IC95 [  -7.10,   +2.97] mediana  -3.28% pior   -45.1% melhor  +38.2%
+  liq pos-votacao 7d                 n= 38 media   -0.64% IC95 [  -5.04,   +3.90] mediana  -1.30% pior   -31.8% melhor  +35.5%
+  exc pos-votacao 7d                 n= 38 media   -0.91% IC95 [  -3.50,   +1.82] mediana  -1.36% pior   -18.1% melhor  +22.2%
+  liq pos-votacao 14d                n= 38 media   +3.47% IC95 [  -5.62,  +15.15] mediana  -4.08% pior   -35.3% melhor +138.7%
+  exc pos-votacao 14d                n= 38 media   +3.27% IC95 [  -3.96,  +12.52] mediana  -2.38% pior   -27.7% melhor +115.9%
+  liq ate 2024                       n= 16 media   +0.63% IC95 [  -6.27,   +8.29] mediana  +1.78% pior   -17.5% melhor  +34.4%
+  exc ate 2024                       n= 16 media   -2.20% IC95 [  -5.21,   +0.50] mediana  -1.13% pior   -15.6% melhor   +6.6%
+  liq 2025-2026                      n= 22 media   -3.29% IC95 [  -7.84,   +1.36] mediana  -0.39% pior   -24.3% melhor  +24.3%
+  exc 2025-2026                      n= 22 media   -3.62% IC95 [  -6.34,   -1.05] mediana  -2.70% pior   -21.7% melhor  +10.5%
+  liq buyback/burn                   n= 25 media   -0.62% IC95 [  -5.50,   +4.36] mediana  -0.39% pior   -24.3% melhor  +34.4%
+  exc buyback/burn                   n= 25 media   -3.75% IC95 [  -6.44,   -1.28] mediana  -3.00% pior   -21.7% melhor   +8.5%
+  liq fee/revenue                    n= 13 media   -3.60% IC95 [  -9.67,   +3.05] mediana  -8.04% pior   -21.7% melhor  +24.2%
+  exc fee/revenue                    n= 13 media   -1.62% IC95 [  -4.41,   +1.38] mediana  -2.27% pior   -10.9% melhor  +10.5%
+
+DECISAO: NAO PASSA
