@@ -1,0 +1,32 @@
+Estudo 134 — Panico de Volatilidade Implicita (Deribit DVOL em BTC/ETH, 2021-2026)
+  DVOL BTC: 2080 dias (2021-03-24 .. 2026-12-02)
+  DVOL ETH: 2080 dias (2021-03-24 .. 2026-12-02)
+
+Eventos DVOL >= 1.25x SMA20 (comprado 7d): 32 | dias fora: 4001
+
+  DECIDE liq (comprado 7d)             n=  32 ( 21 sem) media  -1.80% IC95.0 [ -5.85,  +1.99] med  -0.86% pior  -36.6% melh  +17.6%
+  CONTROLE dias fora (comprado 7d)     n=4001 (294 sem) media  +0.02% IC95.0 [ -0.77,  +0.81] med  -0.33% pior  -41.7% melh  +48.3%
+  DECIDE eventos - dias fora           diff    -1.82% IC95.0 [ -5.86,  +1.98]
+
+  descritivos (IC95, sem poder de decisao):
+  horizonte r3                         n=  32 ( 21 sem) media  -1.82% IC95.0 [ -4.16,  +0.70] med  -1.41% pior  -12.1% melh  +14.8%
+  r3 eventos - fora                    diff    -1.73% IC95.0 [ -4.06,  +0.85]
+  horizonte r14                        n=  31 ( 20 sem) media  -0.76% IC95.0 [ -5.55,  +3.88] med  -1.46% pior  -25.3% melh  +19.7%
+  r14 eventos - fora                   diff    -1.05% IC95.0 [ -5.83,  +3.64]
+  panico baixista (ret3 < 0)           n=  16 (  9 sem) media  -5.64% IC95.0 [-11.55,  +0.23] med  -5.98% pior  -36.6% melh  +17.6%
+  panico baixista (ret3 < 0) - fora    diff    -5.66% IC95.0 [-11.41,  +0.22]
+  pico em rali (ret3 >= 0)             n=  16 ( 12 sem) media  +2.04% IC95.0 [ -1.15,  +5.25] med  +0.14% pior   -8.1% melh  +14.8%
+  pico em rali (ret3 >= 0) - fora      diff    +2.02% IC95.0 [ -1.30,  +5.26]
+  2021-2023                            n=  23 ( 14 sem) media  -2.23% IC95.0 [ -7.43,  +2.88] med  -1.35% pior  -36.6% melh  +17.6%
+  2021-2023 - fora                     diff    -2.25% IC95.0 [ -7.62,  +2.95]
+  2024-2026                            n=   9 (  7 sem) media  -0.71% IC95.0 [ -4.93,  +3.37] med  -0.22% pior   -9.5% melh   +7.6%
+  2024-2026 - fora                     diff    -0.73% IC95.0 [ -5.09,  +3.59]
+  so BTC                               n=  18 ( 18 sem) media  -1.19% IC95.0 [ -4.07,  +1.69] med  -0.54% pior  -11.2% melh  +14.8%
+  so BTC - fora                        diff    -1.21% IC95.0 [ -4.06,  +1.78]
+  so ETH                               n=  14 ( 14 sem) media  -2.58% IC95.0 [ -9.23,  +3.16] med  -1.35% pior  -36.6% melh  +17.6%
+  so ETH - fora                        diff    -2.60% IC95.0 [ -9.60,  +3.37]
+  limiar >= 1.20x (7d)                 n=  53 ( 36 sem) media  +0.55% IC95.0 [ -2.05,  +3.18] med  -0.12% pior  -22.8% melh  +27.4%
+  limiar >= 1.35x (7d)                 n=  15 ( 10 sem) media  +0.13% IC95.0 [ -4.05,  +4.97] med  -1.49% pior  -11.2% melh  +17.6%
+  espelho complacencia <=p10 (vend 7d) n= 178 (119 sem) media  +0.37% IC95.0 [ -1.25,  +2.04] med  +0.80% pior  -37.1% melh  +27.0%
+
+DECISAO: NAO PASSA

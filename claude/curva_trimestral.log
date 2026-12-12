@@ -1,0 +1,42 @@
+Estudo 133 — Curva de Futuros Trimestrais na Binance (BTC/ETH, 2021-2026)
+Eventos Braco A (base <= p10, comprado 7d): 162 | backwardation (<0%): 11
+Eventos Braco B (base >= p90, vendido 7d):  129
+
+  DECIDE Braco A: base<=p10 (comprado 7d) n= 162 (100 sem) media  -1.00% IC97.5 [ -3.02,  +0.94] med  -0.07% pior  -40.8% melh  +28.5%
+  CONTROLE dias fora (Braco A)         n=3065 (266 sem) media  +0.17% IC97.5 [ -0.83,  +1.17] med  -0.34% pior  -40.4% melh  +48.3%
+  DECIDE Braco A - fora                diff    -1.17% IC97.5 [ -3.37,  +1.10]
+
+  DECIDE Braco B: base>=p90 (vendido 7d) n= 129 ( 81 sem) media  -0.81% IC97.5 [ -2.54,  +0.88] med  -0.31% pior  -25.5% melh  +16.2%
+  CONTROLE dias fora (Braco B)         n=3225 (275 sem) media  -0.24% IC97.5 [ -1.26,  +0.76] med  +0.07% pior  -48.7% melh  +41.3%
+  DECIDE Braco B - fora                diff    -0.56% IC97.5 [ -2.55,  +1.44]
+
+  descritivos (IC95, sem poder de decisao):
+  backwardation <0% a.a. (comprado 7d) n=  11 ( 10 sem) media  -1.58% IC95.0 [ -8.78,  +4.10] med  -0.54% pior  -20.8% melh  +13.9%
+  backwardation - fora                 diff    -1.75% IC95.0 [ -8.45,  +3.97]
+  combinado A + B (7d)                 n= 291 (179 sem) media  -0.91% IC95.0 [ -2.11,  +0.24] med  -0.11% pior  -40.8% melh  +28.5%
+  A horizonte r3                       n= 162 (100 sem) media  -1.12% IC95.0 [ -2.33,  +0.04] med  -0.43% pior  -20.0% melh  +18.8%
+  A r3 - fora                          diff    -1.14% IC95.0 [ -2.38,  +0.13]
+  A horizonte r14                      n= 162 (100 sem) media  -0.58% IC95.0 [ -2.83,  +1.75] med  -0.84% pior  -41.5% melh  +39.9%
+  A r14 - fora                         diff    -0.99% IC95.0 [ -3.66,  +1.79]
+  A 2021-2023                          n=  69 ( 44 sem) media  -1.61% IC95.0 [ -4.93,  +1.62] med  -1.36% pior  -40.8% melh  +28.5%
+  A 2021-2023 - fora                   diff    -1.72% IC95.0 [ -5.38,  +1.69]
+  A 2024-2026                          n=  93 ( 56 sem) media  -0.54% IC95.0 [ -2.47,  +1.23] med  +0.49% pior  -28.7% melh  +11.3%
+  A 2024-2026 - fora                   diff    -0.76% IC95.0 [ -2.93,  +1.33]
+  A so BTC                             n=  83 ( 83 sem) media  -0.14% IC95.0 [ -1.70,  +1.38] med  +0.12% pior  -26.7% melh  +20.0%
+  A so BTC - fora                      diff    -0.18% IC95.0 [ -1.99,  +1.52]
+  A so ETH                             n=  79 ( 79 sem) media  -1.90% IC95.0 [ -4.39,  +0.49] med  -0.49% pior  -40.8% melh  +28.5%
+  A so ETH - fora                      diff    -2.19% IC95.0 [ -4.85,  +0.42]
+  B horizonte r3                       n= 129 ( 81 sem) media  +0.21% IC95.0 [ -0.81,  +1.24] med  +0.34% pior  -21.2% melh  +13.8%
+  B r3 - fora                          diff    +0.40% IC95.0 [ -0.73,  +1.51]
+  B horizonte r14                      n= 129 ( 81 sem) media  -1.47% IC95.0 [ -3.75,  +0.81] med  -0.13% pior  -30.8% melh  +26.6%
+  B r14 - fora                         diff    -1.11% IC95.0 [ -3.77,  +1.52]
+  B 2021-2023                          n=  57 ( 38 sem) media  -1.63% IC95.0 [ -3.64,  +0.24] med  -1.37% pior  -25.5% melh  +10.7%
+  B 2021-2023 - fora                   diff    -1.45% IC95.0 [ -3.88,  +0.84]
+  B 2024-2026                          n=  72 ( 44 sem) media  -0.15% IC95.0 [ -2.25,  +2.01] med  +0.82% pior  -21.3% melh  +16.2%
+  B 2024-2026 - fora                   diff    +0.14% IC95.0 [ -2.28,  +2.60]
+  B so BTC                             n=  69 ( 69 sem) media  -0.56% IC95.0 [ -2.20,  +0.92] med  +0.82% pior  -21.3% melh  +13.1%
+  B so BTC - fora                      diff    -0.24% IC95.0 [ -2.07,  +1.55]
+  B so ETH                             n=  60 ( 60 sem) media  -1.08% IC95.0 [ -3.18,  +0.90] med  -0.90% pior  -25.5% melh  +16.2%
+  B so ETH - fora                      diff    -0.92% IC95.0 [ -3.15,  +1.38]
+
+DECISAO: NAO PASSA
