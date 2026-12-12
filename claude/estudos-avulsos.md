@@ -2184,6 +2184,22 @@ liq **+1.97%** IC95 [+0.29, +3.59] (mediana +1.60%, pior −32.4%, melhor +52.4%
 
 **Ressalvas da auditoria:** (1) `COTAHIST` é nominal; 9 trades tiveram mudança de `DISMES` na janela (2 deles, `LEVE3` e `CURY3`, com queda ex-dividendo que o vendido pagaria). Removendo todos os 9 (`n=159`), o excesso segue significativo em qualquer bootstrap (`+2.00%`, por trade `[+0.33, +3.62]`, por mês `[+0.40, +3.65]`) e o líquido fica em `+1.67%` (por mês `[+0.15, +3.23]`, por trade `[−0.04, +3.32]`); (2) o custo e a disponibilidade reais de aluguel (BTC) em ofertas muito dilutivas (`AZUL4`, `IRBR3`) são mais altos que 0.35% — precisa medir aluguel/disponibilidade real antes de capital real; (3) ritmo recente é ~10 ofertas/ano na RCVM 160; (4) na ICVM 476 (2010–22) a CVM registrava apenas ofertas que avançaram para início/encerramento (na RCVM 160, ofertas caducadas já entram). **Não variar parâmetros (ex.: "só Primária") sobre esta amostra.** Próximo passo: registro em papel lendo `oferta_resolucao_160.csv` da CVM + taxa real de BTC da B3 (`BTBLoanBalance`).
 
+### Auditoria independente do estudo 126 (12/12/2026) — o PASSA se sustenta
+
+Outra sessão, sem mudar a regra. `monitor/auditoria_followon.py` e `monitor/auditoria_followon_datas.py`, logs `claude/followon_auditoria.log` e `claude/followon_datas.log`. O resultado reproduz exatamente (liq +1.97%, excesso +2.34%, n=168).
+
+| Dúvida | Checagem | Resultado |
+|---|---|---|
+| Data posterior ao que o mercado sabia | 1º fato relevante/comunicado (IPE da CVM) sobre a oferta, contra `t0` | 150 de 168 avisados em `t0` ou antes; 13 no dia seguinte (excesso +0.29%), 5 depois disso, 5 sem documento. Os atrasados não sustentam o resultado |
+| Ibovespa é referência ruim | universo das 100 ações mais líquidas, igual peso | excesso **+2.17% [+0.74, +3.66]** (bootstrap por mês) |
+| Essas ações já caíam de qualquer jeito | mesma janela 30, 50 e 70 pregões depois | excesso +0.63%, +0.40%, +0.21%, todos com IC cruzando zero; antes da oferta subiam (−1.81% para o vendido) |
+| Preço sem ajuste | saltos > 25% e mudanças de DISMES nas janelas | nenhum salto; 8 janelas com DISMES |
+| Ofertas canceladas ausentes em 2010–22 (ICVM 476 só tem as encerradas) | status na RCVM 160 | 51 encerradas, 3 caducadas, 1 concedida. Para zerar o efeito, as ausentes teriam de dar cerca de −26% por operação |
+
+**O que continua aberto:** (1) custo e disponibilidade de aluguel não foram medidos; o limite inferior do IC líquido (+0.29%) some com um custo extra de ~0.3% por 10 pregões (cerca de 7% ao ano), e a média só zera com cerca de 50% ao ano a mais; (2) 2010–2018 é zero (−0.38%), o efeito vem de 2019 em diante, e 2023–26 sozinho não passa (+3.34% [−0.18, +6.83]); (3) concentração: sem os 5 maiores trades o IC cruza zero (+1.16% [−0.10, +2.42]); aparando 10 de cada ponta volta a +1.91% [+0.90, +2.92]; (4) o pré-registro não é verificável no git (script e resultado no mesmo commit); (5) com ~130 estudos no projeto, uma aprovação por sorte é possível.
+
+Detecção ao vivo: a CVM atualiza `oferta_distribuicao.zip` diariamente (o IPE é semanal, não serve para sinal).
+
 ## Estudos 127 a 129 (12/12/2026) — regras com muitas operações na B3 — nenhuma passa
 
 > Numeração: nos scripts, logs e commits estes quatro estudos aparecem como 122 a 125. Duas sessões numeraram
