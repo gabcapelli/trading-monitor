@@ -2220,3 +2220,21 @@ Líquido = bruto − CDI do período − custo (0.05% no índice, 0.20% em açõ
 ## Estudo 130 (12/12/2026) — comprar na data ex de dividendo/JCP na B3 — NÃO PASSA
 
 `monitor/replay_b3_data_ex.py` (pré-registro no commit `d6ba1cfb`, só os marcadores contados antes), log `claude/b3_data_ex.log`. Compra na abertura da data ex, venda 10 pregões depois, universo das 100 mais líquidas, custo 0.20% + CDI. 5349 eventos (198/ano): bruto +0.60% [+0.20, +0.97], **líquido −0.02% [−0.42, +0.36]**, **excesso −0.01% [−0.18, +0.16]**. O bruto é o mercado: o excesso é zero nas duas metades e tanto em dividendo quanto em JCP. **NÃO PASSA.** Não variar prazo, universo nem separar por tipo de provento sobre estes dados.
+
+## Estudo 134 (12/12/2026) — depósito em corretoras, giro menor, 2020–2022 — NÃO PASSA
+
+Versão de giro menor do estudo 49, a única que o registro permitia, em dado nunca baixado. Mesma regra, com 4 carteiras escalonadas de 4 semanas. Script `monitor/replay_depositos_2020.py` (pré-registro `f528f0b0`), log `claude/depositos_2020.log`.
+
+| | Semanas | Tokens/sem. | Líquido/sem. | IC95 | Bruto | Custo + funding |
+|---|---|---|---|---|---|---|
+| **2020–2022 (decide)** | 122 | 45 | **−0.37%** | **[−1.20, +0.22]** | −0.26% | (custo 0.06%) |
+| 2020 | 19 | | +1.08% | [−0.95, +2.62] | +1.58% | |
+| 2021 | 52 | | −1.44% | [−2.39, +0.17] | −1.39% | |
+| 2022 | 51 | | +0.20% | [−0.21, +0.52] | +0.22% | |
+
+- **O giro caiu** (custo de 0.06%/semana contra 0.5% no 49), mas o bruto foi negativo. O que falhou desta vez foi o sinal, não o custo.
+- **A correlação de posto** continua na direção do 49 (−0.033, t = −1.8), mas fraca. Na carteira, a perna vendida subiu mais que a comprada em 2021.
+- **Desenho semanal original em 2020–22** (descritivo): −1.07%/semana [−3.17, +0.49].
+- **Limites:** só 86 perpétuos tinham preço no período (45 elegíveis por semana), e os rótulos de corretora são os de hoje.
+
+**Encerra o depósito em corretoras.** Não há mais dado não visto antes de 2026, e não se deve variar o desenho sobre 2020–2026.
