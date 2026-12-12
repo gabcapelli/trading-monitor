@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 12/12 08:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 12/12 09:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -34,10 +34,10 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Desbloqueio | SEI | 07/12 | 0.03104 | 0.02918 | +5.99% | com hedge +4.37%; recompra 14/12 |
-| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09774 | +5.63% | com hedge +5.05%; recompra 16/12 |
-| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005767 | +0.24% | com hedge +1.63%; recompra 18/12 |
-| Sábado | cesta (20) | 11/12 21:00 | — | — | +0.58% | comprado; saída sábado 21h |
+| Desbloqueio | SEI | 07/12 | 0.03104 | 0.02917 | +6.02% | com hedge +4.61%; recompra 14/12 |
+| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09832 | +5.07% | com hedge +4.68%; recompra 16/12 |
+| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005716 | +1.12% | com hedge +2.74%; recompra 18/12 |
+| Sábado | cesta (20) | 11/12 21:00 | — | — | +0.79% | comprado; saída sábado 21h |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
