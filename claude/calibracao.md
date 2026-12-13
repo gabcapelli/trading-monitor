@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-13 12:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-13 13:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -11,10 +11,10 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
 | Aceitos (R:R >= 2) | 162 | 162 | 50 (31%) | +26.68R (+0.165R/sinal) |
-| Descartados por R:R baixo | 867 | 859 | 546 (64%) | -38.60R (-0.045R/sinal) |
-| TODOS | 1029 | 1021 | 596 (58%) | -11.92R (-0.012R/sinal) |
+| Descartados por R:R baixo | 867 | 860 | 547 (64%) | -38.01R (-0.044R/sinal) |
+| TODOS | 1029 | 1022 | 597 (58%) | -11.33R (-0.011R/sinal) |
 
-**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=596, mediana 0.33R, maximo 1.00R, 9% acima de 0.8R.
+**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=597, mediana 0.33R, maximo 1.00R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
@@ -26,7 +26,7 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DOGE/USDT | B | compra | nao | proximo | 4.49 | 0.58 | aberto | — | — | — | 2026-12-13 12:06 |
+| DOGE/USDT | B | compra | nao | proximo | 4.49 | 0.58 | +0.58 | 0.116 | 0.659 | 1 | 2026-12-13 12:06 |
 | XRP/USDT | B | compra | nao | proximo | 3.82 | 0.28 | +0.28 | 0.344 | 1.033 | 1 | 2026-12-13 10:06 |
 | WLD/USDT | B | venda | sim | proximo | 5.59 | 2.39 | -1.00 | 1.658 | 0.614 | 1 | 2026-12-13 08:06 |
 | DOGE/USDT | B | compra | nao | proximo | 0.23 | 0.23 | +0.23 | 0.817 | 0.771 | 1 | 2026-12-13 00:06 |

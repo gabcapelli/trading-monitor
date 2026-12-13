@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 13/12 12:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 13/12 13:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -34,11 +34,11 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | BILL | 08/12 08:06 | 0.003911 | 0.003728 | +4.68% | vendido; saída 22/12 10:00 |
-| Desbloqueio | SEI | 07/12 | 0.03104 | 0.0297 | +4.32% | com hedge +3.70%; recompra 14/12 |
-| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09983 | +3.61% | com hedge +4.00%; recompra 16/12 |
-| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005691 | +1.56% | com hedge +3.98%; recompra 18/12 |
-| Desbloqueio | KAITO | 13/12 | 0.1115 | 0.1117 | -0.18% | com hedge +1.48%; recompra 20/12 |
+| Competição | BILL | 08/12 08:06 | 0.003911 | 0.003726 | +4.73% | vendido; saída 22/12 10:00 |
+| Desbloqueio | SEI | 07/12 | 0.03104 | 0.02963 | +4.54% | com hedge +3.57%; recompra 14/12 |
+| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09904 | +4.37% | com hedge +4.42%; recompra 16/12 |
+| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005674 | +1.85% | com hedge +3.90%; recompra 18/12 |
+| Desbloqueio | KAITO | 13/12 | 0.1115 | 0.111 | +0.45% | com hedge +1.73%; recompra 20/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
