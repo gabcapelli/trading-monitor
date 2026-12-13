@@ -7,7 +7,7 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-12 (calendário de 2026-12-12)._
+_Atualizado em 2026-12-13 (calendário de 2026-12-13)._
 
 **Trades fechados:** 51 de 150 (34%)
 
@@ -22,12 +22,12 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | SEI | 2026-12-14 | 1.5% | 2026-12-07 | 0.03104 |
 | ARB | 2026-12-16 | 1.3% | 2026-12-09 | 0.10357 |
 | ZK | 2026-12-18 | 2.3% | 2026-12-11 | 0.005781 |
+| KAITO | 2026-12-20 | 3.4% | 2026-12-13 | 0.1115 |
 
 ## Próximas entradas (calendário atual)
 
 | Token | Desbloqueio | % da oferta | % insiders | Entrada prevista |
 |---|---|---|---|---|
-| KAITO | 2026-12-20 | 3.4% | 53% | 2026-12-13 |
 | LISTA | 2026-12-21 | 4.9% | 76% | 2026-12-14 |
 | ZRO | 2026-12-21 | 3.4% | 100% | 2026-12-14 |
 | H | 2026-12-24 | 6.4% | 55% | 2026-12-17 |
@@ -41,6 +41,7 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | STO | 2027-01-03 | 4.3% | 61% | 2026-12-27 |
 | MOVE | 2027-01-09 | 3.3% | 70% | 2027-01-02 |
 | CARV | 2027-01-11 | 4.9% | 100% | 2027-01-04 |
+| PUMP | 2027-01-12 | 1.3% | 100% | 2027-01-05 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 

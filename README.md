@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 12/12 20:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 12/12 21:07 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -10,7 +10,7 @@ _Nada pendente._
 
 | Estratégia | Abertos | Fechados | Média |
 |---|---|---|---|
-| [Desbloqueio](claude/unlock-paper.md) | 3 | 51/150 | +0.68% |
+| [Desbloqueio](claude/unlock-paper.md) | 4 | 51/150 | +0.68% |
 | [Perpétuo novo](claude/novos-paper.md) | 0 | 1/100 | +64.20% |
 | [Rompimento 48h](claude/continuacao-paper.md) · encerrado em 30/10/2026 | — | 33 | -9.12% |
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 2/24 | +6.19% |
@@ -28,24 +28,24 @@ _Nada pendente._
 
 <sub>Desde o fechamento das 21h (Brasília).</sub>
 
-- Desbloqueio: recomprou BB: puro -16.42%, com hedge -15.03%
-- Desbloqueio: recomprou PUMP: puro -6.66%, com hedge -5.26%
+- Desbloqueio: vendeu KAITO a 0.1115 (desbloqueio 20/12)
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | BILL | 08/12 08:06 | 0.003911 | 0.003815 | +2.45% | vendido; saída 22/12 10:00 |
-| Desbloqueio | SEI | 07/12 | 0.03104 | 0.02908 | +6.31% | com hedge +4.48%; recompra 14/12 |
-| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09758 | +5.78% | com hedge +4.97%; recompra 16/12 |
-| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005656 | +2.16% | com hedge +3.30%; recompra 18/12 |
+| Competição | BILL | 08/12 08:06 | 0.003911 | 0.00382 | +2.33% | vendido; saída 22/12 10:00 |
+| Desbloqueio | ARB | 09/12 | 0.10357 | 0.09736 | +6.00% | com hedge +4.85%; recompra 16/12 |
+| Desbloqueio | SEI | 07/12 | 0.03104 | 0.02919 | +5.96% | com hedge +3.80%; recompra 14/12 |
+| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005675 | +1.83% | com hedge +2.64%; recompra 18/12 |
+| Desbloqueio | KAITO | 13/12 | 0.1115 | 0.1114 | +0.09% | com hedge +0.12%; recompra 20/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
 ## Próximos eventos
 
-- 13/12 · Desbloqueio: venda prevista de KAITO
 - 14/12 · Desbloqueio: recompra de SEI
+- 14/12 · Desbloqueio: venda prevista de LISTA, ZRO
 - 16/12 · Desbloqueio: recompra de ARB
 - 18/12 · Desbloqueio: recompra de ZK
 
