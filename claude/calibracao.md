@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-13 20:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-13 21:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -11,10 +11,10 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
 | Aceitos (R:R >= 2) | 162 | 162 | 50 (31%) | +26.68R (+0.165R/sinal) |
-| Descartados por R:R baixo | 871 | 863 | 550 (64%) | -37.10R (-0.043R/sinal) |
-| TODOS | 1033 | 1025 | 600 (59%) | -10.42R (-0.010R/sinal) |
+| Descartados por R:R baixo | 871 | 864 | 551 (64%) | -36.98R (-0.043R/sinal) |
+| TODOS | 1033 | 1026 | 601 (59%) | -10.30R (-0.010R/sinal) |
 
-**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=600, mediana 0.34R, maximo 1.00R, 9% acima de 0.8R.
+**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=601, mediana 0.33R, maximo 1.00R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
@@ -26,7 +26,7 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DOGE/USDT | B | compra | nao | proximo | 0.63 | 0.12 | aberto | — | — | — | 2026-12-13 20:06 |
+| DOGE/USDT | B | compra | nao | proximo | 0.63 | 0.12 | +0.12 | 0.29 | 0.557 | 1 | 2026-12-13 20:06 |
 | ETH/USDT | B | compra | nao | proximo | 1.43 | 0.16 | +0.16 | 0.827 | 0.342 | 1 | 2026-12-13 18:06 |
 | ETH/USDT | B | venda | nao | proximo | 0.18 | 0.18 | +0.18 | 0.881 | 0.26 | 6 | 2026-12-13 14:06 |
 | WLD/USDT | B | venda | nao | proximo | 2.33 | 0.57 | +0.57 | 0.642 | 0.574 | 6 | 2026-12-13 14:06 |

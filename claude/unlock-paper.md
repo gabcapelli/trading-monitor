@@ -7,11 +7,11 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-13 (calendário de 2026-12-13)._
+_Atualizado em 2026-12-14 (calendário de 2026-12-14)._
 
-**Trades fechados:** 51 de 150 (34%)
+**Trades fechados:** 52 de 150 (35%)
 
-**Média por trade:** puro +5.74% · com hedge +0.68% · hedge positivo em 28/51 (55%)
+**Média por trade:** puro +5.70% · com hedge +0.71% · hedge positivo em 29/52 (56%)
 
 _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.1%._
 
@@ -19,17 +19,16 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 
 | Token | Desbloqueio | % da oferta | Venda em (abertura) | Preço de entrada |
 |---|---|---|---|---|
-| SEI | 2026-12-14 | 1.5% | 2026-12-07 | 0.03104 |
 | ARB | 2026-12-16 | 1.3% | 2026-12-09 | 0.10357 |
 | ZK | 2026-12-18 | 2.3% | 2026-12-11 | 0.005781 |
 | KAITO | 2026-12-20 | 3.4% | 2026-12-13 | 0.1115 |
+| LISTA | 2026-12-21 | 4.9% | 2026-12-14 | 0.07903 |
+| ZRO | 2026-12-21 | 3.4% | 2026-12-14 | 0.6341 |
 
 ## Próximas entradas (calendário atual)
 
 | Token | Desbloqueio | % da oferta | % insiders | Entrada prevista |
 |---|---|---|---|---|
-| LISTA | 2026-12-21 | 4.9% | 76% | 2026-12-14 |
-| ZRO | 2026-12-21 | 3.4% | 100% | 2026-12-14 |
 | H | 2026-12-24 | 6.4% | 55% | 2026-12-17 |
 | ALT | 2026-12-27 | 3.1% | 66% | 2026-12-20 |
 | RESOLV | 2026-12-28 | 3.2% | 100% | 2026-12-21 |
@@ -42,6 +41,7 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | MOVE | 2027-01-09 | 3.3% | 70% | 2027-01-02 |
 | CARV | 2027-01-11 | 4.9% | 100% | 2027-01-04 |
 | PUMP | 2027-01-12 | 1.3% | 100% | 2027-01-05 |
+| SEI | 2027-01-13 | 1.5% | 89% | 2027-01-06 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 
@@ -49,6 +49,7 @@ _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só 
 
 | Token | Desbloqueio | % da oferta | Retorno do token | Cesta | Puro | Com hedge | Obs. |
 |---|---|---|---|---|---|---|---|
+| SEI | 2026-12-14 | 1.5% | -3.90% | -1.12% | +3.48% | +2.22% |  |
 | PUMP | 2026-12-12 | 1.3% | +6.53% | +1.50% | -6.66% | -5.26% |  |
 | BB | 2026-12-12 | 2.2% | +16.35% | +1.50% | -16.42% | -15.03% |  |
 | MOVE | 2026-12-10 | 3.4% | -16.69% | -9.98% | +14.96% | +4.86% |  |
