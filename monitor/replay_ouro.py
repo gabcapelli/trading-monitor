@@ -102,7 +102,7 @@ def estudo_138():
     print("=== ESTUDO 138: Asia comprado (00->07 UTC) / NY vendido (14->20 UTC), PAXGUSDT 1h ===")
     t0 = int(datetime(2020, 1, 1, tzinfo=timezone.utc).timestamp())
     t1 = int(datetime(2026, 12, 1, tzinfo=timezone.utc).timestamp())
-    k = D.klines("spot", "PAXGUSDT", t0, t1)
+    k = {ts // 1000: v for ts, v in D.klines("spot", "PAXGUSDT", t0 * 1000, t1 * 1000).items()}
     print(f"  candles: {len(k)}")
     bracos = {"A": (0, 7, 1), "B": (14, 20, -1)}
     regs = {"A": [], "B": []}
