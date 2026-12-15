@@ -1,0 +1,14 @@
+=== ESTUDO 150: comprar BTC 1h depois do 8-K de compra da Strategy, 7 dias ===
+  liquido (DECIDE)                   n=  85 media  -0.20% IC95 [ -1.69,  +1.29] positivos 42/85
+  placebo segundas sem compra        n= 160 media  +0.40% IC95 [ -0.74,  +1.51] positivos 84/160
+  excesso sobre o placebo (DECIDE)   diff   -0.60% IC95 [ -2.45,  +1.30]
+  RESULTADO 150: NAO PASSA
+  descr. compra >= US$500 mi         n=  31 media  +0.38% IC95 [ -1.63,  +2.52] positivos 16/31
+  descr. compra < US$500 mi          n=  54 media  -0.53% IC95 [ -2.58,  +1.59] positivos 26/54
+  descr. 2022                        n=   4 media  -1.44% IC95 [ -9.78,  +5.02] positivos 3/4
+  descr. 2023                        n=   6 media  +4.89% IC95 [ +0.55,  +9.96] positivos 5/6
+  descr. 2024                        n=  14 media  +3.88% IC95 [ -0.43,  +8.73] positivos 10/14
+  descr. 2025                        n=  29 media  -0.44% IC95 [ -2.62,  +1.86] positivos 11/29
+  descr. 2026                        n=  32 media  -2.56% IC95 [ -4.73,  -0.56] positivos 13/32
+  descr. janela 24h                  n=  85 media  -0.28% IC95 [ -0.82,  +0.26] positivos 35/85
+  descr. vendas (vendido? nao: so o BTC comprado) n=2 +1.72% -1.59%

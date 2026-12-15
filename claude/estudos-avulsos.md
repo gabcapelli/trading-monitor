@@ -2360,3 +2360,12 @@ Script `monitor/replay_forex.py` (pré-registro `fafe8f8e`), log `claude/forex.l
 - **148, economia:** ~0.5%/ano sem alavancagem, ~1.4%/ano com 3×. Em 2015–26 o líquido cai para +0.018% por evento (+0.2%/ano, 52% positivos; recorte descritivo), e o excesso tem IC cruzando zero. O efeito está encolhendo.
 
 **Não variar** janela, moedas, sinal ou horizonte sobre estes dados.
+
+## Estudo 150 (15/12/2026) — comprar BTC depois do anúncio de compra da Strategy — NÃO PASSA
+
+`monitor/replay_strategy.py` (pré-registro no commit `5913e812`), log `claude/estudo150.log`, lista em `monitor/cache_anuncios/strategy_8k.json` (8-K da SEC lidos mecanicamente: 86 compras, 2 vendas, 19 semanas paradas, 2022–2026). Compra BTCUSDT 1h depois do aceite do 8-K de compra e segura 7 dias, custo 0.10% e funding real; placebo = segundas 14h UTC sem compra.
+- 85 eventos: líquido **−0.20%** [−1.69, +1.29]; placebo +0.40%; excesso −0.60% [−2.45, +1.30].
+- Por ano: 2023 +4.9% e 2024 +3.9% (alta do BTC), 2025 −0.4%, **2026 −2.6%** [−4.7, −0.6]. Compras ≥ US$500 mi +0.38%, menores −0.53%. Janela de 24h −0.28%.
+- O anúncio não traz informação nova: a compra já aconteceu na semana anterior, e a seguinte não é previsível pelo anúncio. As 2 vendas de bitcoin (08/2026, para recomprar preferenciais) são poucas para estudar.
+
+Estudo das liquidações (cascatas) não rodou: não há histórico grátis (o data.binance.vision não publica liquidationSnapshot, a API da Hyperliquid só dá o recente). O proxy por queda de open interest já é o estudo 31.
