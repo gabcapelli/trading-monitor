@@ -88,7 +88,7 @@ def universo():
         if "<IsTruncated>true" not in x:
             break
         marker = "data/futures/um/monthly/klines/" + ps[-1] + "/"
-    syms = [s for s in syms if s.endswith("USDT")]
+    syms = [s for s in syms if s.endswith("USDT") and s.isascii()]
     vol = {}
 
     def v(s):
