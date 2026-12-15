@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-15 19:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-15 20:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -11,8 +11,8 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
 | Aceitos (R:R >= 2) | 165 | 165 | 51 (31%) | +27.69R (+0.168R/sinal) |
-| Descartados por R:R baixo | 886 | 879 | 562 (64%) | -37.55R (-0.043R/sinal) |
-| TODOS | 1051 | 1044 | 613 (59%) | -9.86R (-0.009R/sinal) |
+| Descartados por R:R baixo | 887 | 879 | 562 (64%) | -37.55R (-0.043R/sinal) |
+| TODOS | 1052 | 1044 | 613 (59%) | -9.86R (-0.009R/sinal) |
 
 **MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=613, mediana 0.34R, maximo 1.00R, 9% acima de 0.8R.
 
@@ -26,6 +26,7 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| ETH/USDT | B | compra | nao | proximo | 1.71 | 0.78 | aberto | — | — | — | 2026-12-15 20:06 |
 | ARB/USDT | B | compra | nao | proximo | 3.27 | 0.42 | +0.42 | 0.407 | 2.213 | 1 | 2026-12-15 15:06 |
 | ARB/USDT | B | compra | nao | proximo | 0.89 | 0.20 | -1.00 | 1.08 | 0.141 | 3 | 2026-12-15 10:06 |
 | UNI/USDT | B | compra | nao | proximo | 0.07 | 0.07 | +0.07 | 0.242 | 0.652 | 1 | 2026-12-15 08:06 |
@@ -50,4 +51,3 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | WLD/USDT | B | venda | nao | proximo | 2.33 | 0.57 | +0.57 | 0.642 | 0.574 | 6 | 2026-12-13 14:06 |
 | DOGE/USDT | B | compra | nao | proximo | 4.49 | 0.58 | +0.58 | 0.116 | 0.659 | 1 | 2026-12-13 12:06 |
 | XRP/USDT | B | compra | nao | proximo | 3.82 | 0.28 | +0.28 | 0.344 | 1.033 | 1 | 2026-12-13 10:06 |
-| WLD/USDT | B | venda | sim | proximo | 5.59 | 2.39 | -1.00 | 1.658 | 0.614 | 1 | 2026-12-13 08:06 |
