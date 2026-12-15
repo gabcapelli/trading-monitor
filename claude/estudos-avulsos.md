@@ -2311,3 +2311,10 @@ O estudo da margem da CME (aumentos forçam a desalavancagem) não foi rodado: a
 - 75 trades: líquido **−0.29%** [−1.36, +0.75]; excesso −0.37% [−1.41, +0.65].
 - Vender no extremo comprado perdeu −1.20% (14 de 33 positivos): na alta de 2024–25, os fundos ficaram no extremo e o ouro continuou subindo. Comprar no extremo vendido deu +0.42%, com IC de ±1.4%.
 - A correlação de posto entre o percentil e o retorno das 4 semanas seguintes é +0.03, ou seja, nenhuma. A posição dos fundos não prevê o ouro. Não variar limiar, janela ou prazo sobre esses relatórios.
+
+## Estudo 143 (15/12/2026) — virada do mês no ouro — NÃO PASSA
+
+`monitor/replay_virada_ouro.py` (pré-registro no commit `b8a5117a`; mesma regra e funções do 120/136), log `claude/estudo143.log`. Comprado em GLD do penúltimo pregão do mês ao 3º pregão do seguinte, custo 0.10% e T-Bill, 264 meses (2004–2026).
+- Líquido **+0.17%** [−0.11, +0.44]; excesso sobre as janelas fora da virada +0.15% [−0.13, +0.44]; 53% dos meses positivos.
+- Sem os 10 melhores meses: −0.01%. 2005–14 ≈ 0; 2015–26 +0.30% [−0.02, +0.62], quase no limite, mas não decide.
+- Fecha a rodada de ouro: 138 a 143, nenhum passa. Não variar a janela sobre esses dados.
