@@ -1,0 +1,43 @@
+=== ESTUDO 138: Asia comprado (00->07 UTC) / NY vendido (14->20 UTC), PAXGUSDT 1h ===
+  candles: 55169
+  A liquido (DECIDE)                 n= 1623 ( 76 m) media  -0.083% IC97.5 [ -0.105,  -0.060]
+  A excesso sobre o dia (DECIDE)     n= 1623 ( 76 m) media  -0.091% IC97.5 [ -0.111,  -0.072]
+  A bruto (descr.)                   n= 1623 ( 76 m) media  +0.017% IC97.5 [ -0.005,  +0.040]
+  A bruto 2020-2022                  n=  602 ( 29 m) media  -0.002% IC97.5 [ -0.032,  +0.027]
+  A bruto 2023-2026                  n= 1021 ( 47 m) media  +0.029% IC97.5 [ -0.002,  +0.060]
+    2020: bruto -0.051% n=85
+    2021: bruto +0.028% n=257
+    2022: bruto -0.016% n=260
+    2023: bruto +0.027% n=260
+    2024: bruto +0.036% n=262
+    2025: bruto +0.050% n=261
+    2026: bruto -0.000% n=238
+  B liquido (DECIDE)                 n= 1630 ( 76 m) media  -0.079% IC97.5 [ -0.110,  -0.045]
+  B excesso sobre o dia (DECIDE)     n= 1630 ( 76 m) media  -0.071% IC97.5 [ -0.095,  -0.046]
+  B bruto (descr.)                   n= 1630 ( 76 m) media  +0.021% IC97.5 [ -0.010,  +0.055]
+  B bruto 2020-2022                  n=  609 ( 29 m) media  +0.025% IC97.5 [ -0.026,  +0.080]
+  B bruto 2023-2026                  n= 1021 ( 47 m) media  +0.019% IC97.5 [ -0.020,  +0.060]
+    2020: bruto -0.011% n=88
+    2021: bruto +0.062% n=261
+    2022: bruto -0.001% n=260
+    2023: bruto -0.005% n=260
+    2024: bruto +0.011% n=262
+    2025: bruto -0.032% n=261
+    2026: bruto +0.110% n=238
+  RESULTADO 138: NAO PASSA
+  sanidade: correlacao diaria PAXG(20h UTC) x GLD(fechamento) = 0.945 (n=1570)
+
+=== ESTUDO 139: rolagem do ouro na COMEX (GLD diario) ===
+  A durante (vendido) liquido (DECIDE) n=  132 (132 m) media  -0.126% IC97.5 [ -0.602,  +0.365]
+  A placebo meses sem rolagem        n=  131 (131 m) media  -0.351% IC97.5 [ -0.852,  +0.174]
+  A rolagem - placebo (DECIDE)       diff   +0.226% IC97.5 [ -0.464,  +0.906]
+  A 2005-2015                        n=   66 ( 66 m) media  -0.341% IC97.5 [ -1.035,  +0.370]
+  A 2016-2026                        n=   66 ( 66 m) media  +0.090% IC97.5 [ -0.572,  +0.765]
+  B pos (comprado) liquido (DECIDE)  n=  132 (132 m) media  +0.072% IC97.5 [ -0.507,  +0.642]
+  B placebo meses sem rolagem        n=  131 (131 m) media  +0.106% IC97.5 [ -0.421,  +0.609]
+  B rolagem - placebo (DECIDE)       diff   -0.034% IC97.5 [ -0.776,  +0.714]
+  B 2005-2015                        n=   66 ( 66 m) media  +0.223% IC97.5 [ -0.684,  +1.189]
+  B 2016-2026                        n=   66 ( 66 m) media  -0.079% IC97.5 [ -0.750,  +0.548]
+  RESULTADO 139: NAO PASSA
+  descr. GC=F A                      n=  132 (132 m) media  -0.147% IC97.5 [ -0.648,  +0.355]  | placebo -0.361%
+  descr. GC=F B                      n=  132 (132 m) media  -0.030% IC97.5 [ -0.604,  +0.532]  | placebo +0.088%

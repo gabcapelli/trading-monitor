@@ -2274,3 +2274,17 @@ Origem: varredura de anúncios de dezembro (`claude/busca-mensal/2026-12.md`, m�
 - Descritivos: 24h +0,74% [−0,5, +2,0]; 72h +2,16% [+0,5, +3,8] com placebo +1,74%. Não decidem, e 72h foi escolha de descritivo, não regra.
 
 Conclusão: sem efeito do anúncio além da deriva. **Não testar outras janelas sobre estes eventos.**
+
+## Estudos 138 e 139 (15/12/2026) — ouro: Ásia × Nova York e rolagem da COMEX — NÃO PASSAM
+
+`monitor/replay_ouro.py` (pré-registro no commit `827c2b66`, antes de qualquer retorno; depois só o ajuste de milissegundos na leitura dos candles), log `claude/estudos138-139.log`. Primeiros estudos com ouro. Instrumento alvo: XAUUSDT da Binance; custo 0.10% ida e volta; bootstrap por mês, Bonferroni IC 97.5%.
+
+**138 — Ásia comprado (00→07 UTC) e Nova York vendido (14→20 UTC), PAXGUSDT 1h, 2020–2026** (PAXG × GLD: correlação diária de 0.945):
+- Braço A (Ásia): n=1623, líquido **−0.083%** [−0.105, −0.060], excesso sobre o dia −0.091%. Bruto +0.017% [−0.005, +0.040].
+- Braço B (NY): n=1630, líquido **−0.079%** [−0.110, −0.045], excesso −0.071%. Bruto +0.021%.
+- O efeito descrito na literatura existe na direção certa, mas vale ~0.02% por janela. É 5× menor que o custo, então o líquido fica negativo com certeza. Não testar outras janelas horárias sobre esses dados.
+
+**139 — rolagem do ouro na COMEX (GLD diário, 2005–2026, 132 meses de rolagem)**, placebo = mesma janela nos meses sem rolagem:
+- Braço A (vendido do 4º ao 9º pregão): líquido −0.126% [−0.60, +0.37]; rolagem − placebo +0.23% [−0.46, +0.91].
+- Braço B (comprado do 9º ao 14º): líquido +0.072% [−0.51, +0.64]; diferença −0.03%.
+- O GC=F dá o mesmo resultado. A rolagem troca um contrato por outro e não muda a exposição líquida ao ouro, então não aparece no preço à vista. Junto com o 137, isso fecha a família da rolagem de commodities.
