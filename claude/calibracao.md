@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-15 08:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-15 09:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -11,10 +11,10 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
 | Aceitos (R:R >= 2) | 165 | 164 | 50 (30%) | +24.68R (+0.150R/sinal) |
-| Descartados por R:R baixo | 884 | 875 | 560 (64%) | -36.04R (-0.041R/sinal) |
-| TODOS | 1049 | 1039 | 610 (59%) | -11.36R (-0.011R/sinal) |
+| Descartados por R:R baixo | 884 | 876 | 561 (64%) | -35.97R (-0.041R/sinal) |
+| TODOS | 1049 | 1040 | 611 (59%) | -11.29R (-0.011R/sinal) |
 
-**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=610, mediana 0.34R, maximo 1.00R, 9% acima de 0.8R.
+**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=611, mediana 0.33R, maximo 1.00R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
@@ -26,10 +26,10 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| UNI/USDT | B | compra | nao | proximo | 0.07 | 0.07 | aberto | — | — | — | 2026-12-15 08:06 |
-| LINK/USDT | B | compra | sim | proximo | 5.27 | 3.01 | aberto | — | — | — | 2026-12-15 08:06 |
+| UNI/USDT | B | compra | nao | proximo | 0.07 | 0.07 | +0.07 | 0.242 | 0.652 | 1 | 2026-12-15 08:06 |
+| LINK/USDT | B | compra | sim | proximo | 5.27 | 3.01 | aberto | 0.238 | 0.476 | — | 2026-12-15 08:06 |
 | ARB/USDT | B | compra | nao | proximo | 3.99 | 0.35 | +0.35 | 0.129 | 1.286 | 1 | 2026-12-15 06:06 |
-| SUI/USDT | A | venda | nao | proximo | — | — | aberto | 0.709 | 1.563 | — | 2026-12-15 03:06 |
+| SUI/USDT | A | venda | nao | proximo | — | — | aberto | 0.8 | 1.563 | — | 2026-12-15 03:06 |
 | ARB/USDT | B | compra | nao | proximo | 3.13 | 0.13 | +0.13 | 0.808 | 0.293 | 1 | 2026-12-15 02:06 |
 | UNI/USDT | B | compra | nao | proximo | 3.96 | 0.05 | +0.05 | 0.652 | 0.182 | 1 | 2026-12-15 02:06 |
 | ARB/USDT | B | compra | nao | proximo | 3.55 | 0.65 | +0.65 | 0.503 | 0.737 | 4 | 2026-12-14 21:06 |
