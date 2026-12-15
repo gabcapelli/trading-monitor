@@ -2262,3 +2262,15 @@ Braço A (`APY >= p90`, vendido 7d, n=124 / 62 semanas): liq **−0.05%** IC97.5
 `monitor/replay_goldman_roll.py` (pré-registro no commit `c42e9523`, antes de qualquer retorno), log `claude/goldman_roll.log`. Janela pública de rolagem de índices/ETFs de commodities (dias úteis 5 a 9 do mês) em `USO` e `UNG` (2006–2026, **482 eventos / 247 meses**), líquido de T-Bill (`^IRX`) e custo 0.06%, bootstrap por mês, Bonferroni IC 97.5% para 2 braços.
 
 Braço A (durante o roll du 5–9, vendido): liq **−0.23%** IC97.5 [−0.91, +0.45], diff vs. placebo fim de mês −0.38% [−1.30, +0.54]. Braço B (pós-roll du 10–14, comprado): liq **−0.66%** [−1.35, +0.02], diff −0.40% [−1.38, +0.54]. Igual em `USO`, `UNG`, `CL=F` (2000–26), pré-roll du 1–4 (+0.00%) e nas duas metades. O efeito da rolagem existe no spread entre vencimentos (calendar spread), não na direção do contrato frontal.
+
+## Estudo 135 (15/12/2026) — a Bybit retira o perpétuo, vender o perp da Binance — NÃO PASSA
+
+Origem: varredura de anúncios de dezembro (`claude/busca-mensal/2026-12.md`, método novo). `monitor/replay_delist_bybit.py`, pré-registrado no commit `0b2e699d` antes de calcular retorno (depois só se corrigiu o desempacotamento de `simbolo_perp`, sem mudar a regra), tentativa única. Log em `claude/estudo135.log`. Eventos: API v5 de anúncios da Bybit (`cache_anuncios/bybit_delist.json`), 271 contratos USDT em 262 anúncios de 2023 a 2026. Ficaram fora os 14 anúncios em lote sem ticker e 13 casos com retirada da Binance junto. 153 casos não tinham perp na Binance. Vende na 2ª hora cheia após o aviso e recompra em 7 dias, com custo de 0,18% e funding real.
+
+- n=116 (114 anúncios). **liq +3,07% IC95 [−0,14, +6,41]** (cruza zero), excesso +4,52% [+0,90, +8,13].
+- **Placebo −30 dias: +2,41% [−1,5, +5,9]**, quase igual ao efeito. É a deriva das alts pequenas contra os majors (como nos estudos 109 e 113), não o anúncio.
+- Mediana −0,18%, positivos 51/116, pior −91% (YALA, squeeze de +222%), depois AIN −54% e OM −50%.
+- Por ano: 2025 +9,7% (n=45), **2026 −1,3% (n=58)**, 2024 +0,1% (n=11).
+- Descritivos: 24h +0,74% [−0,5, +2,0]; 72h +2,16% [+0,5, +3,8] com placebo +1,74%. Não decidem, e 72h foi escolha de descritivo, não regra.
+
+Conclusão: sem efeito do anúncio além da deriva. **Não testar outras janelas sobre estes eventos.**

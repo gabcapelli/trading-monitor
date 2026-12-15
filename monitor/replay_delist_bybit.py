@@ -54,7 +54,7 @@ def eventos():
 
 
 def trade(e, horas):
-    sym = D.simbolo_perp(e["token"], e["ts"])
+    sym, _ = D.simbolo_perp(e["token"], e["ts"])
     if not sym:
         return None, "sem perp na Binance"
     serie = D.klines("futures/um", sym, e["ts"] - 40 * D.DIA, e["ts"] + 12 * D.DIA)
