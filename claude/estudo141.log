@@ -1,0 +1,13 @@
+=== ESTUDO 141: contra o movimento do fim de semana no PAXG (dom 21h -> seg 08h UTC) ===
+  fins de semana: 327; com |W| >= 0.3%: 132; deriva incondicional -0.062%
+  liquido (DECIDE)                     n= 132 media +0.010% IC95 [-0.199, +0.201] positivos 76/132
+  excesso (DECIDE)                     n= 132 media -0.004% IC95 [-0.212, +0.186] positivos 76/132
+  RESULTADO 141: NAO PASSA
+  descr. bruto                         n= 132 media +0.110% IC95 [-0.099, +0.301] positivos 85/132
+  descr. liq 2020-2022                 n=  41 media +0.172% IC95 [+0.012, +0.334] positivos 26/41
+  descr. liq 2023-2026                 n=  91 media -0.064% IC95 [-0.348, +0.193] positivos 50/91
+  descr. liq |W| 0.3-0.6%              n=  76 media +0.003% IC95 [-0.138, +0.145] positivos 41/76
+  descr. liq |W| 0.6-1.0%              n=  39 media -0.107% IC95 [-0.527, +0.231] positivos 24/39
+  descr. liq |W| 1.0-99%               n=  17 media +0.307% IC95 [-0.492, +1.100] positivos 11/17
+  descr. inclinacao segunda ~ W (todos): -0.163 (negativo = reverte)
+  descr. |W| medio 0.370%

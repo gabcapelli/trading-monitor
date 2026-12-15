@@ -2295,3 +2295,12 @@ Conclusão: sem efeito do anúncio além da deriva. **Não testar outras janelas
 - Líquido **+0.53%**, IC95 [−0.49, +1.53]; excesso sobre o ano +0.31% [−0.76, +1.30]. Mediana +0.73%, 25 de 44 positivos, pior −12% (Dhanteras 2008, crise).
 - Descritivos: Akshaya +0.46%, Dhanteras +0.60%; 2005–15 +0.10%, 2016–26 +0.97% [−0.04, +1.99]; vendido depois da festa +0.36% [−0.37, +1.08].
 - O centro é positivo, mas a maior parte é a alta do ouro em geral (excesso de só +0.31%). Com 44 eventos não há poder para separar um efeito de ~0.3%. Não testar outras janelas sobre essas datas; a próxima amostra limpa são as festas de 2027 em diante (2 por ano).
+
+## Estudo 141 (15/12/2026) — ouro tokenizado no fim de semana — NÃO PASSA
+
+`monitor/replay_ouro_fds.py` (pré-registro no commit `99b72e22`), log `claude/estudo141.log`. PAXGUSDT 1h, 2020–2026. Se o PAXG andou ≥ 0.30% de sexta 22h a domingo 21h UTC (COMEX fechada), entra contra o movimento no domingo 21h e sai na segunda 08h UTC, custo 0.10%.
+- 132 trades em 327 fins de semana: líquido **+0.010%** [−0.199, +0.201]; excesso −0.004%.
+- A reversão existe (inclinação −0.16; bruto +0.11%, 85 de 132 acertam a direção), mas o movimento do fim de semana é pequeno (|W| médio 0.37%) e o custo leva o que sobra.
+- 2020–22 +0.17% [+0.01, +0.33], 2023–26 −0.06%: o efeito encolheu quando o ouro tokenizado ganhou liquidez.
+
+O estudo da margem da CME (aumentos forçam a desalavancagem) não foi rodado: a CME bloqueia o acesso automático aos avisos (403) e as listas de terceiros se contradizem. Sem uma lista confiável de datas, não há estudo.
