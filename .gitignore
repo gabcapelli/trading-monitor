@@ -26,3 +26,6 @@ monitor/cache_b3/
 monitor/cache_llama/
 monitor/cache_derivativos/
 monitor/cache_eua/cotahist/
+
+# Dado de forex (FRED, BIS, HistData); baixar de novo com replay_forex.py --baixar
+monitor/cache_forex/

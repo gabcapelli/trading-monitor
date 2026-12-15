@@ -2263,9 +2263,9 @@ Braço A (`APY >= p90`, vendido 7d, n=124 / 62 semanas): liq **−0.05%** IC97.5
 
 Braço A (durante o roll du 5–9, vendido): liq **−0.23%** IC97.5 [−0.91, +0.45], diff vs. placebo fim de mês −0.38% [−1.30, +0.54]. Braço B (pós-roll du 10–14, comprado): liq **−0.66%** [−1.35, +0.02], diff −0.40% [−1.38, +0.54]. Igual em `USO`, `UNG`, `CL=F` (2000–26), pré-roll du 1–4 (+0.00%) e nas duas metades. O efeito da rolagem existe no spread entre vencimentos (calendar spread), não na direção do contrato frontal.
 
-## Estudo 135 (15/12/2026) — a Bybit retira o perpétuo, vender o perp da Binance — NÃO PASSA
+## Estudo 145 (15/12/2026; antes numerado 135 por engano) — a Bybit retira o perpétuo, vender o perp da Binance — NÃO PASSA
 
-Origem: varredura de anúncios de dezembro (`claude/busca-mensal/2026-12.md`, método novo). `monitor/replay_delist_bybit.py`, pré-registrado no commit `0b2e699d` antes de calcular retorno (depois só se corrigiu o desempacotamento de `simbolo_perp`, sem mudar a regra), tentativa única. Log em `claude/estudo135.log`. Eventos: API v5 de anúncios da Bybit (`cache_anuncios/bybit_delist.json`), 271 contratos USDT em 262 anúncios de 2023 a 2026. Ficaram fora os 14 anúncios em lote sem ticker e 13 casos com retirada da Binance junto. 153 casos não tinham perp na Binance. Vende na 2ª hora cheia após o aviso e recompra em 7 dias, com custo de 0,18% e funding real.
+Origem: varredura de anúncios de dezembro (`claude/busca-mensal/2026-12.md`, método novo). `monitor/replay_delist_bybit.py`, pré-registrado no commit `0b2e699d` antes de calcular retorno (depois só se corrigiu o desempacotamento de `simbolo_perp`, sem mudar a regra), tentativa única. Log em `claude/estudo145.log`. Eventos: API v5 de anúncios da Bybit (`cache_anuncios/bybit_delist.json`), 271 contratos USDT em 262 anúncios de 2023 a 2026. Ficaram fora os 14 anúncios em lote sem ticker e 13 casos com retirada da Binance junto. 153 casos não tinham perp na Binance. Vende na 2ª hora cheia após o aviso e recompra em 7 dias, com custo de 0,18% e funding real.
 
 - n=116 (114 anúncios). **liq +3,07% IC95 [−0,14, +6,41]** (cruza zero), excesso +4,52% [+0,90, +8,13].
 - **Placebo −30 dias: +2,41% [−1,5, +5,9]**, quase igual ao efeito. É a deriva das alts pequenas contra os majors (como nos estudos 109 e 113), não o anúncio.
@@ -2326,3 +2326,37 @@ O estudo da margem da CME (aumentos forçam a desalavancagem) não foi rodado: a
 - Placebo (pares não cointegrados) −1.23%; diferença +0.41% [−0.55, +1.29].
 - Por saída: z = 0 em só 25 trades (+11.7%), stop em 426 (−1.75%), fim do ciclo em 99 (≈0). **A cointegração da formação não se mantém fora dela**: o spread quase sempre continua abrindo. Pela regra pré-registrada o par pode reabrir depois do stop, então parte dos 426 stops é o mesmo par reabrindo e parando de novo. Mesmo assim, o bruto negativo mostra que não há reversão para colher.
 - 2021–23 −0.59%, 2024–26 −0.93%. Carteira: −1.40% por ciclo de 30 dias. Não variar limiares, janelas ou universo sobre esses dados.
+
+## Estudo 149 (12/12/2026; numerado 134 no ramo de origem) — depósito em corretoras, giro menor, 2020–2022 — NÃO PASSA
+
+Versão de giro menor do estudo 49, a única que o registro permitia, em dado nunca baixado. Mesma regra, com 4 carteiras escalonadas de 4 semanas. Script `monitor/replay_depositos_2020.py` (pré-registro `f528f0b0`), log `claude/depositos_2020.log`.
+
+| | Semanas | Tokens/sem. | Líquido/sem. | IC95 | Bruto | Custo + funding |
+|---|---|---|---|---|---|---|
+| **2020–2022 (decide)** | 122 | 45 | **−0.37%** | **[−1.20, +0.22]** | −0.26% | (custo 0.06%) |
+| 2020 | 19 | | +1.08% | [−0.95, +2.62] | +1.58% | |
+| 2021 | 52 | | −1.44% | [−2.39, +0.17] | −1.39% | |
+| 2022 | 51 | | +0.20% | [−0.21, +0.52] | +0.22% | |
+
+- **O giro caiu** (custo de 0.06%/semana contra 0.5% no 49), mas o bruto foi negativo. O que falhou desta vez foi o sinal, não o custo.
+- **A correlação de posto** continua na direção do 49 (−0.033, t = −1.8), mas fraca. Na carteira, a perna vendida subiu mais que a comprada em 2021.
+- **Desenho semanal original em 2020–22** (descritivo): −1.07%/semana [−3.17, +0.49].
+- **Limites:** só 86 perpétuos tinham preço no período (45 elegíveis por semana), e os rótulos de corretora são os de hoje.
+
+**Encerra o depósito em corretoras.** Não há mais dado não visto antes de 2026, e não se deve variar o desenho sobre 2020–2026.
+
+## Estudos 146 a 148 (12/12/2026; numerados 131 a 133 no ramo de origem) — forex, rodada única — só o 148 passa, com retorno mínimo
+
+Script `monitor/replay_forex.py` (pré-registro `fafe8f8e`), log `claude/forex.log`. Spot do FRED, juro dos bancos centrais (BIS), 1 minuto do HistData. Custo de varejo incluído.
+
+| Estudo | n | Líquido por período | IC95 | Decisão |
+|---|---|---|---|---|
+| 146 carry (9 moedas, 3 contra 3) | 332 meses | +0.13%/mês (+1.3%/ano, queda −33%) | [−0.11, +0.36] | NÃO PASSA |
+| 147 tendência de 12 meses | 321 meses | +0.01%/mês (−0.1%/ano, queda −40%) | [−0.21, +0.23] | NÃO PASSA |
+| 148 fix de fim de mês (12h–16h de Londres) | 291 meses | +0.04% por evento | [+0.008, +0.073] | **PASSA** |
+
+- **146:** o bruto tem IC > 0 (+0.30%/mês), mas o spread de swap da corretora de varejo leva mais da metade. Em 2015–26 dá ~0.
+- **148, correção de dado:** na 1ª rodada eu assumi que o HistData usava UTC−5 fixo. O salto do payroll aparece às 08:30 no verão e no inverno (2004, 2015, 2024), então o arquivo segue o horário de Nova York, e no verão a janela tinha ficado em 13h–17h de Londres. Naquela rodada (`claude/forex_fuso_errado.log`) o líquido era +0.015% [−0.013, +0.044], NÃO PASSA. Só a conversão de horário mudou, mas o primeiro resultado já tinha sido visto.
+- **148, economia:** ~0.5%/ano sem alavancagem, ~1.4%/ano com 3×. Em 2015–26 o líquido cai para +0.018% por evento (+0.2%/ano, 52% positivos; recorte descritivo), e o excesso tem IC cruzando zero. O efeito está encolhendo.
+
+**Não variar** janela, moedas, sinal ou horizonte sobre estes dados.

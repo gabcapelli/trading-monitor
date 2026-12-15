@@ -1,0 +1,29 @@
+  precos 0/336
+  precos 50/336
+  precos 100/336
+  precos 150/336
+  precos 200/336
+  precos 250/336
+  precos 300/336
+perpetuos com preco no periodo: 86
+
+=== ESTUDO 149: DEPOSITO EM CORRETORA, GIRO MENOR, 2020-2022 ===
+selecoes: 122 semanas; tokens por semana (media): 45
+TESTE (decide): 122 semanas
+  liquido -0.365%/semana IC95 [-1.200, +0.221] | bruto -0.255% IC95 [-1.169, +0.350] | custo 0.058%
+  perna comprada +1.138% | perna vendida +1.393%
+  2020: 19 semanas
+  liquido +1.080%/semana IC95 [-0.947, +2.617] | bruto +1.583% IC95 [-0.416, +3.336] | custo 0.057%
+  perna comprada +0.633% | perna vendida -0.950%
+  2021: 52 semanas
+  liquido -1.442%/semana IC95 [-2.389, +0.173] | bruto -1.389% IC95 [-2.360, +0.195] | custo 0.059%
+  perna comprada +4.641% | perna vendida +6.029%
+  2022: 51 semanas
+  liquido +0.196%/semana IC95 [-0.206, +0.522] | bruto +0.215% IC95 [-0.142, +0.525] | custo 0.057%
+  perna comprada -2.247% | perna vendida -2.462%
+posto medio sinal x retorno 4 sem: -0.033 (n=119, t=-1.82; esperado negativo)
+descritivo: desenho SEMANAL do 49, 2020-22: 122 semanas, 45 tokens/semana
+  liquido -1.068%/semana IC95 [-3.170, +0.486] | bruto -0.795%
+  perna comprada vs todos -0.082% | perna vendida vs todos +0.713% | posto medio (sinal x -retorno) +0.052
+
+VEREDITO 149: NAO PASSA

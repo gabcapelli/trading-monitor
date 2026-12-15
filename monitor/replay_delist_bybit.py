@@ -1,5 +1,5 @@
 """
-Estudo 135 (15/12/2026) -- a Bybit anuncia a retirada de um perpetuo USDT e o token
+Estudo 145 (15/12/2026; antes 135) -- a Bybit anuncia a retirada de um perpetuo USDT e o token
 segue com perpetuo na Binance: vender o perp da Binance. PRE-REGISTRADO antes de
 calcular retorno (veio da varredura de anuncios de dezembro, claude/busca-mensal/2026-12.md).
 
