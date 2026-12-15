@@ -2288,3 +2288,10 @@ Conclusão: sem efeito do anúncio além da deriva. **Não testar outras janelas
 - Braço A (vendido do 4º ao 9º pregão): líquido −0.126% [−0.60, +0.37]; rolagem − placebo +0.23% [−0.46, +0.91].
 - Braço B (comprado do 9º ao 14º): líquido +0.072% [−0.51, +0.64]; diferença −0.03%.
 - O GC=F dá o mesmo resultado. A rolagem troca um contrato por outro e não muda a exposição líquida ao ouro, então não aparece no preço à vista. Junto com o 137, isso fecha a família da rolagem de commodities.
+
+## Estudo 140 (15/12/2026) — ouro antes das festas indianas (Akshaya Tritiya e Dhanteras) — NÃO PASSA
+
+`monitor/replay_festas_india.py` (pré-registro no commit `d9805420`), log `claude/estudo140.log`. Comprado em GLD do 10º pregão antes da festa até o último pregão antes dela, custo 0.10% e carry pelo T-Bill, 44 eventos (2005–2026), placebo = todas as janelas de 9 pregões do mesmo ano.
+- Líquido **+0.53%**, IC95 [−0.49, +1.53]; excesso sobre o ano +0.31% [−0.76, +1.30]. Mediana +0.73%, 25 de 44 positivos, pior −12% (Dhanteras 2008, crise).
+- Descritivos: Akshaya +0.46%, Dhanteras +0.60%; 2005–15 +0.10%, 2016–26 +0.97% [−0.04, +1.99]; vendido depois da festa +0.36% [−0.37, +1.08].
+- O centro é positivo, mas a maior parte é a alta do ouro em geral (excesso de só +0.31%). Com 44 eventos não há poder para separar um efeito de ~0.3%. Não testar outras janelas sobre essas datas; a próxima amostra limpa são as festas de 2027 em diante (2 por ano).
