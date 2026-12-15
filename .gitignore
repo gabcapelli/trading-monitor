@@ -29,3 +29,6 @@ monitor/cache_eua/cotahist/
 
 # Dado de forex (FRED, BIS, HistData); baixar de novo com replay_forex.py --baixar
 monitor/cache_forex/
+
+# Liquidacoes do CryptoHFTData (baixar de novo com replay_liquidacoes.py --baixar)
+monitor/cache_liq/
