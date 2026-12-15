@@ -5,7 +5,7 @@
 > é detectado (5–65 min depois) e recomprar 24h após o anúncio. Custo 0.5% e funding real;
 > excesso sobre vender o BTC nos mesmos minutos. **Só reavaliar com 24 anúncios fechados.**
 
-_Atualizado em 15/12/2026 14:06 (Brasília)._
+_Atualizado em 15/12/2026 15:06 (Brasília)._
 
 ## Monitoring Tag (decide)
 
@@ -30,6 +30,10 @@ _Referência do estudo 38 (entrando com 60 min): +3.4% líquido._
 **Anúncios fechados:** 2 · trades fechados: 3
 
 **Média por trade:** líquido +0.86% · excesso +2.74% · líquido positivo em 2/3
+
+| Token | Anúncio | Venda | Preço | Recompra |
+|---|---|---|---|---|
+| PNUTUSDT | 15/12/2026 14:13 | +53 min | 0.01531 | 15/12/2026 18:13 |
 
 | Token | Anúncio | Latência | Bruto | Funding | Líquido | Excesso |
 |---|---|---|---|---|---|---|

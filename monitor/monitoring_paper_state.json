@@ -180,7 +180,8 @@
   292462,
   292481,
   292495,
-  292510
+  292510,
+  292527
  ],
  "trades": {
   "principal|BICO|286353": {
@@ -432,6 +433,21 @@
    "bruto": 3.6777897380696034,
    "liq": 3.1827897380696033,
    "excesso": 5.80458621465747
+  },
+  "deslistagem|PNUT|292527": {
+   "braco": "deslistagem",
+   "token": "PNUT",
+   "anuncio_id": 292527,
+   "titulo": "Binance Will Delist PNUT on 2026-12-16",
+   "release": 1797354782561,
+   "detectado": 1797357960000,
+   "status": "aberto",
+   "sym": "PNUTUSDT",
+   "entrada_ts": 1797357960000,
+   "p_in": 0.01531,
+   "btc_in": 45410.9,
+   "latencia_min": 53,
+   "saida_ts": 1797369180000
   }
  }
 }
