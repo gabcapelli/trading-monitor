@@ -2304,3 +2304,10 @@ Conclusão: sem efeito do anúncio além da deriva. **Não testar outras janelas
 - 2020–22 +0.17% [+0.01, +0.33], 2023–26 −0.06%: o efeito encolheu quando o ouro tokenizado ganhou liquidez.
 
 O estudo da margem da CME (aumentos forçam a desalavancagem) não foi rodado: a CME bloqueia o acesso automático aos avisos (403) e as listas de terceiros se contradizem. Sem uma lista confiável de datas, não há estudo.
+
+## Estudo 142 (15/12/2026) — ouro contra a posição extrema dos fundos na CFTC — NÃO PASSA
+
+`monitor/replay_cot_ouro.py` (pré-registro no commit `70e902b0`), log `claude/estudo142.log`. COT desagregado da CFTC (ouro COMEX, 1.070 relatórios 2006–2026). Posição líquida do Managed Money ÷ open interest; percentil ≥ 90% das 156 semanas anteriores → vendido, ≤ 10% → comprado; entra no primeiro pregão depois da divulgação e segura 20 pregões (GLD), custo 0.10% e T-Bill.
+- 75 trades: líquido **−0.29%** [−1.36, +0.75]; excesso −0.37% [−1.41, +0.65].
+- Vender no extremo comprado perdeu −1.20% (14 de 33 positivos): na alta de 2024–25, os fundos ficaram no extremo e o ouro continuou subindo. Comprar no extremo vendido deu +0.42%, com IC de ±1.4%.
+- A correlação de posto entre o percentil e o retorno das 4 semanas seguintes é +0.03, ou seja, nenhuma. A posição dos fundos não prevê o ouro. Não variar limiar, janela ou prazo sobre esses relatórios.
