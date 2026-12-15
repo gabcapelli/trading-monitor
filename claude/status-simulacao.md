@@ -1,4 +1,4 @@
-# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-15 06:06 BRT
+# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-15 07:06 BRT
 
 > Gerado por `monitor/fetch_and_check.py` via GitHub Actions, sem chamar a API do Claude. Registra fatos objetivos; a interpretacao qualitativa fica a seu criterio (ou cole este arquivo + o log numa conversa do Claude).
 
@@ -8,13 +8,13 @@
 
 | Par | Tendencia 4h | Close 1h | Funding | Zona / setup candidato | Status |
 |---|---|---|---|---|---|
-| BTC/USDT | lateral | 44554.0 | 0.0041% | — | sem_zona |
-| ETH/USDT | lateral | 1368.1 | -0.0013% | — | zona_expirada_setup_B |
-| SOL/USDT | lateral | 55.45 | 0.0056% | — | sem_zona |
-| XRP/USDT | lateral | 0.73800 | 0.0048% | — | sem_zona |
-| DOGE/USDT | lateral | 0.04459 | 0.0099% | — | sem_zona |
-| ARB/USDT | alta | 0.09772 | 0.0007% | — | descartado_rr_baixo_setup_B |
-| WLD/USDT | alta | 0.19100 | -0.0048% | — | sem_zona |
-| SUI/USDT | baixa | 0.53720 | -0.0055% | — | sem_zona |
-| UNI/USDT | lateral | 3.7540 | 0.0100% | Setup B (compra) 3.7487-3.7753 (1/3 toques, 0/8 candles) | zona_mapeada_setup_B |
-| LINK/USDT | alta | 6.8320 | 0.0043% | — | sem_zona |
+| BTC/USDT | lateral | 44907.0 | 0.0019% | — | sem_zona |
+| ETH/USDT | lateral | 1373.7 | -0.0013% | — | sem_zona |
+| SOL/USDT | lateral | 55.54 | 0.0059% | Setup B (compra) 55.73-56.09 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| XRP/USDT | lateral | 0.74200 | 0.0056% | — | sem_zona |
+| DOGE/USDT | lateral | 0.04474 | 0.0100% | — | sem_zona |
+| ARB/USDT | alta | 0.09771 | -0.0014% | Setup B (compra) 0.09666-0.09758 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| WLD/USDT | alta | 0.19330 | -0.0065% | Setup B (compra) 0.19439-0.19601 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| SUI/USDT | baixa | 0.54030 | -0.0076% | — | sem_zona |
+| UNI/USDT | lateral | 3.7830 | 0.0100% | Setup B (compra) 3.7487-3.7753 (2/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| LINK/USDT | alta | 6.8560 | 0.0057% | Setup B (compra) 6.8779-6.9221 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
