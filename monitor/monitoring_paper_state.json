@@ -441,13 +441,19 @@
    "titulo": "Binance Will Delist PNUT on 2026-12-16",
    "release": 1797354782561,
    "detectado": 1797357960000,
-   "status": "aberto",
+   "status": "fechado",
    "sym": "PNUTUSDT",
    "entrada_ts": 1797357960000,
    "p_in": 0.01531,
    "btc_in": 45410.9,
    "latencia_min": 53,
-   "saida_ts": 1797369180000
+   "saida_ts": 1797369180000,
+   "p_out": 0.01337,
+   "btc_out": 45342.1,
+   "funding": 0.005,
+   "bruto": 12.671456564337035,
+   "liq": 12.176456564337036,
+   "excesso": 12.5199510887794
   }
  }
 }
