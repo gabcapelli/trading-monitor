@@ -118,6 +118,9 @@ def baixar(sym, k):
             try:
                 req = urllib.request.Request(url, headers={"X-API-Key": k, "User-Agent": "research-script"})
                 raw = urllib.request.urlopen(req, timeout=60).read()
+                if raw[:4] == b"\x28\xb5\x2f\xfd":  # zstd por fora do parquet
+                    import zstandard
+                    raw = zstandard.ZstdDecompressor().decompressobj().decompress(raw)
                 df = pd.read_parquet(io.BytesIO(raw))
                 usd = df["filled_quantity"].astype(float) * df["average_price"].astype(float)
                 return int(d.timestamp() * 1000), [float(usd[df["side"] == "SELL"].sum()), float(usd[df["side"] == "BUY"].sum())]
