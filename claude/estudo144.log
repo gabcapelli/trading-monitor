@@ -1,0 +1,13 @@
+=== ESTUDO 144: pares cointegrados, 20 perpetuos ===
+  ciclos: 65
+  liquido por trade (DECIDE)     n= 550 media  -0.83% IC95 [ -1.31,  -0.31] positivos 219/550
+  placebo (pares nao coint.)     n= 461 media  -1.23% IC95 [ -1.94,  -0.45] positivos 196/461
+  liq - placebo (DECIDE)         diff   +0.41% IC95 [ -0.55,  +1.29]
+  RESULTADO 144: NAO PASSA
+  descr. bruto                   n= 550 media  -0.70% IC95 [ -1.20,  -0.19] positivos 234/550
+  descr. saida zero              n=  25 media +11.66% IC95 [ +9.27, +13.96] positivos 25/25
+  descr. saida stop              n= 426 media  -1.75% IC95 [ -2.20,  -1.34] positivos 134/426
+  descr. saida fim               n=  99 media  -0.01% IC95 [ -1.97,  +1.45] positivos 60/99
+  descr. 2021-2023               n= 169 media  -0.59% IC95 [ -1.60,  +0.37] positivos 64/169
+  descr. 2024-2026               n= 381 media  -0.93% IC95 [ -1.53,  -0.33] positivos 155/381
+  descr. carteira por ciclo de 30d: media -1.40% (n=65 ciclos)

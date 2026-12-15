@@ -2318,3 +2318,11 @@ O estudo da margem da CME (aumentos forçam a desalavancagem) não foi rodado: a
 - Líquido **+0.17%** [−0.11, +0.44]; excesso sobre as janelas fora da virada +0.15% [−0.13, +0.44]; 53% dos meses positivos.
 - Sem os 10 melhores meses: −0.01%. 2005–14 ≈ 0; 2015–26 +0.30% [−0.02, +0.62], quase no limite, mas não decide.
 - Fecha a rodada de ouro: 138 a 143, nenhum passa. Não variar a janela sobre esses dados.
+
+## Estudo 144 (15/12/2026) — pares cointegrados nos perpétuos — NÃO PASSA
+
+`monitor/replay_pares.py` (pré-registro no commit `459a0e96`), log `claude/estudo144.log`. Regra mecânica neutra em mercado (Engle-Granger): 20 majors, 190 pares; a cada 30 dias, os 5 pares de menor ADF (< −3.5) nos 180 dias anteriores; abre com |z| ≥ 2, sai em z = 0, |z| ≥ 4 (stop) ou no fim do ciclo; 1h de latência, custo 0.15%, funding real. 65 ciclos (07/2021–11/2026).
+- 550 trades: líquido **−0.83%** [−1.31, −0.31], **IC inteiramente negativo**; bruto −0.70%, também negativo antes do custo.
+- Placebo (pares não cointegrados) −1.23%; diferença +0.41% [−0.55, +1.29].
+- Por saída: z = 0 em só 25 trades (+11.7%), stop em 426 (−1.75%), fim do ciclo em 99 (≈0). **A cointegração da formação não se mantém fora dela**: o spread quase sempre continua abrindo. Pela regra pré-registrada o par pode reabrir depois do stop, então parte dos 426 stops é o mesmo par reabrindo e parando de novo. Mesmo assim, o bruto negativo mostra que não há reversão para colher.
+- 2021–23 −0.59%, 2024–26 −0.93%. Carteira: −1.40% por ciclo de 30 dias. Não variar limiares, janelas ou universo sobre esses dados.
