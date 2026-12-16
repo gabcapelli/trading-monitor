@@ -2378,3 +2378,22 @@ Estudo das liquidações (cascatas) não rodou: não há histórico grátis (o d
 - Saídas de 4h (−0.14% / −0.20%) e 12h (−0.12%) também ≈ 0. Comprar depois de liquidar comprados −0.10%; vender depois de liquidar vendidos +0.09%. BTC/ETH −0.11%. Acima do p99.9 +0.07%.
 - Até 03/2026 −0.46%, depois +0.35%: as metades se invertem, sinal de ruído.
 - **A volta depois da cascata não existe na escala horária**: o que tiver de reversão acontece dentro da própria hora, antes de qualquer entrada. Não variar limiar, janela ou prazo sobre esses dados. O cache (`monitor/cache_liq/`, fora do git) fica para estudos futuros com liquidações.
+
+## Inviáveis sem rodar (15/12/2026): fim do staking, queimas/recompras, lançamento de ETF de altcoin
+
+- **Fim do desbloqueio de staking (fila de saída):** o histórico grátis da fila do ETH (beaconcha.in, `/queues/history`) só começa no fork Pectra (2025) e pede chave; na Solana o histórico de stake em desativação exige estado arquivado (o `getStakeActivation` foi removido). Sem amostra.
+- **Queimas e recompras:** a queima trimestral do BNB queima tokens que a Binance já tem, sem compra no mercado, então não há fluxo forçado (e são ~20 eventos). As recompras de protocolo (HYPE, JUP) são contínuas, sem data marcada. Sem mecanismo de evento.
+- **Lançamento de ETF à vista de altcoin:** cerca de 10 a 15 primeiros lançamentos por token (SOL, LTC, HBAR, XRP, DOGE, LINK…), abaixo do mínimo de 30. Sem amostra.
+
+## Estudo 152 (15/12/2026) — comprar o token depois do anúncio de tesouraria de altcoin — NÃO PASSA
+
+`monitor/replay_tesourarias.py` (pré-registro `af90f4c0`), log `claude/estudo152.log`. Eventos: busca de texto completo da SEC em 8-K de 2025–26 (`monitor/dat_sec_lista.py`, 919 documentos), token pela contagem de menções (`monitor/dat_sec_classifica.py`), 65 pares empresa/token sem BTC → 57 com perpétuo na Binance depois de juntar o mesmo token em até 5 dias. Comprado na abertura de 04:00 UTC do dia seguinte ao 8-K, custo 0,10% + funding real.
+
+| | 7 dias | 14 dias |
+|---|---|---|
+| Líquido | **−1,42%** [−4,83, +1,91] | −2,27% [−6,46, +2,44] |
+| Excesso sobre BTC | −1,32% [−3,93, +1,67] | −1,59% [−4,48, +1,62] |
+| Placebo −30 dias | −0,03% | +6,65% |
+| Positivos | 25/57 | 28/57 |
+
+O centro é negativo nos dois braços. A tesouraria não empurrou o token depois do anúncio. Se houve efeito, foi antes ou no próprio dia (o placebo de 14 dias positivo sugere alta anterior: os anúncios vinham depois de o token já ter subido). Limitação: parte das datas é de um 8-K posterior ao comunicado de imprensa. Isso puxaria o resultado para zero, não para negativo.

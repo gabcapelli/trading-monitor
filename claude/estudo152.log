@@ -1,0 +1,77 @@
+
+=== Braco A: 7 dias ===
+  liquido              n=57 (35 semanas) media  -1.42% IC97.5 [ -4.83,  +1.91] positivos 25/57
+  excesso sobre BTC    n=57 (35 semanas) media  -1.32% IC97.5 [ -3.93,  +1.67] positivos 22/57
+  placebo -30d         n=55 media  -0.03% IC97.5 [ -2.96,  +2.57]
+  mediana -1.35%  pior -28.6%  melhor +35.5%
+  2025: n=48 media -0.93%
+  2026: n=9 media -4.02%
+  -> NAO PASSA
+
+=== Braco B: 14 dias ===
+  liquido              n=57 (35 semanas) media  -2.27% IC97.5 [ -6.46,  +2.44] positivos 28/57
+  excesso sobre BTC    n=57 (35 semanas) media  -1.59% IC97.5 [ -4.48,  +1.62] positivos 25/57
+  placebo -30d         n=55 media  +6.65% IC97.5 [ -0.66, +13.53]
+  mediana -1.98%  pior -42.9%  melhor +31.8%
+  2025: n=48 media -2.73%
+  2026: n=9 media +0.16%
+  -> NAO PASSA
+
+Eventos (braco A):
+  2025-04-07 SOL    +17.14% exc  +10.38%  Janover Inc.  (JNVR)  (CIK 000
+  2025-04-24 SOL     -0.71% exc   -4.71%  UPEXI, INC.  (UPXI)  (CIK 0001
+  2025-05-01 SOL     +6.98% exc   +1.53%  Classover Holdings, Inc.  (KID
+  2025-05-30 ETH     -1.20% exc   -2.13%  SharpLink Gaming, Inc.  (SBET)
+  2025-06-09 TAO    -14.23% exc  -12.19%  Synaptogenix, Inc.  (SNPX)  (C
+  2025-06-16 TRX     -1.35% exc   +1.25%  SRM Entertainment, Inc.  (SRM)
+  2025-06-24 HYPE    -2.08% exc   -1.70%  EYENOVIA, INC.  (EYEN)  (CIK 0
+  2025-06-30 ETH     +1.91% exc   +1.46%  BITMINE IMMERSION TECHNOLOGIES
+  2025-07-14 HYPE    -6.89% exc   -6.37%  Sonnet BioTherapeutics Holding
+  2025-07-17 BNB     +2.50% exc   +6.72%  WINDTREE THERAPEUTICS INC /DE/
+  2025-07-21 ETH     +1.31% exc   +0.27%  Dynamix Corp  (DYNX, DYNXU, DY
+  2025-07-22 LTC     -9.59% exc   -8.86%  MEI Pharma, Inc.  (MEIP)  (CIK
+  2025-07-28 BNB     -8.42% exc   -4.46%  CEA Industries Inc.  (VAPE, VA
+  2025-07-30 ETH     -5.53% exc   -2.04%  Fundamental Global Inc.  (FGF,
+  2025-07-31 SUI     +4.56% exc   +3.81%  Mill City Ventures III, Ltd  (
+  2025-08-04 TON     +0.48% exc   -3.27%  Verb Technology Company, Inc. 
+  2025-08-04 SOL     +4.36% exc   +0.51%  ARTELO BIOSCIENCES, INC.  (ART
+  2025-08-06 ETH    +30.35% exc  +22.86%  Cosmos Health Inc.  (COSM)  (C
+  2025-08-11 IP      -8.50% exc   -4.98%  Heritage Distilling Holding Co
+  2025-08-14 TAO    -10.66% exc   -5.44%  Oblong, Inc.  (OBLG)  (CIK 000
+  2025-08-14 FET     -7.06% exc   -1.85%  Interactive Strength, Inc.  (T
+  2025-08-25 SOL     +7.78% exc   +7.58%  Sharps Technology Inc.  (STSS,
+  2025-08-28 LINK    -7.35% exc   -6.80%  CaliberCos Inc.  (CWD)  (CIK 0
+  2025-09-02 INJ     +6.71% exc   +6.47%  Pineapple Financial Inc.  (PAP
+  2025-09-04 DOGE   +21.53% exc  +18.31%  THUMZUP MEDIA Corp  (TZUP)  (C
+  2025-09-08 SOL     +9.35% exc   +6.32%  Forward Industries, Inc.  (FOR
+  2025-09-10 WLD    -11.44% exc  -13.95%  Eightco Holdings Inc.  (OCTO) 
+  2025-09-15 SOL     -7.87% exc   -5.16%  HELIUS MEDICAL TECHNOLOGIES, I
+  2025-09-19 ETH    -10.12% exc   -4.90%  Reliance Global Group, Inc.  (
+  2025-09-22 AVAX   -14.75% exc  -16.34%  AGRIFORCE GROWING SYSTEMS LTD.
+  2025-09-23 SOL     -0.90% exc   -3.07%  Flora Growth Corp.  (FLGC)  (C
+  2025-09-29 BNB    +19.34% exc  +10.81%  APPLIED DNA SCIENCES INC  (APD
+  2025-09-29 ATH     +1.33% exc   -7.31%  Predictive Oncology Inc.  (POA
+  2025-09-29 WLD     +3.72% exc   -4.74%  Maison Solutions Inc.  (MSS)  
+  2025-10-01 XRP     -4.55% exc   -7.07%  Reliance Global Group, Inc.  (
+  2025-10-02 AVAX    -7.90% exc   -8.41%  Mountain Lake Acquisition Corp
+  2025-10-09 ENA    -26.44% exc  -17.38%  TLGY ACQUISITION CORP  (TLGUF,
+  2025-10-14 BONK   -10.49% exc   -7.31%  BONK, INC.  (SHOT, SHOTW)  (CI
+  2025-10-20 XRP     +7.08% exc   +2.82%  Armada Acquisition Corp. II  (
+  2025-10-23 HYPE   +13.69% exc  +14.95%  ENDRA Life Sciences Inc.  (NDR
+  2025-11-06 SOL     -8.04% exc   -5.31%  DevvStream Corp.  (DEVS)  (CIK
+  2025-11-06 CC     -28.62% exc  -26.17%  Tharimmune, Inc.  (THAR)  (CIK
+  2025-11-12 ZEC    +35.46% exc  +44.51%  LEAP THERAPEUTICS, INC.  (LPTX
+  2025-11-13 ETH    -13.23% exc   +0.46%  GameSquare Holdings, Inc.  (GA
+  2025-11-21 SOL     +7.57% exc   +0.27%  Reliance Global Group, Inc.  (
+  2025-12-03 HYPE   -19.86% exc  -15.71%  Hyperliquid Strategies Inc  (H
+  2025-12-04 ETH     +2.16% exc   +2.21%  SilverBox Corp IV  (SBXD, SBXD
+  2025-12-19 SOL     -2.19% exc   -1.22%  MANGOCEUTICALS, INC.  (MGRX)  
+  2026-01-05 DOGE   -10.45% exc   -7.78%  Dogecoin Cash, Inc.  (DOGP)  (
+  2026-01-07 ETH     +4.33% exc   -1.12%  BTCS Inc.  (BTCS)  (CIK 000143
+  2026-05-01 DOGE    +1.92% exc   -0.45%  Shuttle Pharmaceuticals Holdin
+  2026-05-29 AVAX   -27.44% exc   -9.86%  Avalanche Treasury Corp  (AVAT
+  2026-06-02 HYPE   -20.08% exc  -13.32%  KIDZ AI Inc.  (KIDZ, KIDZW)  (
+  2026-06-23 ZEC     -2.67% exc   +3.19%  HeartSciences Inc.  (HSCS, HSC
+  2026-07-02 ENA     +2.85% exc   -1.15%  StableCoinX Inc.  (USDE, USDEW
+  2026-08-13 ETH    +24.11% exc   +6.63%  Bit Digital, Inc  (BTBT)  (CIK
+  2026-10-05 XRP     -8.79% exc   -6.15%  Evernorth Holdings Inc.  (CIK 
