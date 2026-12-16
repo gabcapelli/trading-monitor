@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 16/12 07:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 16/12 08:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -16,7 +16,7 @@ _Nada pendente._
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 2/24 | +6.19% |
 | [Launchpool](claude/launchpool-paper.md) | 0 | 0/20 | — |
 | [Airdrop / token novo](claude/airdrop-paper.md) | 0 | 0/30 | — |
-| [Competição de trading](claude/competicao-paper.md) | 1 | 0/30 | — |
+| [Competição de trading](claude/competicao-paper.md) | 2 | 0/30 | — |
 | [Virada do mês](claude/virada-mes-paper.md) | 0 | 0/24 | — |
 | [Follow-on B3](claude/followon-paper.md) | 0 | 0/30 | — |
 | [Sábado](claude/sabado-paper.md) · encerrado em 12/12/2026 | — | 11 | -1.29% |
@@ -29,16 +29,18 @@ _Nada pendente._
 <sub>Desde o fechamento das 21h (Brasília).</sub>
 
 - Desbloqueio: recomprou ARB: puro +6.77%, com hedge +1.61%
+- Competição: vendeu XNY a 0.003671 (16/12 08:06)
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | BILL | 08/12 08:06 | 0.003911 | 0.003451 | **+11.76%** | vendido; saída 22/12 10:00 |
-| Desbloqueio | KAITO | 13/12 | 0.1115 | 0.1022 | +8.34% | com hedge +4.32%; recompra 20/12 |
-| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005492 | +5.00% | com hedge +1.78%; recompra 18/12 |
-| Desbloqueio | ZRO | 14/12 | 0.6341 | 0.6156 | +2.92% | com hedge -2.17%; recompra 21/12 |
-| Desbloqueio | LISTA | 14/12 | 0.07903 | 0.0787 | +0.42% | com hedge -4.67%; recompra 21/12 |
+| Competição | BILL | 08/12 08:06 | 0.003911 | 0.00348 | **+11.02%** | vendido; saída 22/12 10:00 |
+| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003669 | +0.05% | vendido; saída 30/12 10:00 |
+| Desbloqueio | KAITO | 13/12 | 0.1115 | 0.1022 | +8.34% | com hedge +4.72%; recompra 20/12 |
+| Desbloqueio | ZK | 11/12 | 0.005781 | 0.00553 | +4.34% | com hedge +1.53%; recompra 18/12 |
+| Desbloqueio | ZRO | 14/12 | 0.6341 | 0.6189 | +2.40% | com hedge -2.29%; recompra 21/12 |
+| Desbloqueio | LISTA | 14/12 | 0.07903 | 0.07833 | +0.89% | com hedge -3.81%; recompra 21/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 

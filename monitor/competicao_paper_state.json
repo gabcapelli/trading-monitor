@@ -80,7 +80,8 @@
   292462,
   292566,
   292585,
-  292619
+  292619,
+  292651
  ],
  "trades": {
   "291880": {
@@ -105,6 +106,18 @@
    "entrada_ts": 1796900760000,
    "saida_ts": 1798117200000,
    "motivo": "sem perpetuo na hora da entrada"
+  },
+  "292651": {
+   "anuncio_id": 292651,
+   "code": "153bd4b97f3e4d22afb33df76924fa3a",
+   "titulo": "Binance Alpha Trading Competition: Trade XnY (XNY) and Share $200K Worth of Rewards (2026-12-16)",
+   "release": 1797418806225,
+   "token": "XNY",
+   "status": "aberto",
+   "entrada_ts": 1797419160000,
+   "saida_ts": 1798635600000,
+   "sym": "XNYUSDT",
+   "p_in": 0.003671
   }
  }
 }
