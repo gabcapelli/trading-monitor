@@ -2439,3 +2439,44 @@ Pedido do Gabriel: "testar cada estudo em cada timeframe". Para não cair em tes
 - **Mapa:** das 120 células, 4 tinham IC95 > 0 só em 2020–24 (esperado por acaso: ~6). O R bruto médio sobe com o tempo gráfico (1h −0.044R, 4h 0.000R, 1d +0.030R): nos curtos o custo e o stop apertado destroem, nos longos o bruto fica perto de zero.
 - **Correlação de +0.86** entre o R das células nos dois períodos: é a estrutura de custo (célula curta perde nos dois períodos), não persistência de sinal; nenhuma célula boa em 2020–24 manteve excesso positivo em 2025–26.
 - **Leitura:** fecha a pergunta "e se for outro tempo gráfico?" para os 20 setups clássicos. Família de setups de gráfico encerrada de forma definitiva.
+
+## 155. PRÉ-REGISTRO (16/12/2026, antes de baixar qualquer preço): memecoins da Solana depois da graduação do pump.fun, só compra
+
+Pedido do Gabriel depois da viabilidade on-chain de 16/12. Primeiro estudo fora das corretoras centralizadas. **Nenhum preço foi baixado ou olhado.** Tentativa única; se falhar, não há variante.
+
+**Mecanismo.** Quando um token do pump.fun completa a curva de vínculo, a liquidez migra para um pool da PumpSwap com a liquidez (LP) queimada. A partir daí o preço é livre e o pool nunca fica sem liquidez. O padrão conhecido é a queda logo depois da graduação (os primeiros compradores realizam), mas isso não é operável sem venda a descoberto. A pergunta é se algum momento de **compra** depois da graduação tem retorno que pague o impacto num pool de ~US$ 12 mil.
+
+**Amostra.**
+- Graduações = transações bem-sucedidas da conta de migração do pump.fun (`39azUYFWPz3VHgKCf3VChUwbpURdCHRxjWVowf5jUJjg`, RPC público da Solana) entre **2026-06-01 e 2026-11-30**. Do token e do pool, só o que a própria transação de migração informa (mint, pool, reservas iniciais em SOL).
+- **Sorteio de 3.000 graduações**, uniforme no período, semente 155, feito antes de baixar qualquer preço.
+- Preço: candles de 1 minuto do pool no GeckoTerminal, das primeiras 72 h. Preço do SOL em USD: SOLUSDT da Binance, 1 minuto.
+- **Faltas:** um token sem candle no GeckoTerminal fica registrado como falta. Se as faltas passarem de 10% da amostra, o estudo é **INCONCLUSIVO** (as faltas podem ser justamente os tokens que morreram). Minuto sem negócio = preço do último negócio.
+
+**Custo (por trade, US$ 100 de tamanho, convertido em SOL na entrada).**
+- Impacto de produto constante: a reserva de SOL do pool no instante t é `R(t) = R0 × √(P(t)/P0)`, válido porque a liquidez é queimada (sem entrada nem saída de LP). Compra de x SOL custa `x / (R + x)` de impacto; venda, o mesmo com a reserva na saída.
+- Taxa da PumpSwap de 0.30% por perna, mais 0.10% por perna de taxa de prioridade e de deslizamento.
+- **Latência:** toda entrada e saída é feita na abertura do minuto seguinte ao gatilho.
+
+**Regras (3 células; família com Bonferroni, K = 3).** T0 = minuto da graduação; P0 = preço no primeiro minuto do pool.
+- **A. Compra na graduação:** compra em T0 + 2 min e vende 24 h depois.
+- **B. Sobrevivente:** em T0 + 6 h, se o preço for ≥ P0, compra; vende 24 h depois.
+- **C. Embalo:** em T0 + 1 h, se o preço for ≥ 2 × P0, compra; vende 24 h depois.
+Nenhuma regra usa volume (o volume nesses pools é em boa parte falso).
+
+**Medidas.** Retorno líquido em % por trade; excesso = líquido menos o retorno de comprar SOL na mesma janela; bootstrap por dia de entrada.
+
+**Passa se (cada célula, todos juntos):**
+1. n ≥ 300;
+2. líquido médio com **IC 98.33% inteiro > 0**;
+3. excesso sobre o SOL com IC 98.33% > 0;
+4. líquido médio > 0 em cada metade do período (junho–agosto e setembro–novembro);
+5. líquido médio > 0 sem os 1% melhores trades (memecoin tem cauda de bilhete premiado; a média não pode depender de 30 tokens).
+
+**Descritivo, não decide:** tamanhos de US$ 50 e US$ 200; saídas em 4 h e 72 h; mediana e fração de trades que perdem mais de 50%; fração de tokens abaixo de P0 depois de 24 h; reserva inicial R0 média.
+
+**Ressalvas fixas.**
+- O modelo de impacto ignora robôs de sandwich e disputas de prioridade nos primeiros minutos; a célula A é a mais exposta e o custo dela é otimista.
+- Operar exigiria carteira na Solana e um robô de execução; nada disso existe ainda. Um PASSA autoriza só papel adiante.
+- O período (jun–nov/2026) é um único regime de mercado de memecoins.
+
+**Execução prevista:** ~2–3 h de download (RPC: lista de assinaturas + 3.000 `getTransaction`; GeckoTerminal: ~4 consultas por token a 30/min), script `monitor/replay_pumpfun.py`, cache fora do git.
