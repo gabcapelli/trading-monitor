@@ -2397,3 +2397,12 @@ Estudo das liquidações (cascatas) não rodou: não há histórico grátis (o d
 | Positivos | 25/57 | 28/57 |
 
 O centro é negativo nos dois braços. A tesouraria não empurrou o token depois do anúncio. Se houve efeito, foi antes ou no próprio dia (o placebo de 14 dias positivo sugere alta anterior: os anúncios vinham depois de o token já ter subido). Limitação: parte das datas é de um 8-K posterior ao comunicado de imprensa. Isso puxaria o resultado para zero, não para negativo.
+
+## Segunda lista de 15/12/2026, inviáveis sem rodar: hash ribbons, distribuições forçadas, skew da Deribit, Polymarket
+
+- **Capitulação dos mineradores (hash ribbons: média de 30 dias do hashrate cruza para cima a de 60 depois de ficar abaixo):** hashrate diário grátis desde 2009 (api.blockchain.info). Contando só os sinais, sem olhar retorno: 44 cruzamentos, que viram **27 eventos** de 2015 a 2026 com 30 dias de intervalo mínimo. Abaixo do mínimo de 30, sem amostra. É também um indicador público e popular.
+- **Distribuições de falências e de governos** (Mt.Gox, FTX, venda alemã de 2024, transferências do governo dos EUA): menos de 15 episódios com data clara. Sem amostra.
+- **Skew das opções da Deribit:** a API pública dá só o DVOL histórico (já usado no 134); a grade de opções por strike no passado só existe em fonte paga (Tardis). Sem dado.
+- **Polymarket:** não há mercado que obrigue alguém a negociar a moeda, e os mercados de preço de cripto derivam do próprio preço. Sem mecanismo.
+
+Com isso, as categorias novas levantadas em 15/12 estão todas fechadas (152 não passou; o resto sem amostra, sem dado ou sem mecanismo).
