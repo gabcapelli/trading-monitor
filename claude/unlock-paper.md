@@ -41,8 +41,8 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | CARV | 2027-01-11 | 4.9% | 100% | 2027-01-04 |
 | PUMP | 2027-01-12 | 1.3% | 100% | 2027-01-05 |
 | SEI | 2027-01-13 | 1.5% | 89% | 2027-01-06 |
-| SIGN | 2027-01-15 | 21.1% | 100% | 2027-01-08 |
 | ARB | 2027-01-15 | 1.2% | 99% | 2027-01-08 |
+| SIGN | 2027-01-15 | 21.1% | 100% | 2027-01-08 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 
