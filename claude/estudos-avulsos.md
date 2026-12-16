@@ -2369,3 +2369,12 @@ Script `monitor/replay_forex.py` (pré-registro `fafe8f8e`), log `claude/forex.l
 - O anúncio não traz informação nova: a compra já aconteceu na semana anterior, e a seguinte não é previsível pelo anúncio. As 2 vendas de bitcoin (08/2026, para recomprar preferenciais) são poucas para estudar.
 
 Estudo das liquidações (cascatas) não rodou: não há histórico grátis (o data.binance.vision não publica liquidationSnapshot, a API da Hyperliquid só dá o recente). O proxy por queda de open interest já é o estudo 31.
+
+## Estudo 151 (15/12/2026) — cascatas de liquidação, operar contra — NÃO PASSA
+
+`monitor/replay_liquidacoes.py` (pré-registro no commit `e9a45dd2`; depois só ajustes de leitura: nomes não ASCII e zstd por fora do parquet), log `claude/estudo151.log`. Primeiro estudo com liquidações individuais: CryptoHFTData (grátis, conta sem cartão), Binance Futures, 06/2025–12/2026, 50 perpétuos de maior volume em julho/2025. Sinal: hora com liquidação de um lado acima do percentil 99 das 720 horas anteriores e ≥ US$250 mil → entra contra o movimento (comprados liquidados → compra) e segura 24h; custo 0.15%, funding real; placebo = mesmo trade 7 dias antes; bootstrap por dia, Bonferroni IC 97.5%.
+- Braço A (entra na hora seguinte, exigiria tempo real): 2.908 trades, líquido **−0.03%** [−0.64, +0.50]; excesso +0.26% [−0.46, +0.96].
+- Braço B (1h de latência): 2.857 trades, líquido −0.07% [−0.63, +0.46]; excesso +0.15%.
+- Saídas de 4h (−0.14% / −0.20%) e 12h (−0.12%) também ≈ 0. Comprar depois de liquidar comprados −0.10%; vender depois de liquidar vendidos +0.09%. BTC/ETH −0.11%. Acima do p99.9 +0.07%.
+- Até 03/2026 −0.46%, depois +0.35%: as metades se invertem, sinal de ruído.
+- **A volta depois da cascata não existe na escala horária**: o que tiver de reversão acontece dentro da própria hora, antes de qualquer entrada. Não variar limiar, janela ou prazo sobre esses dados. O cache (`monitor/cache_liq/`, fora do git) fica para estudos futuros com liquidações.

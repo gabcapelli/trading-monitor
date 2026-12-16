@@ -1,0 +1,79 @@
+universo (50): ETHUSDT BTCUSDT SOLUSDT XRPUSDT DOGEUSDT 1000PEPEUSDT SUIUSDT PENGUUSDT ENAUSDT 1000BONKUSDT ADAUSDT FARTCOINUSDT BNBUSDT PUMPUSDT WIFUSDT XLMUSDT HYPERUSDT UNIUSDT LINKUSDT TRUMPUSDT SPKUSDT LTCUSDT AAVEUSDT AVAXUSDT HUSDT HYPEUSDT BCHUSDT HBARUSDT CFXUSDT CRVUSDT CUSDT VINEUSDT BANANAS31USDT ARBUSDT MUSDT DOTUSDT SAHARAUSDT OPUSDT WLDUSDT ERAUSDT SEIUSDT MOODENGUSDT PNUTUSDT TIAUSDT 1000SHIBUSDT TRXUSDT VIRTUALUSDT ETCUSDT FUNUSDT NEIROUSDT
+  1/50 ETHUSDT: 12780 horas com liquidacao (3s)
+  2/50 BTCUSDT: 12764 horas com liquidacao (0s)
+  3/50 SOLUSDT: 12590 horas com liquidacao (0s)
+  4/50 XRPUSDT: 12324 horas com liquidacao (0s)
+  5/50 DOGEUSDT: 11677 horas com liquidacao (0s)
+  6/50 1000PEPEUSDT: 12014 horas com liquidacao (0s)
+  7/50 SUIUSDT: 11613 horas com liquidacao (0s)
+  8/50 PENGUUSDT: 10125 horas com liquidacao (0s)
+  9/50 ENAUSDT: 11192 horas com liquidacao (0s)
+  10/50 1000BONKUSDT: 9055 horas com liquidacao (0s)
+  11/50 ADAUSDT: 10702 horas com liquidacao (0s)
+  12/50 FARTCOINUSDT: 10275 horas com liquidacao (0s)
+  13/50 BNBUSDT: 10857 horas com liquidacao (0s)
+  14/50 PUMPUSDT: 10647 horas com liquidacao (0s)
+  15/50 WIFUSDT: 9100 horas com liquidacao (0s)
+  16/50 XLMUSDT: 9523 horas com liquidacao (0s)
+  17/50 HYPERUSDT: 4901 horas com liquidacao (0s)
+  18/50 UNIUSDT: 8788 horas com liquidacao (0s)
+  19/50 LINKUSDT: 9403 horas com liquidacao (0s)
+  20/50 TRUMPUSDT: 10733 horas com liquidacao (0s)
+  21/50 SPKUSDT: 5269 horas com liquidacao (0s)
+  22/50 LTCUSDT: 8762 horas com liquidacao (0s)
+  23/50 AAVEUSDT: 9207 horas com liquidacao (0s)
+  24/50 AVAXUSDT: 8970 horas com liquidacao (0s)
+  25/50 HUSDT: 8436 horas com liquidacao (0s)
+  26/50 HYPEUSDT: 11617 horas com liquidacao (0s)
+  27/50 BCHUSDT: 8727 horas com liquidacao (0s)
+  28/50 HBARUSDT: 7902 horas com liquidacao (0s)
+  29/50 CFXUSDT: 5662 horas com liquidacao (0s)
+  30/50 CRVUSDT: 6779 horas com liquidacao (0s)
+  31/50 CUSDT: 5317 horas com liquidacao (0s)
+  32/50 VINEUSDT: 3273 horas com liquidacao (0s)
+  33/50 BANANAS31USDT: 7038 horas com liquidacao (0s)
+  34/50 ARBUSDT: 8743 horas com liquidacao (0s)
+  35/50 MUSDT: 6927 horas com liquidacao (0s)
+  36/50 DOTUSDT: 9173 horas com liquidacao (0s)
+  37/50 SAHARAUSDT: 5952 horas com liquidacao (0s)
+  38/50 OPUSDT: 8412 horas com liquidacao (0s)
+  39/50 WLDUSDT: 11264 horas com liquidacao (0s)
+  40/50 ERAUSDT: 4464 horas com liquidacao (0s)
+  41/50 SEIUSDT: 7160 horas com liquidacao (0s)
+  42/50 MOODENGUSDT: 6021 horas com liquidacao (0s)
+  43/50 PNUTUSDT: 5904 horas com liquidacao (0s)
+  44/50 TIAUSDT: 8437 horas com liquidacao (0s)
+  45/50 1000SHIBUSDT: 8790 horas com liquidacao (0s)
+  46/50 TRXUSDT: 7341 horas com liquidacao (0s)
+  47/50 VIRTUALUSDT: 7477 horas com liquidacao (0s)
+  48/50 ETCUSDT: 6673 horas com liquidacao (0s)
+  49/50 FUNUSDT: 3827 horas com liquidacao (0s)
+  50/50 NEIROUSDT: 8216 horas com liquidacao (0s)
+
+=== ESTUDO 151: cascata de liquidacao, contra o movimento, 24h ===
+-- braco A sem latencia (h+1)
+  liquido (DECIDE)                       n=2908 (446 dias) media  -0.03% IC97.5 [ -0.64,  +0.50] positivos 1471/2908
+  excesso sobre placebo -7d (DECIDE)     n=2908 (446 dias) media  +0.26% IC97.5 [ -0.46,  +0.96] positivos 1512/2908
+  descr. comprados liquidados -> compra  n=1930 (324 dias) media  -0.10% IC97.5 [ -1.04,  +0.66] positivos 932/1930
+  descr. vendidos liquidados -> venda    n= 978 (316 dias) media  +0.09% IC97.5 [ -0.69,  +0.86] positivos 539/978
+  descr. BTC/ETH                         n= 332 (238 dias) media  -0.11% IC97.5 [ -0.53,  +0.29] positivos 165/332
+  descr. demais                          n=2576 (433 dias) media  -0.03% IC97.5 [ -0.73,  +0.56] positivos 1306/2576
+  descr. saida 4h                        n=2908 (446 dias) media  -0.14% IC97.5 [ -0.41,  +0.13] positivos 1414/2908
+  descr. saida 12h                       n=2908 (446 dias) media  -0.12% IC97.5 [ -0.66,  +0.30] positivos 1467/2908
+  descr. ate 2026-03                     n=1386 (216 dias) media  -0.46% IC97.5 [ -1.59,  +0.38] positivos 678/1386
+  descr. 2026-04 em diante               n=1522 (230 dias) media  +0.35% IC97.5 [ -0.27,  +0.97] positivos 793/1522
+  descr. acima do p99.9                  n=1080 (321 dias) media  +0.07% IC97.5 [ -0.82,  +0.90] positivos 571/1080
+-- braco B 1h de latencia (h+2)
+  liquido (DECIDE)                       n=2857 (444 dias) media  -0.07% IC97.5 [ -0.63,  +0.46] positivos 1463/2857
+  excesso sobre placebo -7d (DECIDE)     n=2857 (444 dias) media  +0.15% IC97.5 [ -0.53,  +0.81] positivos 1426/2857
+  descr. comprados liquidados -> compra  n=1900 (320 dias) media  -0.16% IC97.5 [ -0.92,  +0.58] positivos 930/1900
+  descr. vendidos liquidados -> venda    n= 957 (312 dias) media  +0.12% IC97.5 [ -0.64,  +0.90] positivos 533/957
+  descr. BTC/ETH                         n= 326 (236 dias) media  -0.11% IC97.5 [ -0.53,  +0.29] positivos 165/326
+  descr. demais                          n=2531 (431 dias) media  -0.06% IC97.5 [ -0.68,  +0.49] positivos 1298/2531
+  descr. saida 4h                        n=2857 (444 dias) media  -0.20% IC97.5 [ -0.45,  +0.03] positivos 1359/2857
+  descr. saida 12h                       n=2857 (444 dias) media  -0.13% IC97.5 [ -0.51,  +0.23] positivos 1401/2857
+  descr. ate 2026-03                     n=1365 (215 dias) media  -0.45% IC97.5 [ -1.33,  +0.32] positivos 658/1365
+  descr. 2026-04 em diante               n=1492 (229 dias) media  +0.28% IC97.5 [ -0.39,  +0.91] positivos 805/1492
+  descr. acima do p99.9                  n=1057 (320 dias) media  +0.16% IC97.5 [ -0.64,  +0.90] positivos 573/1057
+
+RESULTADO 151: NAO PASSA
