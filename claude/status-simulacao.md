@@ -1,4 +1,4 @@
-# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-16 02:06 BRT
+# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-16 03:06 BRT
 
 > Gerado por `monitor/fetch_and_check.py` via GitHub Actions, sem chamar a API do Claude. Registra fatos objetivos; a interpretacao qualitativa fica a seu criterio (ou cole este arquivo + o log numa conversa do Claude).
 
@@ -8,13 +8,13 @@
 
 | Par | Tendencia 4h | Close 1h | Funding | Zona / setup candidato | Status |
 |---|---|---|---|---|---|
-| BTC/USDT | baixa | 45037.4 | -0.0016% | Setup B (compra) 45468.7-45752.7 (0/3 toques, 7/8 candles) | zona_mapeada_setup_B |
-| ETH/USDT | baixa | 1409.6 | 0.0041% | — | sem_zona |
-| SOL/USDT | baixa | 56.02 | 0.0100% | — | sem_zona |
-| XRP/USDT | baixa | 0.74740 | -0.0002% | — | sem_zona |
-| DOGE/USDT | lateral | 0.04481 | 0.0035% | — | sem_zona |
-| ARB/USDT | baixa | 0.09878 | -0.0002% | Setup B (compra) 0.09747-0.09851 (1/3 toques, 2/8 candles) | zona_mapeada_setup_B |
-| WLD/USDT | lateral | 0.18790 | -0.0154% | — | sem_zona |
-| SUI/USDT | baixa | 0.53600 | -0.0102% | — | sem_zona |
-| UNI/USDT | baixa | 3.8390 | 0.0037% | — | sem_zona |
-| LINK/USDT | lateral | 7.0290 | 0.0022% | — | sem_zona |
+| BTC/USDT | baixa | 44734.7 | -0.0029% | — | zona_expirada_setup_B |
+| ETH/USDT | baixa | 1405.0 | 0.0038% | — | sem_zona |
+| SOL/USDT | baixa | 55.77 | 0.0090% | — | sem_zona |
+| XRP/USDT | baixa | 0.74150 | -0.0014% | — | sem_zona |
+| DOGE/USDT | lateral | 0.04450 | 0.0032% | — | sem_zona |
+| ARB/USDT | baixa | 0.09968 | 0.0021% | Setup B (compra) 0.09747-0.09851 (1/3 toques, 3/8 candles) | zona_mapeada_setup_B |
+| WLD/USDT | lateral | 0.18760 | -0.0169% | — | sem_zona |
+| SUI/USDT | baixa | 0.53110 | -0.0081% | — | sem_zona |
+| UNI/USDT | baixa | 3.8260 | 0.0050% | — | sem_zona |
+| LINK/USDT | lateral | 7.0160 | 0.0007% | — | sem_zona |
