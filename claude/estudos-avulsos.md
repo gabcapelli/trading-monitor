@@ -2406,3 +2406,19 @@ O centro é negativo nos dois braços. A tesouraria não empurrou o token depois
 - **Polymarket:** não há mercado que obrigue alguém a negociar a moeda, e os mercados de preço de cripto derivam do próprio preço. Sem mecanismo.
 
 Com isso, as categorias novas levantadas em 15/12 estão todas fechadas (152 não passou; o resto sem amostra, sem dado ou sem mecanismo).
+
+## 153. PRÉ-REGISTRO (16/12/2026, antes de qualquer conta): execução passiva (maker) no sinal do 77
+
+Pedido do Gabriel (item 3 da lista de 16/12: cortar custo em vez de achar sinal). O 77 tem bruto +0.09% consistente em BTC e ETH, metade do custo. O 61 já mostrou seleção adversa quando a limitada pode *não* entrar; aqui o trade **sempre acontece** (limitada com prazo curto e, se não encher, mercado), então a seleção adversa só aparece como pior preço no fallback. **Nada abaixo foi calculado.** Tentativa única.
+- **Sinal, universo, datas, horários:** idênticos ao 77 (`replay_momentum_ny.py`), BTCUSDT e ETHUSDT, candles de 1m.
+- **Entrada:** no minuto 10:00 NY, limitada no preço de abertura desse minuto, do lado do trade. Enche se, em algum minuto de [10:00, 10:05), a mínima for **estritamente** menor que o preço (compra; máxima estritamente maior na venda); preço = o da limitada, taxa de maker 0.02%. Se não encher, compra a mercado na abertura de 10:05 com taxa de taker 0.05% + 0.01% de slippage.
+- **Saída:** o mesmo no minuto 16:00 (limitada na abertura de 16:00, janela até 16:05, fallback a mercado em 16:05).
+- **Funding real** da entrada efetiva à saída efetiva.
+- **Passa se (os critérios do 77):** líquido médio > 0 com IC95 > 0 (bootstrap por semana); > 0 em A (2020-23) e B (2024-26); > 0 em BTC e ETH.
+- **Descritivo, não decide:** taxa de preenchimento na entrada e na saída; bruto dos trades com entrada cheia × fallback (seleção adversa); 77 só com taker realista (0.06% por perna); janelas de 1 e 15 min.
+
+**Resultado do 153 (16/12/2026): NÃO PASSA.** Script `monitor/replay_maker_77.py` · log `claude/maker_77.log`. Tentativa única, como pré-registrada.
+- **Janela de 5 min (decide):** n = 1663, líquido **+0.032%**, IC95 [−0.116, +0.177]. A +0.002%, B +0.071%, BTC +0.037%, ETH +0.028%. Falha só o IC.
+- **Custo:** a limitada enche em 97% das entradas e saídas; o custo cai de 0.12% (taker realista) para ~0.05%. O 77 só com taker realista dá −0.027%; o maker vira o sinal para positivo, mas o ganho de ~0.06% é pequeno perto do ruído (desvio do trade ~1.5%).
+- **Seleção adversa confirmada:** os 3% que não enchem são justamente os melhores (bruto +0.72% contra +0.07% dos cheios); o bruto efetivo cai de +0.094% para +0.075%. Janelas de 1 e 15 min dão o mesmo quadro.
+- **Leitura:** execução passiva em BTC/ETH funciona como engenharia (quase sempre enche, corta ~60% do custo), mas não transforma um bruto de 0.09% em sinal significativo: para o IC sair de zero com n ≈ 1700 seria preciso líquido ≥ ~0.15%. Serve como **multiplicador** para um sinal futuro com bruto ≥ ~0.2%, não como fonte de lucro. Encerrado; não aplicar a 56/78 (mesmo tamanho de bruto, mesmo resultado esperado).

@@ -1,0 +1,25 @@
+
+=== janela 5 min (DECIDE)
+liquido maker: n= 1663 media +0.032% IC95 [-0.116, +0.177]
+77 so taker realista: n= 1663 media -0.027% IC95 [-0.176, +0.117]
+A +0.002% | B +0.071% | BTC +0.037% | ETH +0.028%
+enche entrada 97% | saida 97%
+bruto 77 (preco de 10:00): entrada cheia +0.071% (n=1605) | fallback +0.721% (n=58)
+bruto efetivo maker +0.075% vs 77 +0.094%
+DECISAO: NAO PASSA
+
+=== janela 1 min (descritivo)
+liquido maker: n= 1663 media +0.027% IC95 [-0.123, +0.172]
+77 so taker realista: n= 1663 media -0.027% IC95 [-0.176, +0.117]
+A -0.004% | B +0.066% | BTC +0.032% | ETH +0.022%
+enche entrada 93% | saida 94%
+bruto 77 (preco de 10:00): entrada cheia +0.066% (n=1541) | fallback +0.440% (n=122)
+bruto efetivo maker +0.073% vs 77 +0.094%
+
+=== janela 15 min (descritivo)
+liquido maker: n= 1663 media +0.035% IC95 [-0.113, +0.180]
+77 so taker realista: n= 1663 media -0.027% IC95 [-0.176, +0.117]
+A +0.005% | B +0.073% | BTC +0.039% | ETH +0.031%
+enche entrada 98% | saida 98%
+bruto 77 (preco de 10:00): entrada cheia +0.072% (n=1634) | fallback +1.327% (n=29)
+bruto efetivo maker +0.077% vs 77 +0.094%
