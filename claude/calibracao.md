@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-17 10:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-17 11:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -11,10 +11,10 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
 | Aceitos (R:R >= 2) | 166 | 165 | 51 (31%) | +27.69R (+0.168R/sinal) |
-| Descartados por R:R baixo | 900 | 892 | 566 (63%) | -43.87R (-0.049R/sinal) |
-| TODOS | 1066 | 1057 | 617 (58%) | -16.18R (-0.015R/sinal) |
+| Descartados por R:R baixo | 900 | 893 | 567 (63%) | -43.28R (-0.048R/sinal) |
+| TODOS | 1066 | 1058 | 618 (58%) | -15.60R (-0.015R/sinal) |
 
-**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=617, mediana 0.34R, maximo 1.00R, 9% acima de 0.8R.
+**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=618, mediana 0.34R, maximo 1.00R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
@@ -26,8 +26,8 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| WLD/USDT | B | compra | nao | proximo | 1.07 | 0.58 | aberto | — | — | — | 2026-12-17 10:06 |
-| UNI/USDT | B | venda | sim | proximo | 11.98 | 2.31 | aberto | — | — | — | 2026-12-17 10:06 |
+| WLD/USDT | B | compra | nao | proximo | 1.07 | 0.58 | +0.58 | 0.0 | 2.233 | 1 | 2026-12-17 10:06 |
+| UNI/USDT | B | venda | sim | proximo | 11.98 | 2.31 | aberto | 0.558 | 0.633 | — | 2026-12-17 10:06 |
 | ARB/USDT | B | venda | nao | proximo | 2.69 | 1.01 | -1.00 | 1.795 | 0.702 | 2 | 2026-12-17 07:06 |
 | WLD/USDT | B | venda | nao | proximo | 2.90 | 1.08 | -1.00 | 1.285 | 0.249 | 3 | 2026-12-17 00:06 |
 | ARB/USDT | B | compra | nao | proximo | 0.49 | 0.01 | +0.01 | 0.511 | 0.312 | 1 | 2026-12-16 16:06 |
