@@ -32,3 +32,4 @@ monitor/cache_forex/
 
 # Liquidacoes do CryptoHFTData (baixar de novo com replay_liquidacoes.py --baixar)
 monitor/cache_liq/
+monitor/cache_pumpfun/
