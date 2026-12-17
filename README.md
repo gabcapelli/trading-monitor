@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 17/12 11:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 17/12 12:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -35,14 +35,14 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | BILL | 08/12 08:06 | 0.003911 | 0.00347 | **+11.28%** | vendido; saída 22/12 10:00 |
-| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003781 | -3.00% | vendido; saída 30/12 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.09641 | -5.17% | vendido; saída 31/12 10:00 |
-| Desbloqueio | KAITO | 13/12 | 0.1115 | 0.1062 | +4.75% | com hedge +5.08%; recompra 20/12 |
-| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005752 | +0.50% | com hedge +1.63%; recompra 18/12 |
-| Desbloqueio | H | 17/12 | 0.004253 | 0.004346 | -2.19% | com hedge +1.76%; recompra 24/12 |
-| Desbloqueio | ZRO | 14/12 | 0.6341 | 0.6534 | -3.04% | com hedge -3.84%; recompra 21/12 |
-| Desbloqueio | LISTA | 14/12 | 0.07903 | 0.08628 | -9.17% | com hedge -9.97%; recompra 21/12 |
+| Competição | BILL | 08/12 08:06 | 0.003911 | 0.003587 | +8.28% | vendido; saída 22/12 10:00 |
+| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003794 | -3.35% | vendido; saída 30/12 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.0954 | -4.07% | vendido; saída 31/12 10:00 |
+| Desbloqueio | KAITO | 13/12 | 0.1115 | 0.1085 | +2.69% | com hedge +4.80%; recompra 20/12 |
+| Desbloqueio | ZK | 11/12 | 0.005781 | 0.005824 | -0.74% | com hedge +2.18%; recompra 18/12 |
+| Desbloqueio | ZRO | 14/12 | 0.6341 | 0.6572 | -3.64% | com hedge -2.68%; recompra 21/12 |
+| Desbloqueio | H | 17/12 | 0.004253 | 0.004447 | -4.56% | com hedge +1.24%; recompra 24/12 |
+| Desbloqueio | LISTA | 14/12 | 0.07903 | 0.08682 | -9.86% | com hedge -8.90%; recompra 21/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
