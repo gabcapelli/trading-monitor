@@ -7,7 +7,7 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-16 (calendário de 2026-12-16)._
+_Atualizado em 2026-12-17 (calendário de 2026-12-17)._
 
 **Trades fechados:** 53 de 150 (35%)
 
@@ -23,12 +23,12 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | KAITO | 2026-12-20 | 3.4% | 2026-12-13 | 0.1115 |
 | LISTA | 2026-12-21 | 4.9% | 2026-12-14 | 0.07903 |
 | ZRO | 2026-12-21 | 3.4% | 2026-12-14 | 0.6341 |
+| H | 2026-12-24 | 6.4% | 2026-12-17 | 0.004253 |
 
 ## Próximas entradas (calendário atual)
 
 | Token | Desbloqueio | % da oferta | % insiders | Entrada prevista |
 |---|---|---|---|---|
-| H | 2026-12-24 | 6.4% | 55% | 2026-12-17 |
 | ALT | 2026-12-27 | 3.1% | 66% | 2026-12-20 |
 | RESOLV | 2026-12-28 | 3.2% | 100% | 2026-12-21 |
 | ZORA | 2026-12-30 | 2.8% | 75% | 2026-12-23 |
@@ -43,6 +43,7 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | SEI | 2027-01-13 | 1.5% | 89% | 2027-01-06 |
 | ARB | 2027-01-15 | 1.2% | 99% | 2027-01-08 |
 | SIGN | 2027-01-15 | 21.1% | 100% | 2027-01-08 |
+| VANA | 2027-01-16 | 1.2% | 100% | 2027-01-09 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 
