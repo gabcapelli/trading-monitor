@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-18 10:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-18 11:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -10,15 +10,15 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
-| Aceitos (R:R >= 2) | 169 | 167 | 51 (31%) | +25.69R (+0.154R/sinal) |
-| Descartados por R:R baixo | 915 | 903 | 574 (64%) | -44.80R (-0.050R/sinal) |
-| TODOS | 1084 | 1070 | 625 (58%) | -19.11R (-0.018R/sinal) |
+| Aceitos (R:R >= 2) | 169 | 169 | 52 (31%) | +27.36R (+0.162R/sinal) |
+| Descartados por R:R baixo | 915 | 905 | 576 (64%) | -43.14R (-0.048R/sinal) |
+| TODOS | 1084 | 1074 | 628 (58%) | -15.78R (-0.015R/sinal) |
 
-**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=625, mediana 0.34R, maximo 1.00R, 9% acima de 0.8R.
+**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=628, mediana 0.34R, maximo 1.00R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
-**MFE dos erros** (quanto o preco foi A FAVOR antes de bater stop) — n=445, mediana 0.37R, 18% chegaram a 1R a favor.
+**MFE dos erros** (quanto o preco foi A FAVOR antes de bater stop) — n=446, mediana 0.37R, 17% chegaram a 1R a favor.
 
 > Le-se assim: se muitos erros chegaram perto de 1R antes de virar, o problema esta no ALVO/saida, nao na entrada. Se a mediana for baixa, o problema esta na entrada e mexer no alvo nao resolve.
 
@@ -26,17 +26,17 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| ARB/USDT | B | compra | nao | proximo | 1.90 | 1.90 | aberto | — | — | — | 2026-12-18 10:06 |
-| UNI/USDT | B | venda | nao | proximo | 0.93 | 0.86 | aberto | — | — | — | 2026-12-18 10:06 |
+| ARB/USDT | B | compra | nao | proximo | 1.90 | 1.90 | aberto | 0.652 | 0.161 | — | 2026-12-18 10:06 |
+| UNI/USDT | B | venda | nao | proximo | 0.93 | 0.86 | +0.86 | 0.123 | 0.907 | 1 | 2026-12-18 10:06 |
 | XRP/USDT | B | venda | nao | proximo | 0.22 | 0.22 | +0.22 | 0.654 | 0.784 | 1 | 2026-12-18 09:06 |
-| DOGE/USDT | B | venda | nao | proximo | 2.10 | 0.80 | aberto | 0.949 | 0.15 | — | 2026-12-18 09:06 |
-| SUI/USDT | B | compra | sim | proximo | 4.65 | 4.65 | aberto | 0.526 | 0.592 | — | 2026-12-18 08:06 |
+| DOGE/USDT | B | venda | nao | proximo | 2.10 | 0.80 | +0.80 | 0.949 | 2.798 | 2 | 2026-12-18 09:06 |
+| SUI/USDT | B | compra | sim | proximo | 4.65 | 4.65 | -1.00 | 1.206 | 0.592 | 3 | 2026-12-18 08:06 |
 | XRP/USDT | A | venda | nao | proximo | 0.11 | 0.11 | -1.00 | 2.124 | 0.558 | 1 | 2026-12-18 07:06 |
 | UNI/USDT | B | venda | nao | proximo | 1.90 | 1.77 | -1.00 | 1.011 | 1.349 | 2 | 2026-12-18 06:06 |
 | UNI/USDT | B | venda | nao | proximo | 0.49 | 0.49 | +0.49 | 0.325 | 0.569 | 1 | 2026-12-18 02:06 |
 | DOGE/USDT | B | venda | nao | proximo | 0.50 | 0.03 | +0.03 | 0.348 | 0.227 | 1 | 2026-12-18 00:06 |
 | UNI/USDT | B | venda | nao | proximo | 0.23 | 0.23 | +0.23 | 0.364 | 0.267 | 3 | 2026-12-18 00:06 |
-| SOL/USDT | A | venda | sim | proximo | 5.99 | 2.67 | aberto | 0.056 | 2.429 | — | 2026-12-17 23:06 |
+| SOL/USDT | A | venda | sim | proximo | 5.99 | 2.67 | +2.67 | 0.056 | 2.874 | 12 | 2026-12-17 23:06 |
 | ETH/USDT | B | venda | nao | proximo | 3.44 | 1.59 | aberto | 0.564 | 0.592 | — | 2026-12-17 21:06 |
 | UNI/USDT | B | venda | nao | proximo | 3.22 | 0.50 | aberto | 0.867 | 0.282 | — | 2026-12-17 21:06 |
 | XRP/USDT | B | venda | nao | proximo | 1.95 | 0.05 | +0.05 | 0.0 | 0.762 | 1 | 2026-12-17 19:06 |
