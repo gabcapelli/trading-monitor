@@ -7,11 +7,11 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-17 (calendário de 2026-12-17)._
+_Atualizado em 2026-12-18 (calendário de 2026-12-18)._
 
-**Trades fechados:** 53 de 150 (35%)
+**Trades fechados:** 54 de 150 (36%)
 
-**Média por trade:** puro +5.72% · com hedge +0.73% · hedge positivo em 30/53 (57%)
+**Média por trade:** puro +5.58% · com hedge +0.69% · hedge positivo em 30/54 (56%)
 
 _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.1%._
 
@@ -19,7 +19,6 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 
 | Token | Desbloqueio | % da oferta | Venda em (abertura) | Preço de entrada |
 |---|---|---|---|---|
-| ZK | 2026-12-18 | 2.3% | 2026-12-11 | 0.005781 |
 | KAITO | 2026-12-20 | 3.4% | 2026-12-13 | 0.1115 |
 | LISTA | 2026-12-21 | 4.9% | 2026-12-14 | 0.07903 |
 | ZRO | 2026-12-21 | 3.4% | 2026-12-14 | 0.6341 |
@@ -44,6 +43,7 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | ARB | 2027-01-15 | 1.2% | 99% | 2027-01-08 |
 | SIGN | 2027-01-15 | 21.1% | 100% | 2027-01-08 |
 | VANA | 2027-01-16 | 1.2% | 100% | 2027-01-09 |
+| ZK | 2027-01-17 | 2.3% | 100% | 2027-01-10 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 
@@ -51,6 +51,7 @@ _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só 
 
 | Token | Desbloqueio | % da oferta | Retorno do token | Cesta | Puro | Com hedge | Obs. |
 |---|---|---|---|---|---|---|---|
+| ZK | 2026-12-18 | 2.3% | +1.61% | +0.77% | -1.70% | -1.13% |  |
 | ARB | 2026-12-16 | 1.3% | -7.11% | -4.99% | +6.77% | +1.61% |  |
 | SEI | 2026-12-14 | 1.5% | -3.90% | -1.12% | +3.48% | +2.22% |  |
 | PUMP | 2026-12-12 | 1.3% | +6.53% | +1.50% | -6.66% | -5.26% |  |
