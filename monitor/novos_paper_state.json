@@ -345,6 +345,7 @@
 "FRHCUSDT": 20769,
 "FRONTUSDT": 19622,
 "FTMUSDT": 18529,
+"FTNTUSDT": 20804,
 "FTTUSDT": 19097,
 "FUNUSDT": 20178,
 "FUSDT": 20257,
@@ -440,9 +441,11 @@
 "IRENUSDT": 20607,
 "IRUSDT": 20443,
 "IRYSUSDT": 20418,
+"IVVUSDT": 20804,
 "IWMUSDT": 20612,
 "JASMYUSDT": 19102,
 "JCTUSDT": 20402,
+"JDUSDT": 20804,
 "JELLYJELLYUSDT": 20173,
 "JNJUSDT": 20777,
 "JOEUSDT": 19445,
@@ -675,6 +678,7 @@
 "RAVEUSDT": 20436,
 "RAYSOLUSDT": 20067,
 "RAYUSDT": 18859,
+"RBLXUSDT": 20804,
 "RDDTUSDT": 20671,
 "RDNTUSDT": 19452,
 "RDWUSDT": 20738,
@@ -829,6 +833,7 @@
 "TRXUSDT": 18276,
 "TSLAUSDT": 20481,
 "TSLLUSDT": 20698,
+"TSMCUSDT": 20804,
 "TSMUSDT": 20549,
 "TSTUSDT": 20128,
 "TTWOUSDT": 20636,
@@ -1281,6 +1286,14 @@
 "status": "descartado",
 "tipo": "EQUITY"
 },
+"FTNTUSDT": {
+"d0": 20804,
+"entrada": 20806,
+"motivo": "nao-cripto (EQUITY)",
+"par": "FTNTUSDT",
+"status": "descartado",
+"tipo": "EQUITY"
+},
 "HK1888USDT": {
 "d0": 20784,
 "entrada": 20786,
@@ -1312,6 +1325,22 @@
 "par": "IGVUSDT",
 "status": "descartado",
 "tipo": "EQUITY"
+},
+"IVVUSDT": {
+"d0": 20804,
+"entrada": 20806,
+"motivo": "nao-cripto (EQUITY)",
+"par": "IVVUSDT",
+"status": "descartado",
+"tipo": "EQUITY"
+},
+"JDUSDT": {
+"d0": 20804,
+"entrada": 20806,
+"motivo": "nao-cripto (HK_EQUITY)",
+"par": "JDUSDT",
+"status": "descartado",
+"tipo": "HK_EQUITY"
 },
 "JNJUSDT": {
 "d0": 20777,
@@ -1535,6 +1564,14 @@
 "status": "descartado",
 "tipo": "PREMARKET"
 },
+"RBLXUSDT": {
+"d0": 20804,
+"entrada": 20806,
+"motivo": "nao-cripto (EQUITY)",
+"par": "RBLXUSDT",
+"status": "descartado",
+"tipo": "EQUITY"
+},
 "RDWUSDT": {
 "d0": 20738,
 "entrada": 20740,
@@ -1637,6 +1674,14 @@
 "par": "STMUSDT",
 "status": "descartado",
 "tipo": "EQUITY"
+},
+"TSMCUSDT": {
+"d0": 20804,
+"entrada": 20806,
+"motivo": "nao-cripto (TW_EQUITY)",
+"par": "TSMCUSDT",
+"status": "descartado",
+"tipo": "TW_EQUITY"
 },
 "TWSTUSDT": {
 "cesta_in": {
@@ -1783,5 +1828,5 @@
 "tipo": "EQUITY"
 }
 },
-"ultimo_scan": 20805
+"ultimo_scan": 20806
 }

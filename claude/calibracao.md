@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-18 20:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-18 21:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -26,8 +26,8 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| BTC/USDT | B | venda | nao | proximo | 4.03 | 1.40 | aberto | — | — | — | 2026-12-18 20:06 |
-| SOL/USDT | B | venda | nao | proximo | 4.00 | 0.74 | aberto | — | — | — | 2026-12-18 20:06 |
+| BTC/USDT | B | venda | nao | proximo | 4.03 | 1.40 | aberto | 0.344 | 0.247 | — | 2026-12-18 20:06 |
+| SOL/USDT | B | venda | nao | proximo | 4.00 | 0.74 | aberto | 0.154 | 0.295 | — | 2026-12-18 20:06 |
 | LINK/USDT | B | venda | nao | proximo | 1.83 | 1.83 | -1.00 | 1.216 | 0.268 | 4 | 2026-12-18 15:06 |
 | XRP/USDT | B | compra | nao | proximo | 2.63 | 0.25 | +0.25 | 0.578 | 0.598 | 1 | 2026-12-18 13:06 |
 | SUI/USDT | B | compra | nao | proximo | 0.59 | 0.59 | +0.59 | 0.387 | 0.763 | 1 | 2026-12-18 13:06 |

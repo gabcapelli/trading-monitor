@@ -7,7 +7,7 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-18 (calendário de 2026-12-18)._
+_Atualizado em 2026-12-19 (calendário de 2026-12-19)._
 
 **Trades fechados:** 54 de 150 (36%)
 
@@ -44,6 +44,8 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | SIGN | 2027-01-15 | 21.1% | 100% | 2027-01-08 |
 | VANA | 2027-01-16 | 1.2% | 100% | 2027-01-09 |
 | ZK | 2027-01-17 | 2.3% | 100% | 2027-01-10 |
+| ONDO | 2027-01-18 | 35.1% | 54% | 2027-01-11 |
+| UXLINK | 2027-01-18 | 1.1% | 100% | 2027-01-11 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 
