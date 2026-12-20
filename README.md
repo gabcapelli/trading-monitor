@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 20/12 12:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 20/12 13:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -35,13 +35,13 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | BILL | 08/12 08:06 | 0.003911 | 0.003555 | +9.10% | vendido; saída 22/12 10:00 |
-| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003438 | +6.35% | vendido; saída 30/12 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.09409 | -2.64% | vendido; saída 31/12 10:00 |
-| Desbloqueio | H | 17/12 | 0.004253 | 0.003974 | +6.56% | com hedge +15.52%; recompra 24/12 |
-| Desbloqueio | ALT | 20/12 | 0.003889 | 0.00383 | +1.52% | com hedge +0.12%; recompra 27/12 |
-| Desbloqueio | ZRO | 14/12 | 0.6341 | 0.7078 | **-11.62%** | com hedge -7.64%; recompra 21/12 |
-| Desbloqueio | LISTA | 14/12 | 0.07903 | 0.09351 | **-18.32%** | com hedge -14.34%; recompra 21/12 |
+| Competição | BILL | 08/12 08:06 | 0.003911 | 0.003518 | **+10.05%** | vendido; saída 22/12 10:00 |
+| Competição | XNY | 16/12 08:06 | 0.003671 | 0.00342 | +6.84% | vendido; saída 30/12 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.09731 | -6.15% | vendido; saída 31/12 10:00 |
+| Desbloqueio | H | 17/12 | 0.004253 | 0.003947 | +7.19% | com hedge +15.73%; recompra 24/12 |
+| Desbloqueio | ALT | 20/12 | 0.003889 | 0.003813 | +1.95% | com hedge +0.19%; recompra 27/12 |
+| Desbloqueio | ZRO | 14/12 | 0.6341 | 0.7008 | **-10.52%** | com hedge -6.94%; recompra 21/12 |
+| Desbloqueio | LISTA | 14/12 | 0.07903 | 0.09308 | **-17.78%** | com hedge -14.19%; recompra 21/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
