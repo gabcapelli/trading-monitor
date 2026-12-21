@@ -2532,3 +2532,30 @@ Tentativa única, log em `claude/estudo157.log`. 71 trades em 62 grupos (28 no s
 - Espera de 12 h ou mais também não ajuda (excesso +0.02%, descritivo).
 - Achado lateral: o KCS sobe +0.66% [+0.15, +1.17] sobre o BTC nas 24 h **depois** do início do stake. É uma entre mais de dez medidas descritivas, e o custo de 0.5% deixaria ~0.16%. Não vira regra nem deve ser testado nestes eventos.
 - **Para o 87:** o mecanismo não se repetiu na KuCoin, e o ganho de +1.23% do BNB fica fora do intervalo daqui. Não derruba o 87 (outra corretora, outro tamanho de prêmio), mas reforça a fragilidade já registrada. O papel segue decidindo. Próximo número livre: 158 (proposto, não rodado).
+
+## 158. PRÉ-REGISTRO (21/12/2026, antes de olhar qualquer preço): vender o token no aviso de competição da Bybit, recomprar no fim
+
+`monitor/replay_competicao_bybit.py` (regra congelada no docstring). Réplica em outra corretora da regra que está em papel desde 06/12 (descritivo do 108).
+- **Amostra:** 44 campanhas de 40 tokens (03/2024 a 06/2026), com perp na Binance há pelo menos 14 dias e sem competição ou airdrop da Binance do mesmo token a ±10 dias. Fora: 5 sem data de fim, 2 republicadas depois do fim, 3 com trade já aberto e 1 curso.
+- **Regra:** vendido da primeira abertura de 1h pelo menos 55 min depois do aviso até o fim da campanha. Custo de 0.18% e funding real.
+- **Passa se** (IC95 por token): líquido > 0, excesso sobre vender os 20 majors > 0 e excesso maior que o do placebo de −30 dias.
+- **Ressalva:** parte dos Token Splash já entrou nos estudos 92 e 93; a amostra não é toda nova.
+
+### Resultado do 158 (21/12/2026): NÃO PASSA (2 de 3 critérios)
+
+44 trades, 40 tokens, duração mediana de 13 dias, todos com perp. Log em `claude/estudo158.log`.
+
+| Medida | Média | IC95 | Critério |
+|---|---|---|---|
+| Líquido (custo e funding) | +10.06% | [+3.80, +16.87] | ok |
+| Excesso sobre vender 20 majors | +9.85% | [+4.27, +16.00] | ok |
+| Excesso menos placebo de −30 dias (n=33) | +5.39% | [−1.87, +13.62] | **falha** |
+
+- **Leitura:** vender esses tokens rendeu, mas não ficou provado que a causa é o aviso. Os mesmos tokens, vendidos 30 dias antes, já deram +4.62% de excesso [−1.00, +10.46]. O teste também não prova que o aviso não tem efeito: o intervalo é largo.
+- **Placebo com n=33:** em 10 trades o perp ainda não existia 30 dias antes e 1 placebo caía sobre outra campanha do token. O excesso é parecido com placebo (+10.0%) e sem (+9.4%), então a falta deles não explica o resultado.
+- **Descritivos:** mediana líquida +10.1%, 33/44 positivos; pior −45.4% (AIN), maior alta contra +62%. Excesso positivo nos três anos (+14.6%, +8.6%, +11.0%; o de 2026 com IC cruzando zero, n=6).
+- **Conferência:** bruto e funding de 9 trades (4 piores, 4 melhores e AVNT) iguais aos da API da Binance.
+- **Papel da competição (Binance):** o excesso aqui (+9.85%) é quase o mesmo do descritivo que originou o papel (+9.9%, n=78). Apoia manter o papel, sem mudar a regra. O critério do papel não compara com placebo, e este estudo mostra que ele pode passar só porque o token já vinha caindo.
+- **Sem papel para a Bybit:** foram só 6 campanhas válidas em 2026, a última em junho; 30 trades levariam anos.
+
+Não refazer com outra janela, outro placebo ou só Token Splash. Próximo número livre: 159.
