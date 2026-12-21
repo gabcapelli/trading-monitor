@@ -2638,3 +2638,29 @@ Tentativa única, log em `claude/estudo161.log`. Dado completo nas 5 moedas, mai
 - **Conferência:** 6 trades (3 piores e 3 melhores) iguais aos da API da Binance.
 
 Não refazer com outro percentil, prazo, a posição vendida ou só XRP/BTC. Próximo número livre: 162.
+
+## 162. PRÉ-REGISTRO (21/12/2026, antes de olhar qualquer preço): comprar o fan token antes do jogo da Champions League
+
+`monitor/replay_fan_tokens.py` (regra congelada no docstring).
+- **Mecanismo:** atenção com data marcada. O calendário é público semanas antes, e o fan token tem livro pequeno, em que pouca compra move o preço.
+- **Amostra:** jogos da Champions de 2020/21 a 11/2026 dos nove clubes com fan token no spot da Binance (PSG, JUV, BAR, ATM, CITY, ACM, ASR, LAZIO, PORTO). Datas conferidas em duas fontes, sem divergência. Preço desde a listagem de cada token.
+- **Regra:** compra no spot 72 h antes do apito e vende 1 h antes, sem apostar no placar. Custo de 0.30%, porque o livro é fino.
+- **Passa se** (IC95 por semana de jogo): líquido > 0, excesso sobre o BTC > 0 e excesso maior que o da mesma janela 7 dias antes, quando não há outro jogo da Champions por perto.
+- **Limite conhecido:** o volume é pequeno; se passar, o tamanho da operação também será.
+
+### Resultado do 162 (21/12/2026): NÃO PASSA (falha nos 3 critérios)
+
+Tentativa única, log em `claude/estudo162.log`. 412 jogos, 345 trades em 90 semanas; 67 fora porque o token ainda não estava listado há 14 dias ou não tinha candle.
+
+| Medida | Média | IC95 | Critério |
+|---|---|---|---|
+| Líquido | +0.00% | [−1.51, +1.57] | **falha** |
+| Excesso sobre o BTC | −0.43% | [−1.81, +1.02] | **falha** |
+| Excesso menos placebo de −7 dias (n=304) | +1.13% | [−0.65, +3.02] | **falha** |
+
+- **Leitura:** não há alta confiável antes do jogo. O fan token perde do BTC em semana comum (placebo −1.57% [−2.71, −0.37]) e só cai um pouco menos antes do jogo.
+- **A fama vem de 2021:** os três maiores ganhos são PSG x Barcelona (+99%), Milan x Liverpool (+81%) e PSG x Bayern (+66%), todos de 2021. Sem eles, a média é −0.72%. Mediana de −0.79%, 149/345 positivos.
+- **Depois do jogo (descritivo):** de 1 h antes até 48 h depois do apito, −2.33% contra o BTC [−3.29, −1.43]. Parte é a queda normal do token (cerca de −1.1% nesse prazo, pela conta do placebo). Não dá para operar: dos nove clubes, só ASR tem perp na Binance, desde 05/2025.
+- **Conferência:** 6 trades (3 piores e 3 melhores) iguais aos da API da Binance.
+
+Família fan tokens encerrada. Não refazer com outro prazo, outro torneio ou só PSG/mata-mata. Próximo número livre: 163.

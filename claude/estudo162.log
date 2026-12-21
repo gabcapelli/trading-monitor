@@ -1,0 +1,32 @@
+trades 345 | fora {'token novo ou sem candle': 67}
+  DECIDE liquido                         n= 345 semanas= 90 media   +0.00% IC95 [  -1.51,   +1.57]
+  DECIDE excesso sobre BTC               n= 345 semanas= 90 media   -0.43% IC95 [  -1.81,   +1.02]
+  DECIDE excesso - placebo               n= 304 semanas= 86 media   +1.13% IC95 [  -0.65,   +3.02]
+  excesso do placebo (desc.)             n= 304 semanas= 86 media   -1.57% IC95 [  -2.71,   -0.37]
+  excesso de -1h a +48h do jogo (desc.)  n= 345 semanas= 90 media   -2.33% IC95 [  -3.29,   -1.43]
+  temporada 2020/21: excesso             n=  10 semanas=  8 media  +17.44% IC95 [  -2.76,  +40.12]
+  temporada 2021/22: excesso             n=  46 semanas= 14 media   -0.21% IC95 [  -3.75,   +3.62]
+  temporada 2022/23: excesso             n=  59 semanas= 15 media   -2.86% IC95 [  -6.06,   -0.04]
+  temporada 2023/24: excesso             n=  64 semanas= 14 media   -0.87% IC95 [  -4.03,   +2.45]
+  temporada 2024/25: excesso             n=  71 semanas= 17 media   -1.21% IC95 [  -3.49,   +1.66]
+  temporada 2025/26: excesso             n=  65 semanas= 17 media   -0.33% IC95 [  -1.60,   +1.09]
+  temporada 2026/27: excesso             n=  30 semanas=  5 media   +0.64% IC95 [  -2.39,   +4.47]
+  ACM: excesso                           n=  34 semanas= 34 media   -0.75% IC95 [  -4.36,   +4.75]
+  ASR: excesso                           n=   5 semanas=  5 media   +0.84% IC95 [  -2.47,   +6.13]
+  ATM: excesso                           n=  59 semanas= 59 media   -0.10% IC95 [  -1.76,   +1.68]
+  BAR: excesso                           n=  53 semanas= 53 media   -0.89% IC95 [  -2.26,   +0.56]
+  CITY: excesso                          n=  55 semanas= 55 media   -1.58% IC95 [  -3.27,   +0.19]
+  JUV: excesso                           n=  36 semanas= 36 media   -3.45% IC95 [  -5.47,   -1.72]
+  LAZIO: excesso                         n=   8 semanas=  8 media   -2.98% IC95 [  -6.28,   -0.12]
+  PORTO: excesso                         n=  22 semanas= 22 media   +0.01% IC95 [  -4.11,   +4.54]
+  PSG: excesso                           n=  73 semanas= 73 media   +2.20% IC95 [  -0.89,   +6.25]
+  mata-mata: excesso                     n= 111 semanas= 51 media   +1.44% IC95 [  -1.09,   +4.57]
+  mediana liq -0.79% | positivos 149/345 | pior -23.1 | melhor +99.0
+    2021-12-08 17:45 JUV x Malm? ret -22.78 exc -25.58
+    2021-02-23 20:00 ATM x Chelsea ret -21.87 exc -4.14
+    2022-10-12 19:00 PORTO x Leverkusen ret -19.81 exc -17.61
+    2021-03-10 20:00 PSG x Barcelona ret +99.26 exc +86.66
+    2021-09-15 19:00 ACM x Liverpool ret +81.36 exc +76.81
+    2021-04-13 19:00 PSG x Bayern ret +66.37 exc +60.86
+criterios: [False, False, False] 
+DECISAO: NAO PASSA
