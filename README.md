@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 20/12 20:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 20/12 21:07 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -10,7 +10,7 @@ _Nada pendente._
 
 | Estratégia | Abertos | Fechados | Média |
 |---|---|---|---|
-| [Desbloqueio](claude/unlock-paper.md) | 4 | 55/150 | +0.77% |
+| [Desbloqueio](claude/unlock-paper.md) | 3 | 57/150 | +0.30% |
 | [Perpétuo novo](claude/novos-paper.md) | 0 | 1/100 | +64.20% |
 | [Rompimento 48h](claude/continuacao-paper.md) · encerrado em 30/10/2026 | — | 33 | -9.12% |
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 2/24 | +6.19% |
@@ -28,29 +28,29 @@ _Nada pendente._
 
 <sub>Desde o fechamento das 21h (Brasília).</sub>
 
-- Desbloqueio: vendeu ALT a 0.003889 (desbloqueio 27/12)
-- Desbloqueio: recomprou KAITO: puro -1.33%, com hedge +5.13%
+- Desbloqueio: recomprou LISTA: puro -23.29%, com hedge -20.28%
+- Desbloqueio: vendeu RESOLV a 0.01142 (desbloqueio 28/12)
+- Desbloqueio: recomprou ZRO: puro -8.40%, com hedge -5.39%
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | BILL | 08/12 08:06 | 0.003911 | 0.003458 | **+11.58%** | vendido; saída 22/12 10:00 |
-| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003412 | +7.06% | vendido; saída 30/12 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.09714 | -5.97% | vendido; saída 31/12 10:00 |
-| Desbloqueio | H | 17/12 | 0.004253 | 0.003952 | +7.08% | com hedge +14.71%; recompra 24/12 |
-| Desbloqueio | ALT | 20/12 | 0.003889 | 0.00377 | +3.06% | com hedge +0.50%; recompra 27/12 |
-| Desbloqueio | ZRO | 14/12 | 0.6341 | 0.6829 | -7.70% | com hedge -4.96%; recompra 21/12 |
-| Desbloqueio | LISTA | 14/12 | 0.07903 | 0.09759 | **-23.48%** | com hedge -20.75%; recompra 21/12 |
+| Competição | BILL | 08/12 08:06 | 0.003911 | 0.003489 | **+10.79%** | vendido; saída 22/12 10:00 |
+| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003451 | +5.99% | vendido; saída 30/12 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.09748 | -6.34% | vendido; saída 31/12 10:00 |
+| Desbloqueio | H | 17/12 | 0.004253 | 0.003983 | +6.35% | com hedge +14.41%; recompra 24/12 |
+| Desbloqueio | RESOLV | 21/12 | 0.01142 | 0.01083 | +5.17% | com hedge +5.05%; recompra 28/12 |
+| Desbloqueio | ALT | 20/12 | 0.003889 | 0.003786 | +2.65% | com hedge +0.48%; recompra 27/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
 ## Próximos eventos
 
-- 21/12 · Desbloqueio: recompra de LISTA, ZRO
-- 21/12 · Desbloqueio: venda prevista de RESOLV
 - 22/12 · Competição: saída de BILL (22/12 10:00)
+- 23/12 · Desbloqueio: venda prevista de ZORA
 - 24/12 · Desbloqueio: recompra de H
+- 27/12 · Desbloqueio: recompra de ALT
 
 ## Outros
 

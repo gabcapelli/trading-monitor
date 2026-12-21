@@ -7,11 +7,11 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-20 (calendário de 2026-12-20)._
+_Atualizado em 2026-12-21 (calendário de 2026-12-21)._
 
-**Trades fechados:** 55 de 150 (37%)
+**Trades fechados:** 57 de 150 (38%)
 
-**Média por trade:** puro +5.45% · com hedge +0.77% · hedge positivo em 31/55 (56%)
+**Média por trade:** puro +4.71% · com hedge +0.30% · hedge positivo em 31/57 (54%)
 
 _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.1%._
 
@@ -19,16 +19,14 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 
 | Token | Desbloqueio | % da oferta | Venda em (abertura) | Preço de entrada |
 |---|---|---|---|---|
-| LISTA | 2026-12-21 | 4.9% | 2026-12-14 | 0.07903 |
-| ZRO | 2026-12-21 | 3.4% | 2026-12-14 | 0.6341 |
 | H | 2026-12-24 | 6.4% | 2026-12-17 | 0.004253 |
 | ALT | 2026-12-27 | 3.1% | 2026-12-20 | 0.003889 |
+| RESOLV | 2026-12-28 | 3.2% | 2026-12-21 | 0.01142 |
 
 ## Próximas entradas (calendário atual)
 
 | Token | Desbloqueio | % da oferta | % insiders | Entrada prevista |
 |---|---|---|---|---|
-| RESOLV | 2026-12-28 | 3.2% | 100% | 2026-12-21 |
 | ZORA | 2026-12-30 | 2.8% | 75% | 2026-12-23 |
 | GUN | 2026-12-31 | 5.8% | 77% | 2026-12-24 |
 | EIGEN | 2027-01-01 | 3.8% | 100% | 2026-12-25 |
@@ -45,6 +43,8 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | ZK | 2027-01-17 | 2.3% | 100% | 2027-01-10 |
 | ONDO | 2027-01-18 | 35.1% | 54% | 2027-01-11 |
 | UXLINK | 2027-01-18 | 1.1% | 100% | 2027-01-11 |
+| KAITO | 2027-01-20 | 3.3% | 53% | 2027-01-13 |
+| ZRO | 2027-01-20 | 3.3% | 100% | 2027-01-13 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 
@@ -52,6 +52,8 @@ _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só 
 
 | Token | Desbloqueio | % da oferta | Retorno do token | Cesta | Puro | Com hedge | Obs. |
 |---|---|---|---|---|---|---|---|
+| ZRO | 2026-12-21 | 3.4% | +8.42% | +3.27% | -8.40% | -5.39% |  |
+| LISTA | 2026-12-21 | 4.9% | +23.28% | +3.27% | -23.29% | -20.28% |  |
 | KAITO | 2026-12-20 | 3.4% | +1.35% | +6.70% | -1.33% | +5.13% |  |
 | ZK | 2026-12-18 | 2.3% | +1.61% | +0.77% | -1.70% | -1.13% |  |
 | ARB | 2026-12-16 | 1.3% | -7.11% | -4.99% | +6.77% | +1.61% |  |
