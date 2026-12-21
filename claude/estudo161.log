@@ -1,0 +1,28 @@
+DESENVOLVIMENTO (retorno do token, sem custo)
+  ALTA                                 n=  52 meses=21 media   +3.51% IC95 [  -0.93,   +7.57]
+  QUEDA                                n=  56 meses=22 media   +1.45% IC95 [  -1.72,   +4.43]
+sentido escolhido: {'ALTA': 'comprar', 'QUEDA': 'comprar'} | sem preco: 0
+TESTE
+  DECIDE liquido                       n= 166 meses=34 media   +1.76% IC95 [  -0.91,   +5.17]
+  DECIDE bruto - controle              n= 166 meses=34 media   +1.25% IC95 [  -1.23,   +4.45]
+  ALTA: liq (desc.)                    n=  84 meses=32 media   +1.80% IC95 [  -1.91,   +7.17]
+  ALTA: bruto - controle (desc.)       n=  84 meses=32 media   +1.67% IC95 [  -2.32,   +7.36]
+  QUEDA: liq (desc.)                   n=  82 meses=29 media   +1.71% IC95 [  -0.80,   +4.41]
+  QUEDA: bruto - controle (desc.)      n=  82 meses=29 media   +0.83% IC95 [  -1.55,   +3.33]
+  BTC: liq (desc.)                     n=  31 meses=22 media   +2.12% IC95 [  -0.44,   +4.90]
+  ETH: liq (desc.)                     n=  41 meses=22 media   +0.48% IC95 [  -2.34,   +3.53]
+  XRP: liq (desc.)                     n=  32 meses=18 media   +6.68% IC95 [  -0.84,  +18.36]
+  SOL: liq (desc.)                     n=  33 meses=20 media   -1.11% IC95 [  -3.86,   +1.48]
+  LTC: liq (desc.)                     n=  29 meses=20 media   +1.01% IC95 [  -2.95,   +4.93]
+  2024: liq (desc.)                    n=  68 meses=12 media   +5.22% IC95 [  +0.41,  +12.04]
+  2025: liq (desc.)                    n=  48 meses=11 media   -0.23% IC95 [  -3.31,   +3.46]
+  2026: liq (desc.)                    n=  50 meses=11 media   -1.05% IC95 [  -3.63,   +1.39]
+  mediana +0.33% | positivos 86/166 | pior -25.5 | melhor +89.5
+    2025-03-03 LTC QUEDA x -0.44 ret -25.39 liq -25.54
+    2024-04-09 SOL ALTA x +1.00 ret -23.22 liq -23.74
+    2026-01-27 ETH ALTA x +0.12 ret -19.72 liq -19.86
+    2024-11-11 XRP ALTA x +0.16 ret +90.14 liq +89.52
+    2024-11-25 XRP ALTA x +0.36 ret +74.42 liq +73.90
+    2024-12-01 LTC ALTA x +0.24 ret +31.72 liq +30.75
+criterios: [False, False] 
+DECISAO: NAO PASSA

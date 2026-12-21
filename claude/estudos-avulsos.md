@@ -2622,3 +2622,19 @@ Não refazer com outro limiar, outra moeda, outra hora ou ordem limitada. Próxi
 - **Sinal:** variação da posição em 7 dias acima do percentil 95 (ALTA) ou abaixo do 5 (QUEDA) dos 180 dias anteriores, com o dado das 00:00 UTC.
 - **Trade:** perp da Binance, entrada às 02:00 UTC, saída 7 dias depois, um por vez por moeda, sem stop. Custo de 0.18% e funding real.
 - **Passa se** (teste, dois braços juntos, IC95 por mês): líquido > 0 e bruto maior que o de 10 dias sem sinal da mesma moeda com queda ou alta anterior parecida. Esse controle existe porque a posição cresce quando o preço cai. Menos de 60 trades: sem amostra.
+
+### Resultado do 161 (21/12/2026): NÃO PASSA (falha nos 2 critérios)
+
+Tentativa única, log em `claude/estudo161.log`. Dado completo nas 5 moedas, maior buraco de 8 h. No teste, 166 trades em 34 meses.
+
+| Medida (teste, 2024–26) | Média | IC95 | Critério |
+|---|---|---|---|
+| Líquido | +1.76% | [−0.91, +5.17] | **falha** |
+| Bruto menos controle de mesmo movimento anterior | +1.25% | [−1.23, +4.45] | **falha** |
+
+- **O sinal não separa direção:** o desenvolvimento mandou comprar tanto quando as baleias aumentam (+3.51%) quanto quando diminuem (+1.45%), os dois com IC cruzando zero. Comprar nos dois casos é ficar exposto à alta do mercado.
+- **Dois trades fazem mais da metade do ganho:** XRP em 11 e 25/11/2024 (+89.5% e +73.9%), no rali pós-eleição. Sem eles, a média cai para +0.78%.
+- **Piora no tempo:** 2024 +5.22%, 2025 −0.23%, 2026 −1.05%. Mediana de +0.33%.
+- **Conferência:** 6 trades (3 piores e 3 melhores) iguais aos da API da Binance.
+
+Não refazer com outro percentil, prazo, a posição vendida ou só XRP/BTC. Próximo número livre: 162.
