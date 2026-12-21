@@ -2559,3 +2559,30 @@ Tentativa única, log em `claude/estudo157.log`. 71 trades em 62 grupos (28 no s
 - **Sem papel para a Bybit:** foram só 6 campanhas válidas em 2026, a última em junho; 30 trades levariam anos.
 
 Não refazer com outra janela, outro placebo ou só Token Splash. Próximo número livre: 159.
+
+## 159. PRÉ-REGISTRO (21/12/2026, antes de olhar qualquer preço): vender o perpétuo que completou 30 dias, com stop
+
+`monitor/replay_perp_30_60.py` (regra congelada no docstring).
+- **De onde veio:** nos estudos 113, 145, 156 e 158 o placebo vendido deu excesso positivo sem aviso nenhum. O estudo 26 vendeu nos primeiros 30 dias e perdeu para os squeezes; a janela seguinte nunca foi olhada nesta população.
+- **Amostra:** 654 perpétuos cripto estreados de 03/2020 a 09/2026, inclusive os deslistados (população do repo `binance-listings`).
+- **Regra:** vendido da abertura de D+32 à de D+62, stop de +50% (o mesmo do papel do 26), custo de 0.18% e funding real.
+- **Passa se** (IC95 por trimestre de entrada): líquido > 0, excesso sobre vender BTC > 0, e as duas médias positivas em 2025–26. O BTC substitui os 20 majors porque a lista de majors foi escolhida hoje e favoreceria o vendido em 2020–22.
+- **Ressalva:** os placebos que deram a ideia usaram parte dos mesmos tokens em outras datas. Se passar, vai para papel.
+
+### Resultado do 159 (21/12/2026): NÃO PASSA
+
+Tentativa única, log em `claude/estudo159.log`. 652 trades em 27 trimestres, 171 stops.
+
+| Medida | Média | IC95 | Critério |
+|---|---|---|---|
+| Líquido (com stop, custo e funding) | +0.84% | [−3.07, +4.84] | **falha** |
+| Excesso sobre vender BTC | +4.85% | [+0.46, +9.73] | ok |
+| 2025–26 (n=311) | líquido +3.31%, excesso +3.84% | | ok |
+
+- **Leitura:** o perp com 30 a 60 dias de vida cai contra o BTC, e isso explica por que os placebos vendidos dos estudos 113, 145, 156 e 158 davam excesso positivo. Mas a vantagem é relativa: quem só vende fica exposto ao mercado, e o ganho não se distingue de zero.
+- **O excesso é bruto:** não desconta custo nem funding. Só viraria trade comprando BTC junto, formato long-short que não interessa ao Gabriel.
+- **Stop:** corta a cauda (sem ele, MYX daria −1773% e CHZ −834%), mas 26% dos trades param nele. Sem stop, o líquido é −2.63% [−16.26, +7.91].
+- **Não é só idade (descritivo):** a mesma venda com o token de 1 ano dá excesso de +2.89% [−0.77, +7.23].
+- **Mediana +7.1%, 381/652 positivos:** o trade típico ganha e a cauda consome, como nos estudos 26, 89 e 112.
+
+**Consequência de método:** em estudo de venda de alt, excesso positivo sozinho não prova evento; o placebo é obrigatório. Não refazer com outra janela, outro stop ou filtro de tendência sobre esta população. Próximo número livre: 160.
