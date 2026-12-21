@@ -2664,3 +2664,30 @@ Tentativa única, log em `claude/estudo162.log`. 412 jogos, 345 trades em 90 sem
 - **Conferência:** 6 trades (3 piores e 3 melhores) iguais aos da API da Binance.
 
 Família fan tokens encerrada. Não refazer com outro prazo, outro torneio ou só PSG/mata-mata. Próximo número livre: 163.
+
+## 163. PRÉ-REGISTRO (21/12/2026, antes de olhar qualquer retorno depois do sinal): rotação de narrativa, comprar os atrasados do setor que disparou
+
+`monitor/replay_rotacao_setor.py` (regra congelada no docstring).
+- **Mecanismo:** a compra começa nos líderes de uma narrativa e depois procura "o próximo" do mesmo setor. O 33 só testou o BTC puxando as alts.
+- **Amostra:** 542 perps cripto com setor na Binance, 01/2021 a 09/2026; 160 eventos em 105 semanas.
+- **Sinal:** setor com 8 tokens ou mais sobe em média 3 pontos ou mais acima do resto no dia, com pelo menos 2 tokens em +20%.
+- **Trade:** compra a cesta dos tokens do setor abaixo da mediana dele na abertura do dia seguinte e vende 3 dias depois. Custo de 0.18%; funding real só entra se passar sem ele.
+- **Passa se** (IC95 por semana): líquido > 0; ganho sobre 10 tokens de outros setores que andaram parecido no dia do sinal > 0.18%; e as duas médias positivas em 2024–26.
+- **Viés conhecido:** o setor é o rótulo de hoje e perps retirados há muito tempo não têm rótulo. O líquido absoluto sai otimista; a comparação sofre menos.
+
+### Resultado do 163 (21/12/2026): NÃO PASSA (falha em 2 dos 3 critérios)
+
+Tentativa única, log em `claude/estudo163.log`. 160 trades em 105 semanas, cesta média de 16 tokens.
+
+| Medida | Média | IC95 | Critério |
+|---|---|---|---|
+| Líquido (sem funding) | +0.31% | [−1.70, +2.25] | **falha** |
+| Atrasados menos parecidos de outros setores | +0.34% | [−0.41, +1.18] | **falha** |
+| 2024–26 (n=103) | líquido +0.19%, diferença +0.15% | | ok |
+
+- **Leitura:** o dinheiro não passa de forma confiável dos líderes para os atrasados. Eles andam nos 3 dias seguintes quase o mesmo que tokens de fora do setor.
+- **Instável no tempo:** líquido de +4.42% em 2024 e −2.74% em 2025. Mediana de −0.12%, 78/160 positivos, pior −35.1%.
+- **Descritivo:** comprar os líderes daria +1.90% bruto, com intervalo de −2.06 a +6.15; não é sinal.
+- O funding não foi baixado, porque a regra já falha sem ele.
+
+Não refazer com outro prazo, limiar, um setor só ou comprando os líderes (esse é o momentum dos estudos 45, 46 e 79). Próximo número livre: 164.

@@ -1,0 +1,23 @@
+  DECIDE liquido (sem funding)             n= 160 semanas=105 media   +0.31% IC95 [  -1.70,   +2.25]
+  DECIDE atrasados - parecidos de fora     n= 160 semanas=105 media   +0.34% IC95 [  -0.41,   +1.18]
+  lideres comprados, bruto (desc.)         n= 160 semanas=105 media   +1.90% IC95 [  -2.06,   +6.15]
+  atrasados 1 dia, bruto (desc.)           n= 160 semanas=105 media   +0.49% IC95 [  -0.47,   +1.46]
+    AI        n= 24 liq  +1.48 dif  +0.14
+    DeFi      n= 19 liq  +0.35 dif  -0.95
+    Gaming    n= 24 liq  +1.21 dif  +0.01
+    Infra     n=  8 liq  -9.50 dif  -0.94
+    Layer-1   n= 16 liq  +3.79 dif  +1.17
+    Layer-2   n=  5 liq  +3.19 dif  +2.92
+    Meme      n= 44 liq  -0.43 dif  +0.34
+    Payment   n=  1 liq  +5.51 dif  +2.41
+    PoW       n= 18 liq  -0.76 dif  +1.57
+    Storage   n=  1 liq  +5.20 dif  -1.84
+    2021      n= 42 liq  +0.53 dif  +0.51
+    2022      n=  8 liq  -0.81 dif  +0.40
+    2023      n=  7 liq  +2.10 dif  +2.08
+    2024      n= 32 liq  +4.42 dif  +0.73
+    2025      n= 52 liq  -2.74 dif  -0.69
+    2026      n= 19 liq  +1.07 dif  +1.46
+  2024-26: n=103 liq +0.19 dif +0.15 | mediana liq -0.12 | positivos 78/160 | pior -35.1 | melhor +34.8 | cesta media 16 tokens
+criterios: [False, False, True] 
+DECISAO: NAO PASSA
