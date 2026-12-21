@@ -2,9 +2,9 @@
   "posicoes_abertas": [],
   "pares": {
     "BTC-USDT-SWAP": {
-      "status": "zona_expirada_setup_B",
+      "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1797865200000,
+      "last_1h_ts": 1797868800000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -25,12 +25,12 @@
         "level": 1508.7,
         "zone_low": 1504.0530357142857,
         "zone_high": 1513.3469642857144,
-        "candles_since_creation": 6,
+        "candles_since_creation": 7,
         "touches": 0,
         "created_at": 1797843600000,
         "last_touch_ts": 1797843600000
       },
-      "last_1h_ts": 1797865200000,
+      "last_1h_ts": 1797868800000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -51,12 +51,12 @@
         "level": 58.53,
         "zone_low": 58.35839285714286,
         "zone_high": 58.70160714285714,
-        "candles_since_creation": 6,
+        "candles_since_creation": 7,
         "touches": 0,
         "created_at": 1797843600000,
         "last_touch_ts": 1797843600000
       },
-      "last_1h_ts": 1797865200000,
+      "last_1h_ts": 1797868800000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -70,24 +70,14 @@
       }
     },
     "XRP-USDT-SWAP": {
-      "status": "zona_mapeada_setup_B",
-      "zone": {
-        "setup": "B",
-        "direction": "compra",
-        "level": 0.7477,
-        "zone_low": 0.746325,
-        "zone_high": 0.749075,
-        "candles_since_creation": 0,
-        "touches": 1,
-        "created_at": 1797861600000,
-        "last_touch_ts": 1797865200000
-      },
-      "last_1h_ts": 1797865200000,
+      "status": "descartado_rr_baixo_setup_B",
+      "zone": null,
+      "last_1h_ts": 1797868800000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "compra": {
-          "level": 0.7597,
-          "until_ts": 1797876000000
+          "level": 0.7477,
+          "until_ts": 1797897600000
         },
         "venda": {
           "level": 0.7618,
@@ -96,9 +86,19 @@
       }
     },
     "DOGE-USDT-SWAP": {
-      "status": "zona_expirada_setup_B",
-      "zone": null,
-      "last_1h_ts": 1797865200000,
+      "status": "zona_mapeada_setup_B",
+      "zone": {
+        "setup": "B",
+        "direction": "compra",
+        "level": 0.04769,
+        "zone_low": 0.047595000000000005,
+        "zone_high": 0.047785,
+        "candles_since_creation": 0,
+        "touches": 0,
+        "created_at": 1797868800000,
+        "last_touch_ts": 1797868800000
+      },
+      "last_1h_ts": 1797868800000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -112,19 +112,9 @@
       }
     },
     "ARB-USDT-SWAP": {
-      "status": "zona_mapeada_setup_B",
-      "zone": {
-        "setup": "B",
-        "direction": "compra",
-        "level": 0.10323,
-        "zone_low": 0.10294482142857143,
-        "zone_high": 0.10351517857142857,
-        "candles_since_creation": 0,
-        "touches": 0,
-        "created_at": 1797865200000,
-        "last_touch_ts": 1797865200000
-      },
-      "last_1h_ts": 1797865200000,
+      "status": "confirmado_calibracao_setup_B",
+      "zone": null,
+      "last_1h_ts": 1797868800000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -132,15 +122,15 @@
           "until_ts": 1797566400000
         },
         "compra": {
-          "level": 0.11534,
-          "until_ts": 1797804000000
+          "level": 0.10323,
+          "until_ts": 1797897600000
         }
       }
     },
     "WLD-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1797865200000,
+      "last_1h_ts": 1797868800000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "compra": {
@@ -156,7 +146,7 @@
     "SUI-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1797865200000,
+      "last_1h_ts": 1797868800000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -172,7 +162,7 @@
     "UNI-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1797865200000,
+      "last_1h_ts": 1797868800000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -186,9 +176,19 @@
       }
     },
     "LINK-USDT-SWAP": {
-      "status": "descartado_rr_baixo_setup_B",
-      "zone": null,
-      "last_1h_ts": 1797865200000,
+      "status": "zona_mapeada_setup_B",
+      "zone": {
+        "setup": "B",
+        "direction": "venda",
+        "level": 7.671,
+        "zone_low": 7.654839285714286,
+        "zone_high": 7.687160714285715,
+        "candles_since_creation": 0,
+        "touches": 0,
+        "created_at": 1797868800000,
+        "last_touch_ts": 1797868800000
+      },
+      "last_1h_ts": 1797868800000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -203,6 +203,6 @@
     }
   },
   "contadores": {
-    "descartes_rr_baixo_total": 937
+    "descartes_rr_baixo_total": 938
   }
 }
