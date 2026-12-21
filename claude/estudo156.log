@@ -1,0 +1,42 @@
+
+== CORTE vendido | 513 trades em 73 avisos | {'ok': 513, 'sem perp/volume na entrada': 34} | duracao mediana 3.9 d
+  liquido                                  n= 513 anuncios= 73 media    +0.24% IC95 [   -1.93,    +2.24]
+  excesso sobre majors                     n= 513 anuncios= 73 media    +0.65% IC95 [   -0.51,    +1.68]
+  excesso - placebo (pareado)              n= 443 anuncios= 72 media    -0.08% IC95 [   -1.74,    +1.54]
+  bruto (desc.)                            n= 513 anuncios= 73 media    +0.46% IC95 [   -1.73,    +2.48]
+  funding (desc.)                          n= 513 anuncios= 73 media    -0.04% IC95 [   -0.11,    +0.02]
+  liq custo 0.5% (desc.)                   n= 513 anuncios= 73 media    -0.08% IC95 [   -2.25,    +1.92]
+  excesso 24h (desc.)                      n= 513 anuncios= 73 media    +0.22% IC95 [   -0.31,    +0.74]
+  excesso do placebo (desc.)               n= 443 anuncios= 72 media    +0.73% IC95 [   -0.42,    +1.74]
+  reacao ate a entrada (desc.)             n= 513 anuncios= 73 media    -0.24% IC95 [   -0.49,    +0.00]
+  mediana liq +0.81% | positivos 288/513 | pior -171.4% | melhor +54.7% | maior alta contra +318.0%
+  2024 liq                                 (insuficiente)
+  2024 excesso                             (insuficiente)
+  2025 liq                                 n= 296 anuncios= 41 media    -0.42% IC95 [   -2.93,    +2.20]
+  2025 excesso                             n= 296 anuncios= 41 media    +0.74% IC95 [   -0.28,    +1.78]
+  2026 liq                                 n= 212 anuncios= 31 media    +0.93% IC95 [   -2.50,    +4.34]
+  2026 excesso                             n= 212 anuncios= 31 media    +0.41% IC95 [   -2.22,    +2.52]
+  corte >= metade liq                      n= 131 anuncios= 32 media    +0.35% IC95 [   -3.86,    +4.43]
+  corte >= metade excesso                  n= 131 anuncios= 32 media    +1.43% IC95 [   -2.96,    +4.22]
+
+== AUMENTO vendido | 168 trades em 43 avisos | {'ok': 168, 'sem perp/volume na entrada': 19} | duracao mediana 1.1 d
+  liquido                                  n= 168 anuncios= 43 media    +1.22% IC95 [   -0.96,    +3.11]
+  excesso sobre majors                     n= 168 anuncios= 43 media    +0.22% IC95 [   -1.27,    +1.44]
+  excesso - placebo (pareado)              n= 140 anuncios= 42 media    -0.31% IC95 [   -2.38,    +1.54]
+  bruto (desc.)                            n= 168 anuncios= 43 media    +1.43% IC95 [   -0.77,    +3.34]
+  funding (desc.)                          n= 168 anuncios= 43 media    -0.03% IC95 [   -0.09,    +0.02]
+  liq custo 0.5% (desc.)                   n= 168 anuncios= 43 media    +0.90% IC95 [   -1.28,    +2.79]
+  excesso 24h (desc.)                      n= 132 anuncios= 37 media    +0.53% IC95 [   -0.48,    +1.42]
+  excesso do placebo (desc.)               n= 140 anuncios= 42 media    +0.62% IC95 [   -0.65,    +1.84]
+  reacao ate a entrada (desc.)             n= 168 anuncios= 43 media    +0.16% IC95 [   -0.24,    +0.58]
+  mediana liq +2.23% | positivos 111/168 | pior -58.6% | melhor +40.0% | maior alta contra +71.0%
+  2024 liq                                 n=  45 anuncios=  7 media    +0.12% IC95 [   -4.04,    +3.48]
+  2024 excesso                             n=  45 anuncios=  7 media    -0.48% IC95 [   -4.04,    +1.74]
+  2025 liq                                 n=  81 anuncios= 19 media    +2.60% IC95 [   -0.47,    +5.36]
+  2025 excesso                             n=  81 anuncios= 19 media    +1.41% IC95 [   -0.58,    +3.14]
+  2026 liq                                 n=  42 anuncios= 17 media    -0.25% IC95 [   -5.02,    +3.63]
+  2026 excesso                             n=  42 anuncios= 17 media    -1.33% IC95 [   -3.85,    +0.63]
+
+trades > 24h com funding zero (dado faltando?): 0 []
+criterios 1-4: [False, False, False, True] 
+DECISAO: NAO PASSA

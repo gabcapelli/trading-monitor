@@ -2490,3 +2490,27 @@ Nenhuma regra usa volume (o volume nesses pools é em boa parte falso).
 - B (sobrevivente em 6 h): n=131 (abaixo de 300, SEM AMOSTRA de qualquer forma), líquido −7,2% [−47, +49], mediana −86%; descritivo de 4 h com mediana +0,5%.
 - C (embalo ≥2× em 1 h): n=218, líquido −73,8% IC [−84, −62], mediana −99,5%.
 Comprar memecoin graduada perde em qualquer momento testado; o retorno positivo depende de poucos bilhetes. Território pump.fun encerrado, sem variante.
+
+## 156. PRÉ-REGISTRO (21/12/2026, antes de baixar qualquer preço): a Binance corta o percentual de garantia da moeda, vender o perpétuo
+
+`monitor/replay_garantia.py` (regra congelada no docstring). Avisos "Collateral Ratio" do Portfolio Margin, 05/2024 a 12/2026.
+- **Mecanismo:** quem usa a moeda como margem perde poder de garantia numa data marcada e precisa vender, reduzir posição ou depositar outra garantia.
+- **Amostra:** 547 cortes em 73 avisos; 187 aumentos em 47 avisos (controle).
+- **Regra:** vendido da primeira abertura de 1h pelo menos 55 min depois do aviso até a hora da vigência (mediana de ~3 dias), sem stop, custo de 0.18% e funding real.
+- **Passa se** (IC95 por bootstrap de avisos): líquido > 0; excesso sobre vender os 20 majors > 0; excesso maior que o do placebo de −30 dias (pareado, só moedas sem outro corte nos 40 dias anteriores); e os aumentos vendidos sem excesso significativo.
+- **Correções do leitor antes de ver preço:** avisos de 2025 têm duas vigências (a primeira versão usava só a primeira) e, em alguns, a tabela de cortes vem depois da tabela do PM Pro (a primeira versão parava antes).
+
+### Resultado (21/12/2026) — NÃO PASSA
+
+Tentativa única, log em `claude/estudo156.log`. 513 trades em 73 avisos (34 cortes sem perpétuo negociando na entrada).
+
+| Medida (vendido) | Cortes | Aumentos (controle) |
+|---|---|---|
+| Líquido | +0.24% [−1.93, +2.24] | +1.22% [−0.96, +3.11] |
+| Excesso sobre os majors | +0.65% [−0.51, +1.68] | +0.22% [−1.27, +1.44] |
+| Excesso menos placebo | −0.08% [−1.74, +1.54] | −0.31% [−2.38, +1.54] |
+
+- O placebo de −30 dias dá +0.73% de excesso, o mesmo que o corte: é a deriva das alts contra os majors, não o aviso.
+- Cortes que tiram metade ou mais da garantia também não se destacam (excesso +1.43% [−2.96, +4.22], descritivo).
+- Pior trade: HFT, −171% (squeeze real, 04 a 07/08/2026). Sem ele, o excesso iria a +1.00% [+0.16, +1.89], mas o líquido (+0.57%) e a diferença para o placebo (+0.31%) seguem cruzando zero. Conta feita depois de ver o dado; não muda a decisão.
+- A réplica na Bybit (63 moedas, 34 datas) não será rodada: só valeria se este passasse. **Família "garantia e margem" encerrada (110, 114, 156).** Próximo número livre: 157.
