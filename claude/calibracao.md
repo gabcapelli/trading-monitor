@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-21 15:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-21 16:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -26,9 +26,9 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| LINK/USDT | B | venda | sim | proximo | 2.82 | 2.82 | aberto | — | — | — | 2026-12-21 15:06 |
+| LINK/USDT | B | venda | sim | proximo | 2.82 | 2.82 | aberto | 0.889 | 0.052 | — | 2026-12-21 15:06 |
 | XRP/USDT | B | compra | nao | proximo | 2.42 | 0.76 | aberto | 0.898 | 0.068 | — | 2026-12-21 14:06 |
-| ARB/USDT | B | compra | sim | proximo | 9.14 | 4.44 | aberto | 0.423 | 0.564 | — | 2026-12-21 14:06 |
+| ARB/USDT | B | compra | sim | proximo | 9.14 | 4.44 | aberto | 0.931 | 0.564 | — | 2026-12-21 14:06 |
 | LINK/USDT | B | venda | nao | proximo | 0.87 | 0.87 | +0.87 | 0.196 | 1.399 | 1 | 2026-12-21 13:06 |
 | LINK/USDT | B | venda | nao | proximo | 0.70 | 0.70 | +0.70 | 0.648 | 1.364 | 2 | 2026-12-21 10:06 |
 | DOGE/USDT | B | compra | nao | proximo | 2.14 | 0.22 | -1.00 | 1.301 | 0.136 | 3 | 2026-12-21 09:06 |
