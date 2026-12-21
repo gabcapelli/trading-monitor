@@ -2691,3 +2691,18 @@ Tentativa única, log em `claude/estudo163.log`. 160 trades em 105 semanas, cest
 - O funding não foi baixado, porque a regra já falha sem ele.
 
 Não refazer com outro prazo, limiar, um setor só ou comprando os líderes (esse é o momentum dos estudos 45, 46 e 79). Próximo número livre: 164.
+
+## Conferência do papel da competição (21/12/2026): a venda durante a competição ganha da mesma venda 30 dias antes?
+
+`monitor/replay_competicao_placebo.py` → `claude/competicao_placebo.log`. Pedido do Gabriel depois do 158. Usa os 78 eventos de onde a regra saiu (estudo 108), dado já visto: **descritivo, não decide**. A regra e o critério do papel não mudam.
+
+| Medida (vendido do anúncio+1h ao fim) | n | Média | IC95 |
+|---|---|---|---|
+| Excesso sobre os 20 majors (reproduz o 108) | 78 | +9.91% | [+2.52, +16.80] |
+| Excesso da mesma venda 30 dias antes | 50 | −7.95% | [−20.38, +2.76] |
+| **Excesso menos placebo** | 50 | **+16.15%** | **[+0.40, +33.04]** |
+| idem, sem o pior placebo (BSB, −188%) | 49 | +12.27% | [−2.46, +27.63] |
+
+- **Leitura:** na Binance, diferente da Bybit (158), o token não vinha caindo antes: o placebo dá até excesso negativo, e a diferença tem o IC acima de zero. Mas por pouco e graças a um squeeze no placebo. Sem ele o IC cruza zero; mediana da diferença +4.53%, positiva em 31/50.
+- **Os 28 sem placebo:** tokens com perp há menos de 30 dias ou com outra competição perto. Dão excesso maior (+12.95%), coerente com a queda dos tokens novos (159).
+- **No papel:** desde 21/12, cada trade fechado registra o excesso da mesma venda 30 dias antes (coluna "Placebo −30d", calculada com a API de 1 minuto). Simulação com o PIEVERSE reproduziu o estudo (+8.13% de excesso, +3.60% de placebo). Na leitura dos 30 trades, olhar essa diferença junto com o critério.

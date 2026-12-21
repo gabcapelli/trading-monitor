@@ -1,0 +1,9 @@
+eventos 78 | com placebo 50
+  liquido vendido durante (desc.)    n= 78 media   +6.67% IC95 [  -0.35,  +13.25] mediana  +5.51% pior   -84.3% melhor  +80.9%
+  excesso vendido durante            n= 78 media   +9.91% IC95 [  +2.52,  +16.80] mediana  +9.75% pior   -83.0% melhor  +86.9%
+  excesso do placebo -30d            n= 50 media   -7.95% IC95 [ -20.38,   +2.76] mediana  +1.87% pior  -188.1% melhor  +48.7%
+  excesso - placebo                  n= 50 media  +16.15% IC95 [  +0.40,  +33.04] mediana  +4.53% pior  -131.8% melhor +206.4%
+  excesso, so os com placebo         n= 50 media   +8.20% IC95 [  -0.28,  +16.71] mediana  +8.13% pior   -83.0% melhor  +86.9%
+  excesso, sem placebo (token novo)  n= 28 media  +12.95% IC95 [  +0.15,  +25.22] mediana +19.08% pior   -74.5% melhor  +84.0%
+  2025: excesso - placebo            n=  9 media  +25.89% IC95 [  -2.82,  +54.69] mediana +27.70% pior   -28.4% melhor  +92.6%
+  2026: excesso - placebo            n= 41 media  +14.01% IC95 [  -4.43,  +33.84] mediana  +4.28% pior  -131.8% melhor +206.4%

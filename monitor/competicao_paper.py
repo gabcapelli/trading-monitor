@@ -145,7 +145,22 @@ def processa(estado, agora, arts):
         if not ticker(a["title"]) or registra(estado, a, agora):
             vistos.add(a["id"])
     estado["vistos"] = sorted(vistos)
-    return abre(estado, agora), AP.fecha(estado, agora)
+    abertos, fechados = abre(estado, agora), AP.fecha(estado, agora)
+    placebo(estado, fechados)
+    return abertos, fechados
+
+
+def placebo(estado, fechados):
+    """Adendo de 21/12/2026, so informativo (NAO muda regra nem criterio): excesso da mesma
+    venda 30 dias antes. O estudo 158 mostrou que, na Bybit, o token ja caia assim antes do
+    aviso. None se o perp nao existia ou se a janela antiga encosta em outro trade do token."""
+    for t in fechados:
+        a, b = t["entrada_ts"] - 30 * DIA, t["saida_ts"] - 30 * DIA
+        outro = any(o is not t and o.get("token") == t["token"] and o.get("entrada_ts") and o["entrada_ts"] < b + DIA
+                    and o["saida_ts"] > a - DIA for o in estado["trades"].values())
+        x, y = (None, None) if outro else (MP.abertura_1m(t["sym"], a), MP.abertura_1m(t["sym"], b))
+        c = AP.cesta(a, b) if x and y else None
+        t["placebo_exc"] = None if c is None else -100 * (y / x - 1) - c
 
 
 def escreve_ledger(estado, agora):
@@ -164,16 +179,24 @@ def escreve_ledger(estado, agora):
         L.append(f"\n**Média por trade:** líquido {MP._media([t['liq'] for t in fe]):+.2f}% · "
                  f"excesso {MP._media([t['excesso'] for t in fe]):+.2f}% · "
                  f"líquido positivo em {sum(t['liq'] > 0 for t in fe)}/{len(fe)}")
-    L += ["\n_Referência (estudo 108, descritivo, n=78): +6.7% líquido, +9.9% de excesso, mediana +5.5%._", ""]
+        pl = [t for t in fe if t.get("placebo_exc") is not None]
+        if pl:
+            L.append(f"\n**Comparação com 30 dias antes (informativa, não decide):** excesso menos placebo "
+                     f"{MP._media([t['excesso'] - t['placebo_exc'] for t in pl]):+.2f}% ({len(pl)} de {len(fe)} fechados têm placebo)")
+    L += ["\n_Referência (estudo 108, descritivo, n=78): +6.7% líquido, +9.9% de excesso, mediana +5.5%._",
+          "_Conferência de 21/12/2026 (`replay_competicao_placebo.py`, 50 dos 78 com placebo): excesso menos a mesma venda "
+          "30 dias antes +16.2% [+0.4, +33.0], mas sem o pior placebo (BSB, −188%) +12.3% [−2.5, +27.6]. "
+          "Na Bybit (estudo 158) a diferença não foi provada. Por isso a coluna Placebo abaixo; a regra e o critério não mudam._", ""]
     if ab:
         L += ["| Token | Status | Venda em | Preço | Recompra em |", "|---|---|---|---|---|"]
         L += [f"| {t['token']} | {t['status']} | {MP._h(t['entrada_ts'])} | {t.get('p_in', '—')} | {MP._h(t['saida_ts'])} |"
               for t in sorted(ab, key=lambda t: t["entrada_ts"])]
         L.append("")
     if fe:
-        L += ["| Token | Venda | Bruto | Funding | Líquido | Excesso |", "|---|---|---|---|---|---|"]
+        L += ["| Token | Venda | Bruto | Funding | Líquido | Excesso | Placebo −30d |", "|---|---|---|---|---|---|---|"]
         L += [f"| {t['token']} | {MP._h(t['entrada_ts'])} | {t['bruto']:+.2f}% | {t['funding']:+.3f}% | "
-              f"{t['liq']:+.2f}% | {t['excesso']:+.2f}% |"
+              f"{t['liq']:+.2f}% | {t['excesso']:+.2f}% | "
+              f"{'—' if t.get('placebo_exc') is None else format(t['placebo_exc'], '+.2f') + '%'} |"
               for t in sorted(fe, key=lambda t: t["entrada_ts"], reverse=True)]
         L.append("")
     desc = [t for t in tr if t["status"] == "descartado"]
@@ -220,11 +243,13 @@ def main(argv):
         estado = {"iniciado": 1, "vistos": [], "trades": {}}
         abertos, fechados = processa(estado, a["releaseDate"] + 30 * MIN, [a])
         fechados += AP.fecha(estado, agora)
+        placebo(estado, fechados)
     else:
         arts = anuncios()
         if arts is None:
             print("[competicao_paper] feed de anuncios inacessivel; so aberturas/fechamentos processados")
             abertos, fechados = abre(estado, agora), AP.fecha(estado, agora)
+            placebo(estado, fechados)
         else:
             abertos, fechados = processa(estado, agora, arts)
         notifica(abertos, fechados)
