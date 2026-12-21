@@ -2586,3 +2586,30 @@ Tentativa única, log em `claude/estudo159.log`. 652 trades em 27 trimestres, 17
 - **Mediana +7.1%, 381/652 positivos:** o trade típico ganha e a cauda consome, como nos estudos 26, 89 e 112.
 
 **Consequência de método:** em estudo de venda de alt, excesso positivo sozinho não prova evento; o placebo é obrigatório. Não refazer com outra janela, outro stop ou filtro de tendência sobre esta população. Próximo número livre: 160.
+
+## 160. PRÉ-REGISTRO (21/12/2026, antes de olhar qualquer resultado depois da entrada): rebalanceamento diário dos ETFs alavancados de cripto
+
+`monitor/replay_etf_alavancado.py` (regra congelada no docstring).
+- **Mecanismo:** o fundo 2x (BITX, ETHU, SOLT, XXRP) volta a 2x todo dia no fechamento de Nova York. Se o ativo subiu, ele é obrigado a comprar; se caiu, a vender. Os inversos operam no mesmo sentido.
+- **Regra:** se BTC, ETH, SOL ou XRP andou 3% ou mais desde o fechamento anterior de NY (16h) até as 15h de NY, entra às 15h a favor do movimento e sai às 16h. Só pregão cheio. Custo de 0.18% e funding real.
+- **Amostra:** 771 sinais em 144 semanas com fundo existente (BTC desde 01/2024, ETH 07/2024, SOL 04/2025, XRP 05/2025, até 11/2026). Placebo: 1.625 sinais da mesma regra de 2021 até antes dos fundos.
+- **Passa se** (IC95 por semana): líquido > 0; bruto com fundo maior que sem fundo; líquido médio > 0 em BTC e em ETH.
+- **Por que não repete:** o 77 usava a abertura (9h30–10h) para prever o resto do dia; aqui o gatilho é o tamanho do movimento e a janela é a do fluxo forçado.
+- **Ressalvas:** o patrimônio diário dos fundos não entrou na conta, e o fluxo sai nos futuros da CME, não no perp da Binance. A data de lançamento do ETHU não foi confirmada em fonte; a amostra do ETH começa em 07/2024 por folga.
+
+### Resultado do 160 (21/12/2026): NÃO PASSA (falha nos 3 critérios)
+
+Tentativa única, log em `claude/estudo160.log`. 770 trades em 143 semanas (1 sinal sem candle na saída).
+
+| Medida | Média | IC95 | Critério |
+|---|---|---|---|
+| Líquido, com fundo | −0.091% | [−0.175, −0.011] | **falha** |
+| Bruto com fundo menos sem fundo | +0.057% | [−0.069, +0.180] | **falha** |
+| Líquido BTC / ETH | −0.185% / −0.153% | os dois inteiros < 0 | **falha** |
+
+- **Leitura:** a favor do movimento, a última hora rende +0.089% bruto [+0.005, +0.169], metade do custo. E não dá para atribuir isso aos fundos: antes deles era +0.032%, e a diferença cruza zero. No BTC, onde está o maior fundo, o bruto é praticamente zero.
+- **Descritivos:** só o XRP tem líquido positivo (+0.101% [−0.040, +0.247]), o que não decide nada. Movimento de 5% ou mais não ajuda (bruto +0.091%). Em 2026 o bruto caiu para +0.020%.
+- **Devolução das 16h às 20h:** +0.175% bruto [+0.009, +0.333], também igual ao custo. Não virar estudo.
+- **Padrão:** mesmo quadro dos estudos 56, 77, 78 e 103. Efeito intradiário nos majors existe, mas fica perto de 0.09% e não paga 0.18%.
+
+Não refazer com outro limiar, outra moeda, outra hora ou ordem limitada. Próximo número livre: 161.

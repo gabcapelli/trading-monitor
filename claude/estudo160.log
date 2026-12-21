@@ -1,0 +1,24 @@
+  DECIDE liquido, com fundo                n= 770 semanas=143 media -0.091% IC95 [-0.175, -0.011]
+  bruto, com fundo                         n= 770 semanas=143 media +0.089% IC95 [+0.005, +0.169]
+  bruto, sem fundo (placebo)               n=1622 semanas=220 media +0.032% IC95 [-0.063, +0.136]
+  DECIDE bruto com - sem fundo: +0.057% IC95 [-0.069, +0.180]
+  BTCUSDT liq                              n= 181 semanas=106 media -0.185% IC95 [-0.268, -0.100]
+  ETHUSDT liq                              n= 250 semanas=114 media -0.153% IC95 [-0.258, -0.056]
+  SOLUSDT liq                              n= 185 semanas= 75 media -0.073% IC95 [-0.185, +0.034]
+  XRPUSDT liq                              n= 154 semanas= 72 media +0.101% IC95 [-0.040, +0.247]
+  compras: bruto (desc.)                   n= 376 semanas=120 media +0.136% IC95 [+0.043, +0.233]
+  vendas: bruto (desc.)                    n= 394 semanas=114 media +0.045% IC95 [-0.069, +0.156]
+  |r| >= 5%: bruto (desc.)                 n= 349 semanas=108 media +0.091% IC95 [-0.037, +0.213]
+  2024: bruto (desc.)                      n= 130 semanas= 47 media +0.090% IC95 [-0.051, +0.236]
+  2025: bruto (desc.)                      n= 351 semanas= 51 media +0.146% IC95 [-0.005, +0.285]
+  2026: bruto (desc.)                      n= 289 semanas= 45 media +0.020% IC95 [-0.075, +0.110]
+  devolucao 16h-20h, bruto (desc.)         n= 770 semanas=143 media +0.175% IC95 [+0.009, +0.333]
+  mediana liq -0.119% | positivos 316/770 | pior -4.47 | melhor +3.54
+    2026-02-03 ETHUSDT r -5.0 bruto -4.29
+    2025-03-10 ETHUSDT r -15.4 bruto -2.45
+    2025-01-27 ETHUSDT r -7.6 bruto -2.25
+    2025-06-30 XRPUSDT r +6.9 bruto +3.72
+    2026-02-05 SOLUSDT r -12.4 bruto +3.49
+    2025-08-25 ETHUSDT r -5.4 bruto +3.37
+criterios: [False, False, False] 
+DECISAO: NAO PASSA
