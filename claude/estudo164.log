@@ -1,0 +1,22 @@
+meses 110 (2017-09 a 2026-10) | media diaria fora da janela: BTCUSDT +0.112%, ETHUSDT +0.101%
+  DECIDE liquido                     n=110 media  +1.28% IC95 [ -0.03,  +2.58]
+  DECIDE excesso                     n=110 media  +1.14% IC95 [ -0.17,  +2.45]
+  2017-2021 liquido                  n= 52 media  +3.63% IC95 [ +1.39,  +5.85]
+  2022-2026 liquido                  n= 58 media  -0.83% IC95 [ -2.08,  +0.35]
+  BTCUSDT liquido (desc.)            n=110 media  +0.94% IC95 [ -0.29,  +2.14]
+  BTCUSDT excesso (desc.)            n=110 media  +0.78% IC95 [ -0.44,  +1.98]
+  ETHUSDT liquido (desc.)            n=110 media  +1.62% IC95 [ +0.09,  +3.24]
+  ETHUSDT excesso (desc.)            n=110 media  +1.51% IC95 [ -0.04,  +3.14]
+    2017: n= 4 liq +12.51% positivos 4
+    2018: n=12 liq  +0.46% positivos 8
+    2019: n=12 liq  +2.81% positivos 6
+    2020: n=12 liq  +1.85% positivos 5
+    2021: n=12 liq  +6.43% positivos 8
+    2022: n=12 liq  -0.55% positivos 6
+    2023: n=12 liq  +0.09% positivos 5
+    2024: n=12 liq  -2.93% positivos 3
+    2025: n=12 liq  +0.26% positivos 8
+    2026: n=10 liq  -1.06% positivos 7
+  mediana +0.59% | positivos 60/110 | pior -13.9 | melhor +28.9
+criterios: [False, False, False] 
+DECISAO: NAO PASSA

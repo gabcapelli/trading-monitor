@@ -2706,3 +2706,27 @@ Não refazer com outro prazo, limiar, um setor só ou comprando os líderes (ess
 - **Leitura:** na Binance, diferente da Bybit (158), o token não vinha caindo antes: o placebo dá até excesso negativo, e a diferença tem o IC acima de zero. Mas por pouco e graças a um squeeze no placebo. Sem ele o IC cruza zero; mediana da diferença +4.53%, positiva em 31/50.
 - **Os 28 sem placebo:** tokens com perp há menos de 30 dias ou com outra competição perto. Dão excesso maior (+12.95%), coerente com a queda dos tokens novos (159).
 - **No papel:** desde 21/12, cada trade fechado registra o excesso da mesma venda 30 dias antes (coluna "Placebo −30d", calculada com a API de 1 minuto). Simulação com o PIEVERSE reproduziu o estudo (+8.13% de excesso, +3.60% de placebo). Na leitura dos 30 trades, olhar essa diferença junto com o critério.
+
+## 164. PRÉ-REGISTRO (21/12/2026, antes de olhar qualquer retorno): virada do mês em BTC e ETH
+
+`monitor/replay_virada_mes_cripto.py` (regra congelada no docstring). Mesma regra do estudo 120 (B3, passou, em papel), nunca testada em cripto.
+- **Mecanismo:** compras recorrentes programadas para o dia 1º, salário que entra na virada do mês, aportes de fundos e tesourarias.
+- **Regra:** compra no fechamento (00:00 UTC) do penúltimo dia do mês e vende no fechamento do 3º dia do mês seguinte. Spot da Binance de 09/2017 a 11/2026, cerca de 110 meses; cada mês é a média de BTC e ETH. Custo de 0.18% e funding do perp quando existe.
+- **Passa se** (IC95 por mês): líquido > 0, excesso sobre 4 dias médios fora da janela > 0, e líquido médio positivo em 2017–21 e em 2022–26.
+
+### Resultado do 164 (21/12/2026): NÃO PASSA (falha nos 3 critérios)
+
+Tentativa única, log em `claude/estudo164.log`. 110 meses (09/2017 a 10/2026).
+
+| Medida | Média | IC95 |
+|---|---|---|
+| Líquido (BTC+ETH) | +1.28% | [−0.03, +2.58] |
+| Excesso sobre 4 dias comuns | +1.14% | [−0.17, +2.45] |
+| 2017–2021 | +3.63% | [+1.39, +5.85] |
+| **2022–2026** | **−0.83%** | [−2.08, +0.35] |
+
+- **Leitura:** a virada do mês rendeu em cripto até 2021 e acabou. De 2022 em diante, só 2023 e 2025 ficaram levemente positivos, e 2024 deu −2.93% por mês. É a mesma fragilidade do papel da B3 (120), que caiu para +0.05% em 2020–26.
+- **Descritivos:** ETH +1.62% [+0.09, +3.24] contra BTC +0.94%, puxado pela primeira metade. Mediana de +0.59%, 60/110 positivos.
+- **Conferência:** retornos de 07/2024 e 09/2021 iguais aos da API da Binance.
+
+Não refazer com outra janela, só ETH ou só 2017–21. Próximo número livre: 165.
