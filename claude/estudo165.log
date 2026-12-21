@@ -1,0 +1,18 @@
+trades 399 (sem preco 0) [(('dev', 'ALAV_ALTO'), 14), (('dev', 'ALAV_BAIXO'), 39), (('dev', 'GESTOR_ALTO'), 43), (('dev', 'GESTOR_BAIXO'), 4), (('teste', 'ALAV_ALTO'), 60), (('teste', 'ALAV_BAIXO'), 54), (('teste', 'GESTOR_ALTO'), 78), (('teste', 'GESTOR_BAIXO'), 107)]
+DESENVOLVIMENTO (retorno, sem custo)
+  GESTOR_ALTO                        n=  43 semanas= 43 media  -0.36% IC95 [ -2.64,  +1.97]
+  GESTOR_BAIXO                       (insuficiente, n=4)
+  ALAV_ALTO                          n=  14 semanas= 14 media  -1.48% IC95 [ -5.61,  +1.82]
+  ALAV_BAIXO                         n=  39 semanas= 38 media  +3.40% IC95 [ +0.11,  +6.73]
+sentido: {'GESTOR_ALTO': 'vender', 'ALAV_ALTO': 'vender', 'ALAV_BAIXO': 'comprar'} | fora (< 10 no desenvolvimento): ['GESTOR_BAIXO']
+TESTE
+  DECIDE liquido                     n= 192 semanas=129 media  -0.63% IC95 [ -1.77,  +0.44]
+  DECIDE dif (sem tendencia)         n= 192 semanas=129 media  -0.22% IC95 [ -1.38,  +0.85]
+  GESTOR_ALTO: liq (desc.)           n=  78 semanas= 56 media  -0.97% IC95 [ -2.90,  +1.06]
+  ALAV_ALTO: liq (desc.)             n=  60 semanas= 46 media  -0.51% IC95 [ -3.24,  +1.79]
+  ALAV_BAIXO: liq (desc.)            n=  54 semanas= 51 media  -0.27% IC95 [ -2.31,  +1.88]
+  BTCUSDT: liq (desc.)               n= 119 semanas= 99 media  -0.58% IC95 [ -1.66,  +0.47]
+  ETHUSDT: liq (desc.)               n=  73 semanas= 70 media  -0.70% IC95 [ -2.70,  +1.19]
+  mediana -0.11% | positivos 93/192 | pior -31.3 | melhor +26.1
+criterios: [False, False] 
+DECISAO: NAO PASSA

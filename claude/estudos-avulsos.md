@@ -2730,3 +2730,28 @@ Tentativa única, log em `claude/estudo164.log`. 110 meses (09/2017 a 10/2026).
 - **Conferência:** retornos de 07/2024 e 09/2021 iguais aos da API da Binance.
 
 Não refazer com outra janela, só ETH ou só 2017–21. Próximo número livre: 165.
+
+## 165. PRÉ-REGISTRO (21/12/2026, antes de cruzar com qualquer preço): posição dos fundos nos futuros de bitcoin e ether da CME
+
+`monitor/replay_cot_cripto.py` (regra congelada no docstring).
+- **Dado novo:** relatório COT (TFF) da CFTC, posições de gestores e de fundos alavancados nos futuros da CME. BTC desde 04/2018, ETH desde 04/2021. No ouro, o 142 não passou.
+- **Sinal:** posição líquida sobre o open interest no percentil ≥ 90 ou ≤ 10 das 104 semanas anteriores, gerando quatro braços.
+- **Trade:** perp da Binance, da segunda seguinte ao relatório por 7 dias. Custo de 0.18% e funding real.
+- **Desenho:** até 2022 escolhe o sentido de cada braço; 2023–11/2026 decide, com os braços juntos.
+- **Ajuste feito ao contar, antes do preço:** braço com menos de 10 trades no desenvolvimento fica fora. É o caso de "gestores baixo", com 4, porque não dá para estimar o sentido.
+- **Passa se** (teste, IC95 por semana): líquido > 0 e ganho sobre a semana média do mesmo ativo > 0.
+
+### Resultado do 165 (21/12/2026): NÃO PASSA
+
+Tentativa única, log em `claude/estudo165.log`. O desenvolvimento escolheu vender com gestores altos ou alavancados altos e comprar com alavancados baixos (só este com IC acima de zero, +3.40%, n=39).
+
+| Medida (teste, 2023 a 11/2026) | Média | IC95 |
+|---|---|---|
+| Líquido | −0.63% | [−1.77, +0.44] |
+| Ganho sobre a semana média | −0.22% | [−1.38, +0.85] |
+
+- **Leitura:** nada do que valia até 2022 se manteve. Os três braços deram líquido negativo no teste, inclusive "alavancados baixo" (−0.27%). Mediana de −0.11%, 93/192 positivos.
+- **Por que faz sentido:** desde os ETFs à vista (2024), a posição vendida dos fundos alavancados é sobretudo arbitragem de base, e não aposta de direção. O mesmo vale para o ouro (142).
+- **Conferência:** o pior e o melhor trade do teste iguais aos da API da Binance.
+
+Família COT encerrada (ouro e cripto). Próximo número livre: 166.
