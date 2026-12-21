@@ -2613,3 +2613,12 @@ Tentativa única, log em `claude/estudo160.log`. 770 trades em 143 semanas (1 si
 - **Padrão:** mesmo quadro dos estudos 56, 77, 78 e 103. Efeito intradiário nos majors existe, mas fica perto de 0.09% e não paga 0.18%.
 
 Não refazer com outro limiar, outra moeda, outra hora ou ordem limitada. Próximo número livre: 161.
+
+## 161. PRÉ-REGISTRO (21/12/2026, antes de cruzar o sinal com qualquer preço): "baleias da Bitfinex", mudança forte da posição comprada com margem
+
+`monitor/replay_bitfinex_longs.py` (regra congelada no docstring).
+- **Dado novo:** posição comprada com margem na Bitfinex, por hora, desde 02/2021 (API pública `stats1 pos.size`), para BTC, ETH, XRP, SOL e LTC. Nenhum estudo usou.
+- **Mecanismo:** poucas carteiras grandes montam e desmontam essa posição ao longo de dias. Se têm informação, o preço segue; se é fluxo cego, devolve. O sentido não é suposto: 2021–23 escolhe, 2024–26 decide.
+- **Sinal:** variação da posição em 7 dias acima do percentil 95 (ALTA) ou abaixo do 5 (QUEDA) dos 180 dias anteriores, com o dado das 00:00 UTC.
+- **Trade:** perp da Binance, entrada às 02:00 UTC, saída 7 dias depois, um por vez por moeda, sem stop. Custo de 0.18% e funding real.
+- **Passa se** (teste, dois braços juntos, IC95 por mês): líquido > 0 e bruto maior que o de 10 dias sem sinal da mesma moeda com queda ou alta anterior parecida. Esse controle existe porque a posição cresce quando o preço cai. Menos de 60 trades: sem amostra.
