@@ -6,11 +6,12 @@
 > **Regra escolhida depois de ver o dado** (descritivo do estudo 108); só vale o que for medido aqui.
 > **Só reavaliar com 30 trades fechados.**
 
-_Atualizado em 21/12/2026 17:06 (Brasília)._
+_Atualizado em 21/12/2026 19:06 (Brasília)._
 
 **Trades fechados:** 0 de 30 (0%)
 
 _Referência (estudo 108, descritivo, n=78): +6.7% líquido, +9.9% de excesso, mediana +5.5%._
+_Conferência de 21/12/2026 (`replay_competicao_placebo.py`, 50 dos 78 com placebo): excesso menos a mesma venda 30 dias antes +16.2% [+0.4, +33.0], mas sem o pior placebo (BSB, −188%) +12.3% [−2.5, +27.6]. Na Bybit (estudo 158) a diferença não foi provada. Por isso a coluna Placebo abaixo; a regra e o critério não mudam._
 
 | Token | Status | Venda em | Preço | Recompra em |
 |---|---|---|---|---|
