@@ -2514,3 +2514,21 @@ Tentativa única, log em `claude/estudo156.log`. 513 trades em 73 avisos (34 cor
 - Cortes que tiram metade ou mais da garantia também não se destacam (excesso +1.43% [−2.96, +4.22], descritivo).
 - Pior trade: HFT, −171% (squeeze real, 04 a 07/08/2026). Sem ele, o excesso iria a +1.00% [+0.16, +1.89], mas o líquido (+0.57%) e a diferença para o placebo (+0.31%) seguem cruzando zero. Conta feita depois de ver o dado; não muda a decisão.
 - A réplica na Bybit (63 moedas, 34 datas) não será rodada: só valeria se este passasse. **Família "garantia e margem" encerrada (110, 114, 156).** Próximo número livre: 157.
+
+## 157. PRÉ-REGISTRO (21/12/2026, antes de baixar qualquer preço): KCS do aviso do KuCoin GemPool até o início do stake
+
+`monitor/replay_gempool.py` (regra congelada no docstring). Réplica independente do 87 em outra corretora.
+- **Mecanismo:** quem trava KCS no GemPool ganha a moeda nova; o aviso sai antes, e quem quer participar compra KCS nesse intervalo.
+- **Amostra:** 80 avisos com pool de KCS (08/2024 a 12/2026), 72 com pelo menos 1 h de espera depois da entrada, em 63 grupos sem sobreposição. A hora da API foi conferida com a da publicação em 13 avisos.
+- **Regra:** comprado da primeira abertura de 1h pelo menos 55 min depois do aviso até a hora do início do stake de KCS. Custo de 0.5%, como no 87, e funding real no perpétuo.
+- **Passa se** (IC95 por grupo): líquido > 0, excesso sobre o BTC > 0 e excesso maior que o do placebo de 7 dias antes.
+
+### Resultado (21/12/2026) — NÃO PASSA
+
+Tentativa única, log em `claude/estudo157.log`. 71 trades em 62 grupos (28 no spot, 43 no perpétuo), espera mediana de 17 h.
+
+- Líquido **−0.22% [−0.79, +0.43]**, excesso sobre o BTC **+0.01% [−0.48, +0.59]**, excesso menos placebo +0.26% [−0.49, +1.04]. Mediana −0.37%, 24 de 71 positivos.
+- Não é só custo: o excesso bruto já é zero. Sem os 3 maiores trades, o bruto vira −0.08%.
+- Espera de 12 h ou mais também não ajuda (excesso +0.02%, descritivo).
+- Achado lateral: o KCS sobe +0.66% [+0.15, +1.17] sobre o BTC nas 24 h **depois** do início do stake. É uma entre mais de dez medidas descritivas, e o custo de 0.5% deixaria ~0.16%. Não vira regra nem deve ser testado nestes eventos.
+- **Para o 87:** o mecanismo não se repetiu na KuCoin, e o ganho de +1.23% do BNB fica fora do intervalo daqui. Não derruba o 87 (outra corretora, outro tamanho de prêmio), mas reforça a fragilidade já registrada. O papel segue decidindo. Próximo número livre: 158 (proposto, não rodado).

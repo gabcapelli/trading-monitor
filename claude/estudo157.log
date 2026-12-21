@@ -1,0 +1,24 @@
+trades 71 em 62 grupos | {'ok': 71, 'menos de 1h de espera': 8, 'sem candle': 1} | {'KCS': 28, 'PERP': 43}
+duracao h: mediana 17, max 73  ('anuncios' abaixo = grupos)
+  DECIDE liquido (0.5%)                    n=  71 anuncios= 62 media    -0.22% IC95 [   -0.79,    +0.43]
+  DECIDE excesso sobre BTC                 n=  71 anuncios= 62 media    +0.01% IC95 [   -0.48,    +0.59]
+  DECIDE excesso - placebo                 n=  58 anuncios= 51 media    +0.26% IC95 [   -0.49,    +1.04]
+  bruto (desc.)                            n=  71 anuncios= 62 media    +0.27% IC95 [   -0.30,    +0.93]
+  liq custo 0.2% (desc.)                   n=  71 anuncios= 62 media    +0.08% IC95 [   -0.49,    +0.73]
+  funding pago (desc.)                     n=  71 anuncios= 62 media    -0.01% IC95 [   -0.02,    +0.01]
+  excesso do placebo (desc.)               n=  58 anuncios= 51 media    -0.22% IC95 [   -0.56,    +0.16]
+  hora do aviso ate entrada (desc.)        n=  70 anuncios= 61 media    +0.12% IC95 [   -0.13,    +0.43]
+  excesso 24h apos inicio (desc.)          n=  70 anuncios= 61 media    +0.66% IC95 [   +0.15,    +1.17]
+  espera >= 12h: bruto                     n=  40 anuncios= 35 media    +0.36% IC95 [   -0.68,    +1.56]
+  espera >= 12h: excesso                   n=  40 anuncios= 35 media    +0.02% IC95 [   -0.83,    +1.05]
+  2024: bruto                              n=  21 anuncios= 17 media    -0.30% IC95 [   -1.20,    +0.69]
+  2024: excesso                            n=  21 anuncios= 17 media    -0.32% IC95 [   -1.27,    +0.58]
+  2025: bruto                              n=  42 anuncios= 37 media    +0.71% IC95 [   -0.08,    +1.65]
+  2025: excesso                            n=  42 anuncios= 37 media    +0.20% IC95 [   -0.40,    +1.05]
+  2026: bruto                              n=   8 anuncios=  8 media    -0.53% IC95 [   -1.65,    +0.69]
+  2026: excesso                            n=   8 anuncios=  8 media    -0.15% IC95 [   -1.11,    +1.14]
+  sem os 3 maiores: bruto                  n=  68 anuncios= 60 media    -0.08% IC95 [   -0.51,    +0.32]
+  sem os 3 maiores: excesso                n=  68 anuncios= 60 media    -0.27% IC95 [   -0.63,    +0.08]
+mediana liq -0.37% | positivos 24/71 | pior -7.1% | melhor +10.4%
+criterios: [False, False, False] 
+DECISAO: NAO PASSA
