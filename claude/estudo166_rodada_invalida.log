@@ -1,0 +1,46 @@
+# RODADA INVALIDA (21/12/2026): estreias tiradas de velas de enchimento (volume zero) da API da Coinbase; entradas antes da abertura real. Nao vale. Ver estudo166.log.
+Fora na contagem: {'BTC/ETH/stable/nao-cripto': 3, 'estreia na Coinbase antes de 03/2020': 20, 'perp com menos de 35 dias (ou depois da Coinbase)': 183, 'sem perp na Binance': 1}
+Fora na medida: {}
+
+Desenvolvimento (45 trades, estreias antes de 2023): excesso bruto comprado +7.29% -> sentido = COMPRADO
+
+DESENVOLVIMENTO (descritivo):
+  liquido                              +7.55%  IC95 [ +0.19, +16.02]  n=45
+  excesso sobre BTC                    +7.29%  IC95 [ +0.33, +15.55]  n=45
+  excesso - placebo -30d               +0.91%  IC95 [ -8.65, +10.98]  n=45
+  placebo -30d (excesso no sentido)    +6.39%  IC95 [ +0.31, +14.11]  n=45
+
+TESTE (decide):
+  liquido                              +4.57%  IC95 [ +0.41,  +8.56]  n=64
+  excesso sobre BTC                    +4.34%  IC95 [ +0.29,  +8.08]  n=64
+  excesso - placebo -30d               +5.98%  IC95 [ +1.44, +10.48]  n=64
+  placebo -30d (excesso no sentido)    -1.64%  IC95 [ -4.03,  +1.06]  n=64
+
+VEREDITO: PASSA
+
+Descritivos do teste (nao decidem):
+  mediana liq -0.23%  positivos 31/64
+  excesso 24h (no sentido)             +2.59%  IC95 [ +0.79,  +4.28]  n=64
+  excesso 7d (no sentido)              -2.03%  IC95 [ -6.37,  +2.31]  n=64
+  excesso 72h ANTES (comprado)         +2.04%  IC95 [ -1.39,  +6.66]  n=64
+  excesso 72h ANTES, desenv.          +15.54%  IC95 [ +5.34, +25.42]  n=45
+  por ano (liq, todos com o sentido escolhido):
+    2020:  +6.06%  n=3
+    2021: +13.59%  n=23
+    2022:  +0.48%  n=19
+    2023:  +8.77%  n=4
+    2024:  +9.57%  n=9
+    2025:  +4.01%  n=37
+    2026:  +1.63%  n=14
+  piores do teste:
+    LINEA    LINEAUSDT      2025-10-08 02:00  ret  -37.20%  btc  -8.90%  liq  -37.17%
+    MOODENG  MOODENGUSDT    2024-12-03 02:00  ret  -22.53%  btc  +2.70%  liq  -23.59%
+    ARKM     ARKMUSDT       2024-04-01 02:00  ret  -18.16%  btc  -6.68%  liq  -18.55%
+    BIO      BIOUSDT        2025-07-30 02:00  ret  -14.48%  btc  -3.55%  liq  -14.49%
+    ASTER    ASTERUSDT      2025-11-19 02:00  ret  -13.24%  btc  -7.86%  liq  -13.49%
+  melhores do teste:
+    POPCAT   POPCATUSDT     2025-02-12 02:00  ret  +25.09%  btc  +1.64%  liq  +24.89%
+    SENT     SENTUSDT       2026-01-21 02:00  ret  +31.46%  btc  +0.59%  liq  +31.35%
+    REZ      REZUSDT        2025-03-05 02:00  ret  +46.61%  btc  -1.73%  liq  +59.68%
+    MON      MONUSDT        2025-11-23 02:00  ret  +61.31%  btc  +2.38%  liq  +61.27%
+    PEPE     1000PEPEUSDT   2024-11-12 02:00  ret  +67.45%  btc  -0.52%  liq  +66.96%

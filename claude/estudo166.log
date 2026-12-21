@@ -1,0 +1,45 @@
+Fora na contagem: {'estreia na Coinbase antes de 03/2020': 20, 'BTC/ETH/stable/nao-cripto': 3, 'perp com menos de 35 dias (ou depois da Coinbase)': 182, 'sem perp na Binance': 1}
+Fora na medida: {}
+
+Desenvolvimento (46 trades, estreias antes de 2023): excesso bruto comprado +3.76% -> sentido = COMPRADO
+
+DESENVOLVIMENTO (descritivo):
+  liquido                              +4.75%  IC95 [ -5.32, +16.01]  n=46
+  excesso sobre BTC                    +3.76%  IC95 [ -5.36, +14.04]  n=46
+  excesso - placebo -30d               +1.79%  IC95 [ -6.45,  +9.67]  n=45
+  placebo -30d (excesso no sentido)    +2.16%  IC95 [ -3.02,  +7.42]  n=45
+
+TESTE (decide):
+  liquido                              -2.25%  IC95 [ -5.16,  +0.76]  n=64
+  excesso sobre BTC                    -3.16%  IC95 [ -5.79,  -0.32]  n=64
+  excesso - placebo -30d               -2.72%  IC95 [ -8.52,  +2.45]  n=64
+  placebo -30d (excesso no sentido)    -0.44%  IC95 [ -3.57,  +3.85]  n=64
+
+VEREDITO: NAO PASSA
+
+Descritivos do teste (nao decidem):
+  mediana liq -1.84%  positivos 23/64
+  excesso 24h (no sentido)             -1.14%  IC95 [ -3.76,  +1.60]  n=64
+  excesso 7d (no sentido)              -7.13%  IC95 [-11.41,  -2.56]  n=64
+  excesso 72h ANTES (comprado)         +8.11%  IC95 [ +3.77, +12.77]  n=64
+  excesso 72h ANTES, desenv.          +17.51%  IC95 [+10.23, +24.88]  n=46
+  por ano (liq, todos com o sentido escolhido):
+    2020:  +6.51%  n=4
+    2021: +12.70%  n=23
+    2022:  -5.25%  n=19
+    2023:  -0.33%  n=4
+    2024:  -3.43%  n=9
+    2025:  -3.79%  n=37
+    2026:  +2.01%  n=14
+  piores do teste:
+    LINEA    LINEAUSDT      2025-10-09 21:00  ret  -23.60%  btc  -5.11%  liq  -23.42%
+    PUMP     PUMPUSDT       2025-07-15 15:00  ret  -22.53%  btc  +1.85%  liq  -23.34%
+    MEGA     MEGAUSDT       2026-04-30 13:00  ret  -23.53%  btc  +3.22%  liq  -23.30%
+    TURBO    TURBOUSDT      2024-12-11 20:00  ret  -21.66%  btc  +0.20%  liq  -21.93%
+    COOKIE   COOKIEUSDT     2025-03-11 18:00  ret  -18.44%  btc  +3.75%  liq  -18.15%
+  melhores do teste:
+    SPX      SPXUSDT        2025-09-09 18:00  ret   +9.21%  btc  +4.29%  liq   +8.98%
+    WAL      WALUSDT        2026-02-11 20:00  ret  +14.69%  btc  +3.41%  liq  +14.77%
+    ICNT     ICNTUSDT       2026-03-25 18:00  ret  +18.30%  btc  -5.57%  liq  +18.07%
+    DEEP     DEEPUSDT       2026-02-11 19:00  ret  +24.28%  btc  +3.72%  liq  +25.19%
+    MON      MONUSDT        2025-11-24 15:00  ret  +57.27%  btc  +5.36%  liq  +57.22%

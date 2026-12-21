@@ -2755,3 +2755,37 @@ Tentativa única, log em `claude/estudo165.log`. O desenvolvimento escolheu vend
 - **Conferência:** o pior e o melhor trade do teste iguais aos da API da Binance.
 
 Família COT encerrada (ouro e cripto). Próximo número livre: 166.
+
+## 166. PRÉ-REGISTRO (21/12/2026, antes de cruzar com qualquer preço): o token estreia na Coinbase, operar o perp da Binance por 72h
+
+`monitor/replay_coinbase_listagem.py` (regra congelada no docstring); estreias em `monitor/coinbase_estreias.py`.
+- **Dado novo:** primeira vela de 1h de cada ativo na Coinbase Exchange, em qualquer par (API pública, 852 produtos, deslistados inclusive; só o horário, nenhum preço).
+- **Eventos:** estreia na Coinbase desde 03/2020 de ativo que já tinha perp USDT-M na Binance havia pelo menos 35 dias; fora BTC, ETH, stablecoin e não-cripto.
+- **Contagem (feita antes de qualquer preço):** 109 eventos, 45 no desenvolvimento (2020–22) e 64 no teste (2023–26). Depois da correção das datas (ver abaixo): **110 eventos, 46 no desenvolvimento e 64 no teste**. Ficaram fora:
+  - 182 com perp de menos de 35 dias ou aberto depois da Coinbase;
+  - 20 que estrearam na Coinbase antes de 03/2020.
+- **Trade:** entrada 2h depois do início da primeira vela (pelo menos 1h depois da abertura), saída 72h depois. Sem stop, custo de 0.18% e funding real.
+- **Desenho:** o sinal do excesso bruto sobre o BTC no desenvolvimento escolhe o sentido (comprar ou vender). O teste decide.
+- **Passa se** (teste, IC95 por mês): líquido > 0, excesso sobre o BTC > 0 e excesso menos placebo −30d > 0, os três com IC inteiro acima de zero (o critério do 158).
+- **Erro de dado achado na 1ª rodada e corrigido (regra igual):** a API da Coinbase devolve velas de enchimento com volume zero antes da abertura, e às vezes uma vela "fantasma" à meia-noite com o agregado do dia. A 1ª rodada tomou essas velas como "primeira hora": 548 estreias à meia-noite, com entradas **antes** da abertura real (MON, por exemplo, em 23/11, com a listagem em 24/11 às 13h UTC). Essa rodada deu PASSA, mas não vale. Está guardada em `claude/estudo166_rodada_invalida.log`.
+  - Correção: a primeira hora é a primeira vela com volume cuja hora seguinte também tem volume. As estreias passam a cair às 16–17h UTC (9h no Pacífico).
+  - Os 110 eventos foram conferidos um a um, sem nenhum à meia-noite.
+  - Regra, horizonte, sentido e critério ficam iguais. A rodada que vale é a seguinte, e é única.
+
+### Resultado do 166 (21/12/2026): NÃO PASSA
+
+Rodada única com as datas corrigidas, log em `claude/estudo166.log`. No desenvolvimento, 46 estreias de 2020–22 deram excesso bruto comprado de +3.76%, e por isso o sentido escolhido foi **comprar**.
+
+| Medida (teste, 2023–26, n=64) | Média | IC95 |
+|---|---|---|
+| Líquido | −2.25% | [−5.16, +0.76] |
+| Excesso sobre o BTC | −3.16% | [−5.79, −0.32] |
+| Excesso − placebo −30d | −2.72% | [−8.52, +2.45] |
+
+- **Leitura:** o "efeito Coinbase" comprado só existiu em 2020–21 (+12.7% em 2021). De 2022 em diante, a alta vem **antes** da abertura: o excesso nas 72h anteriores à entrada é de +8.1% no teste e +17.5% no desenvolvimento. Depois o token devolve, com excesso comprado de 7 dias de −7.1% [−11.4, −2.6].
+  - Mediana do líquido −1.84%, 23/64 positivos. O melhor trade foi MON (+57%, a venda do token feita pela própria Coinbase).
+- **Vender na abertura (o inverso)** teria dado lucro no teste, mas o desenvolvimento mandou comprar, e inverter agora seria escolher olhando o resultado. A venda de 7 dias só pode ser testada em estreias novas, a partir de 22/12/2026. A Coinbase lista ~35 tokens com perp antigo por ano.
+- **Conferência:** o melhor (MON +57.27%) e o pior (LINEA −23.60%) trades iguais aos da API da Binance.
+- Família "listagem em outra corretora": a Upbit (41, 109) e agora a Coinbase. O efeito de compra sumiu depois de 2021.
+
+Próximo número livre: 167.
