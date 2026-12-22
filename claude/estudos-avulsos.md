@@ -2805,3 +2805,11 @@ Próximo número livre: 167.
   Mesmo quadro do 158: rende vendido, mas não vence o placebo (deriva das alts), e no desenvolvimento perde. **Não vai para papel.**
 
 Próximo número livre continua 167.
+
+## Viabilidade de 22/12/2026: réplicas do 87 fora da Binance e airdrop por foto — nenhuma vira estudo 167
+
+- **OKB antes do OKX Jumpstart (réplica do 87):** a API `v5/support/announcements?annType=announcements-jumpstart` devolve só 10 avisos (01/2024 a 01/2025), página única. **SEM AMOSTRA.**
+- **BGB antes do Bitget Launchpool (réplica do 87):** a API `v2/public/annoucements` só devolve as últimas ~3 semanas (35 avisos, o `cursor` não vai além). Sem histórico grátis. **SEM AMOSTRA.** Com o 157 (KuCoin, não passa), a família "token da corretora antes do launchpool" fica restrita ao 87 da Binance.
+- **Comprar o token antes da foto de um airdrop para quem o detém ("Binance Will Support the X Airdrop for Y Holders"):** 53 títulos nos catálogos 48, 49, 93, 157 e 161, mas só ~20 eventos distintos de suporte com data de foto, quase todos de 2018–2021 e poucos com perp. **SEM AMOSTRA.**
+
+Próximo número livre continua 167.
