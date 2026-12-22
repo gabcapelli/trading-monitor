@@ -2979,3 +2979,16 @@ Log `claude/estudo169.log`. São 15.660 trades em 238 pares (8.267 no desenvolvi
 - **Passa se:** líquido, excesso e excesso − placebo com IC95 inteiro acima de zero, e líquido médio positivo em 2023–24 e em 2025–26.
 - **Descritivos (não decidem):** limiar de 0,67, saída em 3 dias, sem o filtro de preço, profundidade a 2%, o inverso (comprar com R_rel ≥ 2) e BTC+ETH contra o resto.
 - **Ressalva fixa:** no top 20 o formador raramente sai, então pode faltar amostra ou o efeito ser pequeno.
+
+## 173. PRÉ-REGISTRO (22/12/2026, antes de baixar candles de spot e de olhar retorno): quem puxou o movimento, o spot ou o perpétuo
+
+`monitor/replay_spot_perp.py` (regra congelada no docstring). Tentativa única.
+- **Hipótese (tese comum de trader):** compra agressora no spot é demanda real, sem alavancagem, e o movimento continua. Um movimento puxado pelo perpétuo devolve quando as posições alavancadas fecham. Os estudos 68 e 69 olharam só o delta do perpétuo. Aqui a medida é a diferença entre o fluxo agressor do spot e o do perpétuo da mesma moeda.
+- **Dado:** candles diários mensais de spot e de perpétuo do data.binance.vision (volume e volume comprado a mercado). O par spot tem o mesmo nome ou o nome sem o prefixo 1000000/1000/1M.
+- **Universo:** os 20 maiores de cada dia (ranking do 169), só os que têm spot.
+- **Fluxo:** f = (2 × compra agressora − volume) ÷ volume em cada mercado. dif = f_spot − f_perp.
+- **Evento:** dia com |retorno do perpétuo| ≥ 2 desvios dos 30 dias anteriores. Se dif está no percentil 80 ou acima dos 60 dias anteriores do par, "o spot puxou" e o trade segue o movimento. Se está no percentil 20 ou abaixo, "o perpétuo puxou" e o trade vai contra.
+- **Trade:** entra em d+1 01:00 UTC e sai 72h depois. Um trade aberto por par, custo de 0,18% e funding real. Excesso sobre a média dos outros pares do top 20. Placebo: o mesmo trade 720h antes.
+- **Amostra:** entradas de 01/03/2023 a 11/2026. Com n < 30, fica SEM AMOSTRA.
+- **Passa se:** líquido, excesso e excesso − placebo com IC95 inteiro acima de zero, e líquido médio positivo em 2023–24 e em 2025–26.
+- **Descritivos (não decidem):** só "spot puxou", só "perpétuo puxou", dias de alta contra dias de queda, saída em 24h e em 7 dias, evento a 1,5 desvio e BTC+ETH contra o resto.
