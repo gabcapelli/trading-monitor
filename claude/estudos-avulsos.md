@@ -2856,3 +2856,15 @@ Família mineração encerrada (hash ribbons sem amostra em 15/12; ajuste de dif
 - **Amostra provável mesmo com as datas reconstruídas à mão:** ~35 estreias nos EUA de 2022 a 2026, sem contar BTC, ETH, as moedas antigas e as stablecoins, em lotes no mesmo dia (04/2022, 11/2024, 03/2025, 10/2025). Isso dá menos de 30 datas independentes. Ainda há sobreposição com as estreias da Coinbase do 166 (PEPE, por exemplo). **SEM AMOSTRA.**
 
 Próximo número livre continua 168.
+
+## 168. PRÉ-REGISTRO (22/12/2026, antes de olhar qualquer preço): vencimento mensal dos futuros de bitcoin da CME, reversão da janela de liquidação
+
+`monitor/replay_vencimento_cme.py` (regra congelada no docstring).
+- **Por que não repete o 118 e o 122:** esses estudos usam janelas de 24–48h em volta das 08:00 UTC (opções da Deribit). Aqui o alvo é a hora em que a CME forma o preço de liquidação: o BRR das 15:00 às 16:00 de Londres.
+- **Mecanismo:** quem desmonta a base vende spot nessa hora para casar com a liquidação, e quem tem interesse no preço pode empurrar o índice. Às 16:00 a pressão acaba e o preço volta.
+- **Vencimento:** última sexta-feira do mês, ou o dia útil anterior na Sexta-feira Santa e em 25/12. De 26/01/2018 a 27/11/2026, 107 vencimentos. O calendário foi conferido sem preço (29/03/2018, 24/12/2020, 28/03/2024, horário de verão de Londres).
+- **Regra:** contra o sinal do retorno das 15:00 às 16:00 de Londres. Entrada às 16:00 e saída 4h depois. Spot BTCUSDT 1h da Binance, custo de 0.18% e funding do perp.
+- **Placebo:** a mesma regra nas outras sextas-feiras.
+- **Passa se** (bootstrap por evento, IC95): líquido > 0; vencimento − placebo > 0; e líquido médio positivo em 2018–21 e em 2022–26.
+- **Descritivos:** saída em 1h e 24h, só trimestrais, |janela| ≥ 0.5%, ETH (desde 02/2021), por ano.
+- **Expectativa:** baixa. Um efeito intradiário em major costuma dar ~0.09% bruto (56, 77, 78, 160), e o custo é de 0.18%.
