@@ -2897,3 +2897,12 @@ Família vencimento encerrada (118, 122, 124 e 168). Não rodar o ETH como estud
 - **Passa se** (teste, bootstrap por semana, IC95): líquido > 0; excesso sobre os outros do top 20 nas mesmas horas > 0; excesso − placebo (o mesmo trade 720h antes) > 0; e líquido médio positivo em 2025 e em 2026.
 - **Descritivos:** desequilíbrio a 2% e a 5%, saída em 4h, só compras e só vendas, BTC+ETH contra o resto, por trimestre.
 - **Expectativa:** incerta. Na literatura, o desequilíbrio do livro prevê segundos a minutos. Em 24h pode não sobrar nada.
+
+## 170. PRÉ-REGISTRO (22/12/2026, antes de cruzar qualquer evento com preço): entrada forte de stablecoins numa rede, comprar o token nativo
+
+`monitor/replay_stables_rede.py` (regra congelada no docstring). Dado novo: estoque diário de stablecoins por rede da DefiLlama (`stablecoins.llama.fi/stablecoincharts/{rede}`, cache em `monitor/cache_anuncios/stables_rede/`). O 51 só olhou a emissão total de USDT contra o BTC.
+- **Mecanismo:** dinheiro novo em stablecoin chega a uma rede para comprar os ativos dela, e o token nativo é o primeiro comprado.
+- **Evento:** rede com pelo menos US$ 50 mi em stablecoins e alta de 20% ou mais em 7 dias, de 2020 em diante, com no máximo um evento por rede a cada 14 dias. Contagem sem preço: **233 eventos em 37 redes**.
+- **Trade:** compra o perp do token nativo na abertura de t + 25h (um dia de folga para a DefiLlama publicar) e vende 7 dias depois. Exige perp listado há 7 dias ou mais, custo de 0.18% e funding real.
+- **Passa se** (bootstrap por semana, IC95): líquido > 0; excesso sobre o BTC > 0; excesso − placebo −30d > 0; e líquido médio positivo em 2020–23 e em 2024–26.
+- **Riscos conhecidos:** a DefiLlama passar a contar uma stablecoin nova cria salto falso (dilui o efeito, não o cria), e o dinheiro pode entrar depois de o token já ter subido, o que o placebo mede.
