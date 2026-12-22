@@ -2885,3 +2885,15 @@ Tentativa única, log em `claude/estudo168.log`. 107 vencimentos e 357 sextas de
 - **Conferência:** o pior trade (25/10/2019, −12.6%, disparada da China) e o 2º pior (23/02/2018) batem com a API da Binance.
 
 Família vencimento encerrada (118, 122, 124 e 168). Não rodar o ETH como estudo novo nem trocar o horizonte sobre estes vencimentos. Próximo número livre: 169.
+
+## 169. PRÉ-REGISTRO (22/12/2026, antes de baixar qualquer livro ou preço): desequilíbrio do livro de ordens nos 20 maiores perpétuos
+
+`monitor/replay_livro.py` (regra congelada no docstring).
+- **Dado novo:** `data.binance.vision/data/futures/um/daily/bookDepth/`. A cada ~30 s, a profundidade acumulada do livro de −5 a −1% (compra) e de +1 a +5% (venda), em dólares. Cobre desde 01/01/2023, 1.044 perpétuos com deslistados. É a mesma medida do gravador, com quase 4 anos de histórico. O livro nunca foi estudado no projeto.
+- **Universo:** os 20 perpétuos cripto de maior volume nos 30 dias anteriores, a cada dia, com deslistados (regra do 46).
+- **Sinal:** desequilíbrio a ±1% na hora, (compra − venda) ÷ (compra + venda), na média das fotos. O gatilho é passar do percentil 95 ou ficar abaixo do 5 das 720 horas anteriores do próprio par (mínimo de 500 horas).
+- **Trade:** entra na hora seguinte e sai 24h depois, com um trade aberto por par, custo de 0.18% e funding real.
+- **Sentido:** o desenvolvimento (2023–24) escolhe entre "a favor do lado pesado" e "contra", pelo sinal do excesso bruto. O teste (01/2025 a 11/2026) decide.
+- **Passa se** (teste, bootstrap por semana, IC95): líquido > 0; excesso sobre os outros do top 20 nas mesmas horas > 0; excesso − placebo (o mesmo trade 720h antes) > 0; e líquido médio positivo em 2025 e em 2026.
+- **Descritivos:** desequilíbrio a 2% e a 5%, saída em 4h, só compras e só vendas, BTC+ETH contra o resto, por trimestre.
+- **Expectativa:** incerta. Na literatura, o desequilíbrio do livro prevê segundos a minutos. Em 24h pode não sobrar nada.
