@@ -2813,3 +2813,14 @@ Próximo número livre continua 167.
 - **Comprar o token antes da foto de um airdrop para quem o detém ("Binance Will Support the X Airdrop for Y Holders"):** 53 títulos nos catálogos 48, 49, 93, 157 e 161, mas só ~20 eventos distintos de suporte com data de foto, quase todos de 2018–2021 e poucos com perp. **SEM AMOSTRA.**
 
 Próximo número livre continua 167.
+
+## 167. PRÉ-REGISTRO (22/12/2026, antes de cruzar qualquer ajuste com preço): ajuste grande de dificuldade do bitcoin, vender por 14 dias
+
+`monitor/replay_dificuldade.py` (regra congelada no docstring). Ajustes da `mempool.space` (`/api/v1/mining/difficulty-adjustments/all`, cache `monitor/cache_anuncios/dificuldade.json`).
+- **Mecanismo:** quando a dificuldade sobe muito, o minerador produz menos BTC pelo mesmo custo de energia. Os de margem apertada vendem mais das moedas que guardam até o próximo ajuste.
+- **Evento:** ajuste de **+5% ou mais**. O limiar foi fixado pela distribuição das variações, sem preço: 72 ajustes de 09/2017 a 12/2026, cerca de 30% dos 247.
+- **Regra:** vender BTC na abertura da 1ª hora cheia pelo menos 60 min depois do bloco do ajuste e recomprar 14 dias depois. Spot BTCUSDT 1h da Binance, custo de 0.18% e funding real do perp (recebido pelo vendido) a partir de 10/2019.
+- **Controle:** ajustes negativos (< 0%) com a mesma venda.
+- **Passa se** (bootstrap por evento, IC95): líquido > 0; excesso sobre 14 dias médios do BTC fora das janelas > 0; excesso do evento − excesso do controle > 0; e líquido médio positivo em 2017–21 e em 2022–26.
+- **Descritivos:** limiar de +8%, horizonte de 7 dias, por ano, mediana e pior trade.
+- **Expectativa:** baixa. O BTC oscila ~10% em 2 semanas, e com ~70 eventos o efeito precisaria passar de ~1,5% para aparecer.
