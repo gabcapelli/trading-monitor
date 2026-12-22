@@ -102,7 +102,8 @@
   292942,
   292948,
   292956,
-  292977
+  292977,
+  293037
  ],
  "trades": {
   "291880": {
@@ -111,11 +112,18 @@
    "titulo": "Binance Alpha Trading Competition: Trade Billions Network (BILL) and Share $200K Worth of Rewards (2026-12-08)",
    "release": 1796727602852,
    "token": "BILL",
-   "status": "aberto",
+   "status": "fechado",
    "entrada_ts": 1796727960000,
    "saida_ts": 1797944400000,
    "sym": "BILLUSDT",
-   "p_in": 0.003911
+   "p_in": 0.003911,
+   "p_out": 0.003392,
+   "funding": 0.622644,
+   "bruto": 13.27026335975454,
+   "cesta": 2.382184707321609,
+   "liq": 13.71290735975454,
+   "excesso": 10.888078652432931,
+   "placebo_exc": -13.484985119603166
   },
   "292151": {
    "anuncio_id": 292151,
