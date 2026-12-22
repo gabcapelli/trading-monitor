@@ -2932,3 +2932,20 @@ Tentativa única, log em `claude/estudo171.log`. 67 trades (o evento de 12/2026 
 - **Descritivos:** medo ≤ 10 dá +4.84% [−1.6, +12.7] (n=24), com IC largo, e ≤ 25 dá excesso −2.31%. Com 7 e 30 dias, o excesso é negativo. Vender na ganância ≥ 80 perde −5.4% (n=23): ganância extrema seguiu subindo.
 
 Família sentimento encerrada (27, 70, 71, 171). Não refazer com outro limiar ou horizonte. Próximo número livre: 172.
+
+### Resultado do 170 (22/12/2026): NÃO PASSA (falha nos 4 critérios)
+
+Tentativa única, log em `claude/estudo170.log`. Dos 233 eventos, 204 tinham perp e preço (31 redes).
+
+| Medida | Média | IC95 |
+|---|---|---|
+| **Líquido 7d** | **+0.13%** | [−2.89, +3.50] |
+| Excesso sobre o BTC | +0.53% | [−2.22, +3.75] |
+| Excesso − placebo −30d | −1.64% | [−5.62, +2.43] |
+| 2020–2023 / 2024–2026 | +7.66% (n=45) / **−2.00%** (n=159) | |
+
+- **Leitura:** a entrada de stablecoins numa rede não antecipa o token nativo. O placebo de 30 dias antes rende mais que o evento: o dinheiro chega depois de o token já ter subido. A mediana é −1.49%, com 94 de 204 positivos. 2020–23 é puxado por poucos casos grandes (MATIC 04/2021 +160%), e a época recente, com a maioria dos eventos, é negativa.
+- **Descritivos:** 3 dias +1.00% [−0.97, +3.21]; 14 dias +0.21%; alta ≥ 50% −0.70% (n=61); sem a XRPL +0.12%. O excesso por rede vai de −18% a +25%, sem padrão.
+- **Conferência:** o melhor trade (MATIC 23/04/2021, +160.2%) e o pior (APT 16/12/2024, −35.8%) batem com a API da Binance.
+
+Não refazer com outro limiar, horizonte ou subconjunto de redes. Próximo número livre: 172.

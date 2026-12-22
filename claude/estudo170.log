@@ -1,0 +1,17 @@
+eventos 233 | com perp e preco: 204 | redes 31
+  DECIDE liquido 7d                      n=204 media  +0.13% IC95 [ -2.89,  +3.50]
+  DECIDE excesso sobre o BTC             n=204 media  +0.53% IC95 [ -2.22,  +3.75]
+  DECIDE excesso - placebo -30d          n=200 media  -1.64% IC95 [ -5.62,  +2.43]
+  2020-2023 liq medio +7.66% (n=45) | 2024-2026 -2.00% (n=159)
+descritivos:
+  3 dias liq                             n=204 media  +1.00% IC95 [ -0.97,  +3.21]
+  3 dias excesso                         n=204 media  +1.04% IC95 [ -0.64,  +2.97]
+  14 dias liq                            n=203 media  +0.21% IC95 [ -4.55,  +5.59]
+  14 dias excesso                        n=203 media  +0.93% IC95 [ -3.10,  +5.66]
+  alta >= 50% liq                        n= 61 media  -0.70% IC95 [ -6.58,  +6.24]
+  alta >= 50% excesso                    n= 61 media  -0.31% IC95 [ -5.62,  +6.16]
+  sem XRPL liq                           n=189 media  +0.12% IC95 [ -3.13,  +3.79]
+  excesso por rede: XRPL -0.0(15), Fantom +4.0(13), Sonic -2.7(12), Hedera +0.7(12), Near +3.9(11), Avalanche -2.8(10), Sui +4.7(10), Aptos -8.9(10), Berachain -5.0(10), TON -2.1(8), Algorand -0.5(8), BSC +11.1(7), Polygon +24.6(7), Sei -0.2(7), Stellar +9.0(7), Starknet -3.5(7), Kaia -2.2(7), Tron -0.5(6), Unichain -3.6(6), Arbitrum -5.8(4), OP Mainnet -2.2(4), Kava +5.0(4), Plasma -3.4(4), Harmony -0.7(4), Hyperliquid L1 +2.6(3), zkSync Era -8.9(3), Solana -1.3(1), Cardano +7.0(1), Injective +3.6(1), Linea -18.2(1), Monad -12.3(1)
+  mediana -1.49% | positivos 94/204 | pior -36.1 | melhor +159.6
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA
