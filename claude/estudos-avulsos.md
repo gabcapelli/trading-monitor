@@ -2842,3 +2842,17 @@ Tentativa única, log em `claude/estudo167.log`. 71 eventos (o de 12/12/2026 fic
 - **Conferência:** os 3 trades extremos (02/2018 −47%, 12/2017 −35% e +29%) batem com a API da Binance.
 
 Família mineração encerrada (hash ribbons sem amostra em 15/12; ajuste de dificuldade aqui). Não refazer com outro limiar, horizonte ou ajustes negativos comprados. Próximo número livre: 168.
+
+## Viabilidade de 22/12/2026: estreia na Robinhood — SEM DADO CONFIÁVEL (não vira estudo 168)
+
+- **API pública** (`nummus.robinhood.com/currency_pairs/`, sem login): 353 pares em USD, 94 negociáveis. O histórico (`api.robinhood.com/marketdata/forex/historicals/{id}/?interval=day&span=5year`) abre sem login, mas só vai até 12/2021, tem volume zero e preenche com velas `interpolated` antes do primeiro dado real.
+- **O primeiro candle real não é a estreia.** É a entrada no catálogo, muitas vezes em lote: 49 tokens em 27/02/2025 e mais de 150 entre 28/11 e 01/12/2025, quase todos ainda não negociáveis. Conferido contra notícias:
+  - XRP e PEPE: candle em 01/11/2024, estreia em 13/11/2024 (newsroom);
+  - SUI: candle em 08/07/2025, estreia em ~12/08/2025;
+  - HYPE: candle em 22/10/2025, estreia em 23/10/2025;
+  - TON (código GRAM): candle em 20/11/2024, estreia em 28/08/2025.
+- **EUA e UE misturados:** o resumo de 2025 da Robinhood fala em "mais de 45 ativos" nos EUA e "mais de 65" na UE. Os 94 negociáveis da API incluem os da UE, e a API não diz a região.
+- **Sem fonte de datas:** as estreias são anunciadas em posts no X (@RobinhoodApp, sem acesso grátis) e em notícias esparsas que se contradizem (uma diz que HYPE, SOL, ADA e XRP estrearam juntos em 10/2025, o que é falso).
+- **Amostra provável mesmo com as datas reconstruídas à mão:** ~35 estreias nos EUA de 2022 a 2026, sem contar BTC, ETH, as moedas antigas e as stablecoins, em lotes no mesmo dia (04/2022, 11/2024, 03/2025, 10/2025). Isso dá menos de 30 datas independentes. Ainda há sobreposição com as estreias da Coinbase do 166 (PEPE, por exemplo). **SEM AMOSTRA.**
+
+Próximo número livre continua 168.
