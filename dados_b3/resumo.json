@@ -348,5 +348,10 @@
   "negocios_lidos": 5278157,
   "ignorados_acao": 1,
   "barras": 3318
+ },
+ "2026-12-21": {
+  "negocios_lidos": 5596431,
+  "ignorados_acao": 3,
+  "barras": 3658
  }
 }
