@@ -5,7 +5,7 @@
 > e vender no fechamento do 3º pregão do mês seguinte. Líquido = retorno do Ibovespa − CDI − 0.05%.
 > **Só reavaliar com 24 eventos fechados.**
 
-_Atualizado em 22/12/2026 14:06 (Brasília)._
+_Atualizado em 22/12/2026 15:06 (Brasília)._
 
 **Eventos fechados:** 0 de 24
 
