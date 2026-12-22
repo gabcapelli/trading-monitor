@@ -1,0 +1,31 @@
+trades 15660 (dev 8267, teste 7393) | pares com livro 238
+DESENVOLVIMENTO 2023-24: excesso bruto 'a favor do lado pesado' +0.043% -> teste opera A FAVOR
+  dev liquido (no sentido escolhido)         n= 8267 media -0.186% IC95 [-0.347, -0.017]
+  dev excesso                                n= 8267 media +0.043% IC95 [-0.088, +0.171]
+TESTE 2025-01 a 2026-11:
+  DECIDE liquido                             n= 7393 media -0.457% IC95 [-0.663, -0.254]
+  DECIDE excesso                             n= 7393 media -0.085% IC95 [-0.305, +0.122]
+  DECIDE excesso - placebo -720h             n= 7253 media -0.109% IC95 [-0.491, +0.289]
+  2025 liq medio -0.418% (n=3753) | 2026 liq medio -0.498% (n=3640)
+descritivos (teste, mesmo sentido):
+  so compras liq                             n= 3706 media -0.727% IC95 [-1.077, -0.393]
+  so vendas liq                              n= 3687 media -0.186% IC95 [-0.655, +0.247]
+  BTC+ETH liq                                n=  696 media -0.194% IC95 [-0.418, +0.027]
+  resto liq                                  n= 6697 media -0.485% IC95 [-0.710, -0.262]
+  mediana -0.278% | positivos 3469/7393 | pior -271.34 | melhor +114.11
+    2025 T1: n=1030 liq -0.395%
+    2025 T2: n= 736 liq -0.262%
+    2025 T3: n=1053 liq -0.567%
+    2025 T4: n= 934 liq -0.400%
+    2026 T1: n=1045 liq -0.440%
+    2026 T2: n=1070 liq -0.526%
+    2026 T3: n= 966 liq -0.878%
+    2026 T4: n= 559 liq +0.107%
+  imb a 2% liq                               n= 6721 media -0.325% IC95 [-0.598, -0.059]
+  imb a 2% excesso                           n= 6721 media -0.017% IC95 [-0.272, +0.224]
+  imb a 5% liq                               n= 5497 media -0.298% IC95 [-0.649, +0.063]
+  imb a 5% excesso                           n= 5497 media -0.073% IC95 [-0.376, +0.247]
+  saida em 4h liq                            n=18733 media -0.256% IC95 [-0.315, -0.197]
+  saida em 4h excesso                        n=18733 media -0.040% IC95 [-0.095, +0.014]
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA

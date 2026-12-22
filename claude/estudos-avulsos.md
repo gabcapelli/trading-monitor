@@ -2950,6 +2950,23 @@ Tentativa única, log em `claude/estudo170.log`. Dos 233 eventos, 204 tinham per
 
 Não refazer com outro limiar, horizonte ou subconjunto de redes. Próximo número livre: 172.
 
+
+### Resultado do 169 (22/12/2026): NÃO PASSA (falha nos 4 critérios)
+
+Log `claude/estudo169.log`. São 15.660 trades em 238 pares (8.267 no desenvolvimento e 7.393 no teste). No desenvolvimento, o excesso "a favor do lado pesado" deu +0,043% (IC [−0,088, +0,171]), quase zero. Pela regra, o teste operou a favor.
+
+| Teste 2025-01 a 2026-11 | Média | IC95 |
+|---|---|---|
+| **Líquido** | **−0,457%** | [−0,663, −0,254] |
+| Excesso sobre o top 20 | −0,085% | [−0,305, +0,122] |
+| Excesso − placebo −720h | −0,109% | [−0,491, +0,289] |
+| 2025 / 2026 | −0,418% / −0,498% | |
+
+- **Leitura:** o desequilíbrio do livro a ±1% não prevê o retorno de 24h, nem a favor nem contra. O excesso fica em zero, e o líquido é negativo porque o custo e a direção pagam sem compensação. 7 de 8 trimestres são negativos, e a mediana é −0,28% (3.469 de 7.393 positivos).
+- **Descritivos (não decidem):** só compras −0,73% e só vendas −0,19%. BTC+ETH −0,19% [−0,42, +0,03]. A 2% o excesso fica em −0,02%, a 5% em −0,07%, e com saída em 4h em −0,04% [−0,10, +0,01]. Zero em todos os níveis e prazos.
+- **Dado conferido:** os 3 trades extremos batem com a API da Binance. SIREN em 03/04/2026 subiu +266,32% vendido (o pior trade, −271%), MYX em 07/09/2025 +220,77% vendido, e SIREN em 27/03/2026 +113,72% comprado.
+- **Não variar** o nível, a janela do percentil ou o horizonte sobre 2023–26. O sentido contrário (o livro pesado de venda prevê alta, como no artigo do SNB de 2026) também não, porque seria escolha depois de ver o teste. O 172 usa o mesmo arquivo, mas com outra medida (o tamanho do livro, não o lado).
+
 ## 172. PRÉ-REGISTRO (22/12/2026, antes de baixar a profundidade e de cruzar com preço): saída dos formadores de mercado
 
 `monitor/replay_formadores.py` (regra congelada no docstring). Tentativa única.
