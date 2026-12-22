@@ -2789,3 +2789,19 @@ Rodada única com as datas corrigidas, log em `claude/estudo166.log`. No desenvo
 - Família "listagem em outra corretora": a Upbit (41, 109) e agora a Coinbase. O efeito de compra sumiu depois de 2021.
 
 Próximo número livre: 167.
+
+## Viabilidade de 21/12/2026, depois do 166: nenhuma ideia vira estudo 167
+
+- **Retirada da Seed Tag e da Monitoring Tag da Binance (comprar):** é o inverso do 37, a única entrada de anúncio que durou 24h. **SEM AMOSTRA:** só 11 avisos de 2024 a 2026 (~40 tokens), e a retirada vale no mesmo dia do aviso. Com o IC agrupado por aviso, 11 grupos não bastam. Recontar quando passar de 30 avisos (no ritmo atual, ~2029).
+- **Queima trimestral de BNB:** já descartada em 24/11. Não há fluxo de mercado (a Binance queima moedas que já são dela) nem data prévia exata.
+- **Sinal antes da abertura na Coinbase:** as velas de volume zero **não** mostram quando o par foi criado. A API completa com velas vazias qualquer intervalo pedido. Não há gatilho antes da abertura.
+- **Venda de 7 dias depois da abertura na Coinbase:** é a sobra descritiva do 166, escolhida depois de ver o dado, então só informativa.
+
+| Venda de 7 dias | Líquido | Excesso sobre o BTC | Excesso − placebo −30d |
+|---|---|---|---|
+| Teste (2023–26, n=64) | +6.39% [+1.24, +10.97] | +7.13% [+2.58, +11.41] | +3.66% [−2.87, +11.84] |
+| Desenvolvimento (2020–22, n=46) | −3.24% [−17.9, +9.5] | −2.54% | −0.64% |
+
+  Mesmo quadro do 158: rende vendido, mas não vence o placebo (deriva das alts), e no desenvolvimento perde. **Não vai para papel.**
+
+Próximo número livre continua 167.
