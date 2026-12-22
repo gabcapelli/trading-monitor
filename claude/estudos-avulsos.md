@@ -2916,3 +2916,19 @@ Família vencimento encerrada (118, 122, 124 e 168). Não rodar o ETH como estud
 - **Passa se** (IC95 por evento): líquido > 0; excesso sobre 14 dias médios do BTC > 0; e líquido médio positivo em 2018–21 e em 2022–26.
 - **Descritivos:** limiares 10 e 25, horizontes 7 e 30 dias, venda na ganância ≥ 80 (só 23 eventos).
 - **Expectativa:** baixa. É sentimento da multidão, como a proporção de comprados e vendidos e o funding (27, 70, 71), que nunca passaram.
+
+### Resultado do 171 (22/12/2026): NÃO PASSA (falha nos 3 critérios)
+
+Tentativa única, log em `claude/estudo171.log`. 67 trades (o evento de 12/2026 ficou sem 14 dias).
+
+| Medida | Média | IC95 |
+|---|---|---|
+| **Líquido 14d** | **+0.19%** | [−2.80, +3.33] |
+| Excesso sobre 14 dias médios | −1.10% | [−4.10, +2.04] |
+| 2018–2021 | +2.74% | [−2.21, +7.71] |
+| **2022–2026** | **−2.29%** | [−5.89, +1.13] |
+
+- **Leitura:** comprar no medo extremo rende menos que um dia qualquer. Funcionou até 2021 e virou depois (2022 −2.6%, 2026 −4.8%), como a virada do mês do 164. A mediana é −0.25%, com 32 de 67 positivos.
+- **Descritivos:** medo ≤ 10 dá +4.84% [−1.6, +12.7] (n=24), com IC largo, e ≤ 25 dá excesso −2.31%. Com 7 e 30 dias, o excesso é negativo. Vender na ganância ≥ 80 perde −5.4% (n=23): ganância extrema seguiu subindo.
+
+Família sentimento encerrada (27, 70, 71, 171). Não refazer com outro limiar ou horizonte. Próximo número livre: 172.

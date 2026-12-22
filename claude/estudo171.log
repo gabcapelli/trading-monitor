@@ -1,0 +1,27 @@
+eventos 68 | trades 67
+  DECIDE liquido 14d                   n= 67 media  +0.19% IC95 [ -2.80,  +3.33]
+  DECIDE excesso                       n= 67 media  -1.10% IC95 [ -4.10,  +2.04]
+  2018-2021 liquido                    n= 33 media  +2.74% IC95 [ -2.21,  +7.71]
+  2022-2026 liquido                    n= 34 media  -2.29% IC95 [ -5.89,  +1.13]
+descritivos:
+  medo <= 10 liq                       n= 24 media  +4.84% IC95 [ -1.61, +12.72]
+  medo <= 10 excesso                   n= 24 media  +4.05% IC95 [ -2.33, +11.83]
+  medo <= 25 liq                       n= 88 media  -0.36% IC95 [ -3.17,  +2.30]
+  medo <= 25 excesso                   n= 88 media  -2.31% IC95 [ -5.13,  +0.35]
+  7 dias liq                           n= 67 media  +0.04% IC95 [ -2.76,  +2.59]
+  7 dias excesso                       n= 67 media  -0.45% IC95 [ -3.25,  +2.11]
+  30 dias liq                          n= 66 media  +1.73% IC95 [ -2.38,  +5.65]
+  30 dias excesso                      n= 66 media  -1.99% IC95 [ -6.11,  +1.94]
+  venda ganancia >= 80 liq             n= 23 media  -5.43% IC95 [-12.02,  +1.02]
+  venda ganancia >= 80 excesso         n= 23 media  -5.73% IC95 [-12.54,  +0.97]
+    2018: n=12 liq  +0.91% positivos 5
+    2019: n=10 liq  +3.13% positivos 4
+    2020: n= 4 liq  +4.21% positivos 3
+    2021: n= 7 liq  +4.50% positivos 4
+    2022: n=16 liq  -2.58% positivos 9
+    2024: n= 1 liq  +7.77% positivos 1
+    2025: n= 6 liq  +1.34% positivos 3
+    2026: n=11 liq  -4.76% positivos 3
+  mediana -0.25% | positivos 32/67 | pior -29.0 | melhor +35.7
+criterios: [False, False, False] 
+DECISAO: NAO PASSA
