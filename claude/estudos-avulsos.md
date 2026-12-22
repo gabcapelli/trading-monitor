@@ -2906,3 +2906,13 @@ Família vencimento encerrada (118, 122, 124 e 168). Não rodar o ETH como estud
 - **Trade:** compra o perp do token nativo na abertura de t + 25h (um dia de folga para a DefiLlama publicar) e vende 7 dias depois. Exige perp listado há 7 dias ou mais, custo de 0.18% e funding real.
 - **Passa se** (bootstrap por semana, IC95): líquido > 0; excesso sobre o BTC > 0; excesso − placebo −30d > 0; e líquido médio positivo em 2020–23 e em 2024–26.
 - **Riscos conhecidos:** a DefiLlama passar a contar uma stablecoin nova cria salto falso (dilui o efeito, não o cria), e o dinheiro pode entrar depois de o token já ter subido, o que o placebo mede.
+
+## 171. PRÉ-REGISTRO (22/12/2026, antes de cruzar o índice com qualquer preço): medo extremo no índice de Medo e Ganância, comprar BTC por 14 dias
+
+`monitor/replay_medo_ganancia.py` (regra congelada no docstring). Dado novo: `api.alternative.me/fng`, diário desde 02/2018 (cache `monitor/cache_anuncios/medo_ganancia.json`).
+- **Mecanismo:** no medo extremo vende quem precisa; depois que os vendedores forçados saem, o preço volta.
+- **Evento:** índice ≤ 20, primeiro dia, no máximo um a cada 14 dias. O limiar foi escolhido pela contagem, sem preço: 68 eventos (≤ 15 daria 39). Fica dentro da faixa "medo extremo" do próprio índice (< 25).
+- **Trade:** compra BTC à 01:00 UTC do dia e vende 14 dias depois, custo de 0.18% e funding.
+- **Passa se** (IC95 por evento): líquido > 0; excesso sobre 14 dias médios do BTC > 0; e líquido médio positivo em 2018–21 e em 2022–26.
+- **Descritivos:** limiares 10 e 25, horizontes 7 e 30 dias, venda na ganância ≥ 80 (só 23 eventos).
+- **Expectativa:** baixa. É sentimento da multidão, como a proporção de comprados e vendidos e o funding (27, 70, 71), que nunca passaram.
