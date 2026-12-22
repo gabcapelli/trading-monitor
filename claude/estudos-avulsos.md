@@ -2824,3 +2824,21 @@ Próximo número livre continua 167.
 - **Passa se** (bootstrap por evento, IC95): líquido > 0; excesso sobre 14 dias médios do BTC fora das janelas > 0; excesso do evento − excesso do controle > 0; e líquido médio positivo em 2017–21 e em 2022–26.
 - **Descritivos:** limiar de +8%, horizonte de 7 dias, por ano, mediana e pior trade.
 - **Expectativa:** baixa. O BTC oscila ~10% em 2 semanas, e com ~70 eventos o efeito precisaria passar de ~1,5% para aparecer.
+
+### Resultado do 167 (22/12/2026): NÃO PASSA (falha nos 4 critérios)
+
+Tentativa única, log em `claude/estudo167.log`. 71 eventos (o de 12/12/2026 ficou de fora, sem 14 dias) e 79 no controle.
+
+| Medida | Média | IC95 |
+|---|---|---|
+| **Líquido (vendido 14d)** | **−1.43%** | [−5.16, +2.23] |
+| Excesso sobre 14 dias médios | +0.25% | [−3.48, +3.93] |
+| Excesso evento − controle | +1.44% | [−3.65, +6.64] |
+| 2017–2021 | −1.56% | [−6.92, +3.63] |
+| 2022–2026 | −1.22% | [−6.09, +3.37] |
+
+- **Leitura:** não há venda de mineradores visível no preço depois de um ajuste grande. O excesso fica em zero, os anos se alternam sem padrão (2024 −12%, 2026 +5%), mediana de +0.43% e 38 de 71 positivos. A diferença para o controle tem o sinal esperado, mas é ruído (IC de ±5%).
+- **Descritivos:** ajustes de +8% ou mais dão +0.63% [−6.0, +6.8] (n=32); com 7 dias, +0.11% líquido e +1.05% de excesso, ambos com IC cruzando zero.
+- **Conferência:** os 3 trades extremos (02/2018 −47%, 12/2017 −35% e +29%) batem com a API da Binance.
+
+Família mineração encerrada (hash ribbons sem amostra em 15/12; ajuste de dificuldade aqui). Não refazer com outro limiar, horizonte ou ajustes negativos comprados. Próximo número livre: 168.
