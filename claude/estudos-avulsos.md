@@ -2949,3 +2949,16 @@ Tentativa única, log em `claude/estudo170.log`. Dos 233 eventos, 204 tinham per
 - **Conferência:** o melhor trade (MATIC 23/04/2021, +160.2%) e o pior (APT 16/12/2024, −35.8%) batem com a API da Binance.
 
 Não refazer com outro limiar, horizonte ou subconjunto de redes. Próximo número livre: 172.
+
+## 172. PRÉ-REGISTRO (22/12/2026, antes de baixar a profundidade e de cruzar com preço): saída dos formadores de mercado
+
+`monitor/replay_formadores.py` (regra congelada no docstring). Tentativa única.
+- **Hipótese:** quando a profundidade do livro de um token cai pela metade em relação ao próprio histórico, bem mais que a dos outros grandes e sem o preço ter desabado, é sinal de que o formador de mercado está saindo. O token rende pior depois. O sentido é fixo: **vender**.
+- **Dado:** o mesmo `bookDepth` do 169. O 169 só guardou o desequilíbrio, então aqui se baixa de novo e se guarda a profundidade diária P(d) = média de N(−1%) + N(+1%) em dólares (53.357 arquivos-dia, ~3,5h).
+- **Universo:** os 20 maiores perpétuos de cada dia (ranking do 169).
+- **Sinal ao fim do dia d:** R = média de P em d−6..d ÷ mediana de P em d−66..d−7. R_rel = R ÷ mediana do R dos outros pares do top 20. Dispara com R_rel ≤ 0,5 e preço de 7 dias entre −10% e +10%.
+- **Trade:** vende em d+1 01:00 UTC e recompra 7 dias depois. Um trade aberto por par, custo de 0,18% e funding real. Excesso sobre a média dos outros pares do top 20. Placebo: o mesmo trade 720h antes.
+- **Amostra:** entradas de 15/03/2023 a 23/11/2026. Com n < 30, fica SEM AMOSTRA.
+- **Passa se:** líquido, excesso e excesso − placebo com IC95 inteiro acima de zero, e líquido médio positivo em 2023–24 e em 2025–26.
+- **Descritivos (não decidem):** limiar de 0,67, saída em 3 dias, sem o filtro de preço, profundidade a 2%, o inverso (comprar com R_rel ≥ 2) e BTC+ETH contra o resto.
+- **Ressalva fixa:** no top 20 o formador raramente sai, então pode faltar amostra ou o efeito ser pequeno.
