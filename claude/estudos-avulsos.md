@@ -2868,3 +2868,20 @@ Próximo número livre continua 168.
 - **Passa se** (bootstrap por evento, IC95): líquido > 0; vencimento − placebo > 0; e líquido médio positivo em 2018–21 e em 2022–26.
 - **Descritivos:** saída em 1h e 24h, só trimestrais, |janela| ≥ 0.5%, ETH (desde 02/2021), por ano.
 - **Expectativa:** baixa. Um efeito intradiário em major costuma dar ~0.09% bruto (56, 77, 78, 160), e o custo é de 0.18%.
+
+### Resultado do 168 (22/12/2026): NÃO PASSA (falha em 2 de 3 critérios)
+
+Tentativa única, log em `claude/estudo168.log`. 107 vencimentos e 357 sextas de placebo.
+
+| Medida | Média | IC95 |
+|---|---|---|
+| **Líquido BTC 4h** | **+0.12%** | [−0.23, +0.45] |
+| Bruto BTC 4h | +0.30% | [−0.05, +0.62] |
+| Vencimento − placebo | +0.24% | [−0.15, +0.60] |
+| 2018–2021 / 2022–2026 | +0.12% / +0.12% | ambos cruzam zero |
+
+- **Leitura:** a reversão tem o sinal esperado e o bruto (+0.30%) é maior que o de costume para um efeito intradiário em major (~0.09%). Mas o custo leva metade, e nada se separa de zero nem do placebo. A janela do vencimento se move só um pouco mais que a das outras sextas (|0.72%| contra |0.66%|).
+- **Descritivos (não decidem):** 1h dá −0.00% (vencimento − placebo +0.23% [−0.01, +0.45]); 24h dá −0.32%; trimestrais +0.11% (n=35); |janela| ≥ 0.5% +0.25% (n=54). No ETH, +0.16% líquido, e o vencimento − placebo dá +0.50% [+0.09, +0.90]. Esse é o único IC acima de zero, num descritivo escolhido sem correção, e o líquido absoluto continua cruzando zero.
+- **Conferência:** o pior trade (25/10/2019, −12.6%, disparada da China) e o 2º pior (23/02/2018) batem com a API da Binance.
+
+Família vencimento encerrada (118, 122, 124 e 168). Não rodar o ETH como estudo novo nem trocar o horizonte sobre estes vencimentos. Próximo número livre: 169.

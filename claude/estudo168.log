@@ -1,0 +1,29 @@
+vencimentos 107 de 107 (2018-01-26 a 2026-11-27) | sextas placebo 357
+  |r_janela| medio: vencimento 0.717% | placebo 0.662%
+  DECIDE liquido BTC 4h                    n=107 media +0.122% IC95 [-0.232, +0.445]
+  bruto BTC 4h (desc.)                     n=107 media +0.302% IC95 [-0.052, +0.621]
+  placebo liquido 4h                       n=357 media -0.118% IC95 [-0.257, +0.022]
+  DECIDE vencimento - placebo                    media +0.240% IC95 [-0.150, +0.597]
+  2018-2021 liquido                        n= 48 media +0.120% IC95 [-0.619, +0.808]
+  2022-2026 liquido                        n= 59 media +0.124% IC95 [-0.114, +0.366]
+descritivos:
+  BTC 1h liquido                           n=107 media -0.003% IC95 [-0.233, +0.202]
+  BTC 1h vencimento - placebo                    media +0.230% IC95 [-0.012, +0.448]
+  BTC 24h liquido                          n=107 media -0.321% IC95 [-0.936, +0.232]
+  BTC 24h vencimento - placebo                   media -0.163% IC95 [-0.811, +0.450]
+  BTC 4h trimestrais                       n= 35 media +0.108% IC95 [-0.208, +0.471]
+  BTC 4h |r_janela| >= 0.5%                n= 54 media +0.249% IC95 [-0.059, +0.581]
+  ETH 4h liquido                           n= 70 media +0.161% IC95 [-0.176, +0.498]
+  ETH 4h vencimento - placebo                    media +0.501% IC95 [+0.085, +0.902]
+    2018: n=12 liq +0.131% positivos 7
+    2019: n=12 liq -0.785% positivos 8
+    2020: n=12 liq +0.106% positivos 5
+    2021: n=12 liq +1.028% positivos 7
+    2022: n=12 liq -0.231% positivos 5
+    2023: n=12 liq +0.086% positivos 6
+    2024: n=12 liq +0.041% positivos 7
+    2025: n=12 liq +0.296% positivos 6
+    2026: n=11 liq +0.457% positivos 7
+  mediana +0.102% | positivos 58/107 | pior -12.59 | melhor +7.55
+criterios: [False, False, True] 
+DECISAO: NAO PASSA
