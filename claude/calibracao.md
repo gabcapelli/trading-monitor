@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-23 02:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-23 03:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -26,7 +26,7 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| XRP/USDT | B | compra | nao | proximo | 5.75 | 1.09 | aberto | — | — | — | 2026-12-23 02:06 |
+| XRP/USDT | B | compra | nao | proximo | 5.75 | 1.09 | aberto | 0.8 | 0.065 | — | 2026-12-23 02:06 |
 | SOL/USDT | B | venda | nao | proximo | 2.04 | 0.05 | +0.05 | 0.619 | 0.129 | 1 | 2026-12-23 01:06 |
 | BTC/USDT | B | venda | nao | proximo | 4.71 | 1.37 | aberto | 0.656 | 1.161 | — | 2026-12-22 23:06 |
 | SOL/USDT | B | venda | nao | proximo | 3.54 | 0.16 | +0.16 | 0.132 | 1.48 | 1 | 2026-12-22 23:06 |
