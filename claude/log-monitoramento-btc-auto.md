@@ -4,16 +4,6 @@
 
 | Data/Hora (BRT) | Par | Close 1h | High/Low 1h | Close 4h | Swing 1h ref | ATR 1h | Funding | Zona ativa | Status checklist |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-20 23:06 | BTC-USDT-SWAP | 46070.5 | 46111.0/45734.4 | 46421.0 | res 46998.7 (ha 7 candles) | 512.71 | 0.0022% | B/compra@45610.7 (0t/3c) | zona_mapeada_setup_B |
-| 2026-12-20 23:06 | ETH-USDT-SWAP | 1518.5 | 1523.9/1509.2 | 1541.0 | res 1559.0 (ha 5 candles) | 19.93 | 0.0006% | — | sem_zona |
-| 2026-12-20 23:06 | SOL-USDT-SWAP | 59.05 | 59.13/58.48 | 59.46 | res 60.62 (ha 5 candles) | 0.80429 | 0.0062% | — | sem_zona |
-| 2026-12-20 23:06 | XRP-USDT-SWAP | 0.77040 | 0.77140/0.76620 | 0.77790 | res 0.79050 (ha 7 candles) | 0.00867 | 0.0026% | B/compra@0.77370 (0t/0c) | zona_mapeada_setup_B |
-| 2026-12-20 23:06 | DOGE-USDT-SWAP | 0.04826 | 0.04828/0.04787 | 0.04881 | res 0.04988 (ha 7 candles) | 0.00070 | 0.0100% | — | confirmado_calibracao_setup_B |
-| 2026-12-20 23:06 | ARB-USDT-SWAP | 0.10930 | 0.10939/0.10864 | 0.10997 | res 0.11771 (ha 12 candles) | 0.00194 | 0.0019% | — | sem_zona |
-| 2026-12-20 23:06 | WLD-USDT-SWAP | 0.23930 | 0.23990/0.23760 | 0.24330 | — | 0.00474 | 0.0024% | — | sem_zona |
-| 2026-12-20 23:06 | SUI-USDT-SWAP | 0.58180 | 0.58230/0.57520 | 0.58480 | res 0.60730 (ha 12 candles) | 0.00764 | 0.0100% | — | descartado_rr_baixo_setup_B |
-| 2026-12-20 23:06 | UNI-USDT-SWAP | 4.3900 | 4.3970/4.3590 | 4.4110 | res 4.6230 (ha 12 candles) | 0.05836 | 0.0061% | — | sem_zona |
-| 2026-12-20 23:06 | LINK-USDT-SWAP | 7.7950 | 7.8050/7.7490 | 7.8580 | res 7.9850 (ha 5 candles) | 0.08957 | 0.0100% | — | sem_zona |
 | 2026-12-21 00:06 | BTC-USDT-SWAP | 45621.3 | 46213.9/45474.0 | 46421.0 | res 46998.7 (ha 8 candles) | 552.64 | 0.0019% | B/compra@45610.7 (1t/0c) | zona_mapeada_setup_B |
 | 2026-12-21 00:06 | ETH-USDT-SWAP | 1497.6 | 1521.4/1492.1 | 1541.0 | res 1559.0 (ha 6 candles) | 21.38 | 0.0002% | — | sem_zona |
 | 2026-12-21 00:06 | SOL-USDT-SWAP | 58.76 | 59.23/58.58 | 59.46 | res 60.62 (ha 6 candles) | 0.82500 | 0.0078% | — | sem_zona |
@@ -484,3 +474,13 @@
 | 2026-12-22 22:06 | SUI-USDT-SWAP | 0.56870 | 0.57810/0.56720 | 0.57750 | res 0.56270 (ha 13 candles) | 0.00911 | 0.0100% | A/compra@0.56270 (0t/3c) | zona_mapeada_setup_A |
 | 2026-12-22 22:06 | UNI-USDT-SWAP | 4.3060 | 4.3860/4.2950 | 4.3750 | — | 0.07507 | 0.0076% | B/compra@4.4070 (0t/1c) | zona_mapeada_setup_B |
 | 2026-12-22 22:06 | LINK-USDT-SWAP | 7.7660 | 7.8850/7.7540 | 7.8710 | sup 7.4740 (ha 6 candles) | 0.11286 | 0.0100% | B/venda@7.6920 (0t/0c) | zona_mapeada_setup_B |
+| 2026-12-22 23:06 | BTC-USDT-SWAP | 47219.5 | 47634.9/47065.0 | 48024.7 | — | 708.97 | 0.0100% | — | descartado_rr_baixo_setup_B |
+| 2026-12-22 23:06 | ETH-USDT-SWAP | 1524.0 | 1530.0/1516.1 | 1546.3 | sup 1455.5 (ha 8 candles) | 21.77 | 0.0100% | — | invalidado_setup_B |
+| 2026-12-22 23:06 | SOL-USDT-SWAP | 58.92 | 59.43/58.64 | 60.39 | sup 56.77 (ha 8 candles) | 0.98000 | 0.0100% | — | descartado_rr_baixo_setup_B |
+| 2026-12-22 23:06 | XRP-USDT-SWAP | 0.76770 | 0.77290/0.76510 | 0.77910 | — | 0.01044 | 0.0100% | B/venda@0.76180 (0t/0c) | zona_mapeada_setup_B |
+| 2026-12-22 23:06 | DOGE-USDT-SWAP | 0.04988 | 0.05021/0.04959 | 0.05121 | res 0.05258 (ha 3 candles) | 0.00086 | 0.0100% | — | zona_expirada_setup_B |
+| 2026-12-22 23:06 | ARB-USDT-SWAP | 0.10545 | 0.10667/0.10472 | 0.10804 | res 0.11150 (ha 3 candles) | 0.00204 | 0.0068% | A/compra@0.10288 (0t/5c) | zona_mapeada_setup_A |
+| 2026-12-22 23:06 | WLD-USDT-SWAP | 0.24590 | 0.24630/0.24330 | 0.24870 | res 0.26820 (ha 14 candles) | 0.00579 | -0.0402% | — | sem_zona |
+| 2026-12-22 23:06 | SUI-USDT-SWAP | 0.56360 | 0.56890/0.55980 | 0.57750 | res 0.59620 (ha 3 candles) | 0.00926 | 0.0100% | A/compra@0.56270 (1t/0c) | zona_mapeada_setup_A |
+| 2026-12-22 23:06 | UNI-USDT-SWAP | 4.2760 | 4.3070/4.2460 | 4.3750 | — | 0.07436 | 0.0006% | B/compra@4.4070 (0t/2c) | zona_mapeada_setup_B |
+| 2026-12-22 23:06 | LINK-USDT-SWAP | 7.7080 | 7.7670/7.6780 | 7.8710 | sup 7.4740 (ha 7 candles) | 0.11257 | 0.0093% | — | descartado_rr_baixo_setup_B |
