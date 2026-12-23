@@ -6,7 +6,7 @@
 > **Regra escolhida depois de ver o dado** (descritivo do estudo 108); só vale o que for medido aqui.
 > **Só reavaliar com 30 trades fechados.**
 
-_Atualizado em 23/12/2026 07:06 (Brasília)._
+_Atualizado em 23/12/2026 08:06 (Brasília)._
 
 **Trades fechados:** 1 de 30 (3%)
 
@@ -21,6 +21,7 @@ _Conferência de 21/12/2026 (`replay_competicao_placebo.py`, 50 dos 78 com place
 |---|---|---|---|---|
 | XNY | aberto | 16/12/2026 08:06 | 0.003671 | 30/12/2026 10:00 |
 | ZEST | aberto | 17/12/2026 08:06 | 0.09167 | 31/12/2026 10:00 |
+| TRUST | aberto | 23/12/2026 08:06 | 0.08078 | 06/01/2027 10:00 |
 
 | Token | Venda | Bruto | Funding | Líquido | Excesso | Placebo −30d |
 |---|---|---|---|---|---|---|

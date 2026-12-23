@@ -107,7 +107,8 @@
   293039,
   293058,
   293078,
-  293082
+  293082,
+  293114
  ],
  "trades": {
   "291880": {
@@ -163,6 +164,18 @@
    "saida_ts": 1798722000000,
    "sym": "ZESTUSDT",
    "p_in": 0.09167
+  },
+  "293114": {
+   "anuncio_id": 293114,
+   "code": "6495b0b445664034839ad779ad9b4cd6",
+   "titulo": "Binance Alpha Trading Competition: Trade Intuition (TRUST) and Share $200K Worth of Rewards (2026-12-23)",
+   "release": 1798023606410,
+   "token": "TRUST",
+   "status": "aberto",
+   "entrada_ts": 1798023960000,
+   "saida_ts": 1799240400000,
+   "sym": "TRUSTUSDT",
+   "p_in": 0.08078
   }
  }
 }
