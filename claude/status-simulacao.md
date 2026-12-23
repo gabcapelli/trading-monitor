@@ -1,4 +1,4 @@
-# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-23 14:06 BRT
+# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2026-12-23 15:06 BRT
 
 > Gerado por `monitor/fetch_and_check.py` via GitHub Actions, sem chamar a API do Claude. Registra fatos objetivos; a interpretacao qualitativa fica a seu criterio (ou cole este arquivo + o log numa conversa do Claude).
 
@@ -8,13 +8,13 @@
 
 | Par | Tendencia 4h | Close 1h | Funding | Zona / setup candidato | Status |
 |---|---|---|---|---|---|
-| BTC/USDT | alta | 46737.1 | 0.0100% | — | sem_zona |
-| ETH/USDT | lateral | 1502.0 | 0.0049% | Setup B (venda) 1505.2-1512.2 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
-| SOL/USDT | lateral | 58.57 | 0.0040% | Setup B (venda) 58.49-58.79 (2/3 toques, 0/8 candles) | zona_mapeada_setup_B |
-| XRP/USDT | lateral | 0.76190 | 0.0100% | — | sem_zona |
-| DOGE/USDT | alta | 0.04861 | 0.0092% | — | sem_zona |
-| ARB/USDT | baixa | 0.10497 | 0.0017% | — | invalidado_setup_B |
-| WLD/USDT | alta | 0.25560 | -0.0271% | — | sem_zona |
-| SUI/USDT | baixa | 0.56250 | -0.0063% | — | sem_zona |
-| UNI/USDT | baixa | 4.2780 | 0.0056% | — | sem_zona |
-| LINK/USDT | lateral | 7.6410 | 0.0100% | Setup B (venda) 7.6533-7.6887 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| BTC/USDT | alta | 46922.6 | 0.0092% | — | sem_zona |
+| ETH/USDT | lateral | 1513.8 | 0.0067% | — | invalidado_setup_B |
+| SOL/USDT | lateral | 59.04 | 0.0039% | — | invalidado_setup_B |
+| XRP/USDT | lateral | 0.76670 | 0.0100% | — | sem_zona |
+| DOGE/USDT | alta | 0.04899 | 0.0091% | — | sem_zona |
+| ARB/USDT | baixa | 0.10697 | 0.0033% | Setup B (venda) 0.10695-0.10777 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
+| WLD/USDT | alta | 0.26480 | -0.0208% | Setup A (compra) 0.25534-0.25806 (0/3 toques, 0/8 candles) | zona_mapeada_setup_A |
+| SUI/USDT | baixa | 0.56910 | -0.0062% | — | sem_zona |
+| UNI/USDT | baixa | 4.3820 | 0.0080% | — | sem_zona |
+| LINK/USDT | lateral | 7.6760 | 0.0100% | Setup B (venda) 7.6533-7.6887 (1/3 toques, 0/8 candles) | zona_mapeada_setup_B |
