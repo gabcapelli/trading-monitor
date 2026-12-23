@@ -4,7 +4,7 @@
     "BTC-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1798038000000,
+      "last_1h_ts": 1798041600000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -18,9 +18,19 @@
       }
     },
     "ETH-USDT-SWAP": {
-      "status": "invalidado_setup_B",
-      "zone": null,
-      "last_1h_ts": 1798038000000,
+      "status": "zona_mapeada_setup_B",
+      "zone": {
+        "setup": "B",
+        "direction": "venda",
+        "level": 1508.7,
+        "zone_low": 1505.236607142857,
+        "zone_high": 1512.163392857143,
+        "candles_since_creation": 0,
+        "touches": 0,
+        "created_at": 1798041600000,
+        "last_touch_ts": 1798041600000
+      },
+      "last_1h_ts": 1798041600000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -42,11 +52,11 @@
         "zone_low": 58.488392857142856,
         "zone_high": 58.791607142857146,
         "candles_since_creation": 0,
-        "touches": 1,
+        "touches": 2,
         "created_at": 1798034400000,
-        "last_touch_ts": 1798038000000
+        "last_touch_ts": 1798041600000
       },
-      "last_1h_ts": 1798038000000,
+      "last_1h_ts": 1798041600000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -62,7 +72,7 @@
     "XRP-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1798038000000,
+      "last_1h_ts": 1798041600000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "compra": {
@@ -78,7 +88,7 @@
     "DOGE-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1798038000000,
+      "last_1h_ts": 1798041600000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -92,24 +102,14 @@
       }
     },
     "ARB-USDT-SWAP": {
-      "status": "zona_mapeada_setup_B",
-      "zone": {
-        "setup": "B",
-        "direction": "venda",
-        "level": 0.10418,
-        "zone_low": 0.10376642857142857,
-        "zone_high": 0.10459357142857142,
-        "candles_since_creation": 0,
-        "touches": 1,
-        "created_at": 1798034400000,
-        "last_touch_ts": 1798038000000
-      },
-      "last_1h_ts": 1798038000000,
+      "status": "invalidado_setup_B",
+      "zone": null,
+      "last_1h_ts": 1798041600000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
-          "level": 0.10475,
-          "until_ts": 1798059600000
+          "level": 0.10418,
+          "until_ts": 1798070400000
         },
         "compra": {
           "level": 0.10724,
@@ -120,7 +120,7 @@
     "WLD-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1798038000000,
+      "last_1h_ts": 1798041600000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "compra": {
@@ -134,9 +134,9 @@
       }
     },
     "SUI-USDT-SWAP": {
-      "status": "invalidado_setup_B",
+      "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1798038000000,
+      "last_1h_ts": 1798041600000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -152,7 +152,7 @@
     "UNI-USDT-SWAP": {
       "status": "sem_zona",
       "zone": null,
-      "last_1h_ts": 1798038000000,
+      "last_1h_ts": 1798041600000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
@@ -166,9 +166,19 @@
       }
     },
     "LINK-USDT-SWAP": {
-      "status": "invalidado_setup_B",
-      "zone": null,
-      "last_1h_ts": 1798038000000,
+      "status": "zona_mapeada_setup_B",
+      "zone": {
+        "setup": "B",
+        "direction": "venda",
+        "level": 7.671,
+        "zone_low": 7.653267857142858,
+        "zone_high": 7.688732142857143,
+        "candles_since_creation": 0,
+        "touches": 0,
+        "created_at": 1798041600000,
+        "last_touch_ts": 1798041600000
+      },
+      "last_1h_ts": 1798041600000,
       "avisado_aberto_longo": false,
       "cooldowns": {
         "venda": {
