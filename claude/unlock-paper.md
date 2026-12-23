@@ -7,7 +7,7 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-22 (calendário de 2026-12-22)._
+_Atualizado em 2026-12-23 (calendário de 2026-12-23)._
 
 **Trades fechados:** 57 de 150 (38%)
 
@@ -22,12 +22,12 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | H | 2026-12-24 | 6.4% | 2026-12-17 | 0.004253 |
 | ALT | 2026-12-27 | 3.1% | 2026-12-20 | 0.003889 |
 | RESOLV | 2026-12-28 | 3.2% | 2026-12-21 | 0.01142 |
+| ZORA | 2026-12-30 | 2.8% | 2026-12-23 | 0.003771 |
 
 ## Próximas entradas (calendário atual)
 
 | Token | Desbloqueio | % da oferta | % insiders | Entrada prevista |
 |---|---|---|---|---|
-| ZORA | 2026-12-30 | 2.8% | 75% | 2026-12-23 |
 | GUN | 2026-12-31 | 5.8% | 77% | 2026-12-24 |
 | EIGEN | 2027-01-01 | 3.8% | 100% | 2026-12-25 |
 | MAV | 2027-01-01 | 4.0% | 84% | 2026-12-25 |

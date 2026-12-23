@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 22/12 20:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 22/12 21:07 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -10,7 +10,7 @@ _Nada pendente._
 
 | Estratégia | Abertos | Fechados | Média |
 |---|---|---|---|
-| [Desbloqueio](claude/unlock-paper.md) | 3 | 57/150 | +0.30% |
+| [Desbloqueio](claude/unlock-paper.md) | 4 | 57/150 | +0.30% |
 | [Perpétuo novo](claude/novos-paper.md) | 0 | 1/100 | +64.20% |
 | [Rompimento 48h](claude/continuacao-paper.md) · encerrado em 30/10/2026 | — | 33 | -9.12% |
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 2/24 | +6.19% |
@@ -28,24 +28,25 @@ _Nada pendente._
 
 <sub>Desde o fechamento das 21h (Brasília).</sub>
 
-- Competição: fechou BILL: líquido +13.71%
+- Desbloqueio: vendeu ZORA a 0.003771 (desbloqueio 30/12)
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003745 | -2.02% | vendido; saída 30/12 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.10596 | **-15.59%** | vendido; saída 31/12 10:00 |
-| Desbloqueio | RESOLV | 21/12 | 0.01142 | 0.00801 | **+29.86%** | com hedge +32.55%; recompra 28/12 |
-| Desbloqueio | H | 17/12 | 0.004253 | 0.004234 | +0.45% | com hedge +11.54%; recompra 24/12 |
-| Desbloqueio | ALT | 20/12 | 0.003889 | 0.003876 | +0.33% | com hedge +0.92%; recompra 27/12 |
+| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003742 | -1.93% | vendido; saída 30/12 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.10813 | **-17.96%** | vendido; saída 31/12 10:00 |
+| Desbloqueio | RESOLV | 21/12 | 0.01142 | 0.00783 | **+31.44%** | com hedge +32.24%; recompra 28/12 |
+| Desbloqueio | ALT | 20/12 | 0.003889 | 0.003813 | +1.95% | com hedge +0.70%; recompra 27/12 |
+| Desbloqueio | H | 17/12 | 0.004253 | 0.004172 | +1.90% | com hedge +10.96%; recompra 24/12 |
+| Desbloqueio | ZORA | 23/12 | 0.003771 | 0.003761 | +0.27% | com hedge -0.10%; recompra 30/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
 ## Próximos eventos
 
-- 23/12 · Desbloqueio: venda prevista de ZORA
 - 24/12 · Desbloqueio: recompra de H
+- 24/12 · Desbloqueio: venda prevista de GUN
 - 27/12 · Desbloqueio: recompra de ALT
 - 28/12 · Desbloqueio: recompra de RESOLV
 
