@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 24/12 00:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 24/12 01:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -13,7 +13,7 @@ _Nada pendente._
 | [Desbloqueio](claude/unlock-paper.md) | 4 | 58/150 | +0.43% |
 | [Perpétuo novo](claude/novos-paper.md) | 0 | 1/100 | +64.20% |
 | [Rompimento 48h](claude/continuacao-paper.md) · encerrado em 30/10/2026 | — | 33 | -9.12% |
-| [Monitoring Tag](claude/monitoring-paper.md) | 0 | 2/24 | +6.19% |
+| [Monitoring Tag](claude/monitoring-paper.md) | 7 | 2/24 | +6.19% |
 | [Launchpool](claude/launchpool-paper.md) | 0 | 0/20 | — |
 | [Airdrop / token novo](claude/airdrop-paper.md) | 0 | 0/30 | — |
 | [Competição de trading](claude/competicao-paper.md) | 3 | 1/30 | +13.71% |
@@ -30,27 +30,41 @@ _Nada pendente._
 
 - Desbloqueio: vendeu GUN a 0.001057 (desbloqueio 31/12)
 - Desbloqueio: recomprou H: puro +0.27%, com hedge +8.10%
+- Monitoring Tag: vendeu BB a 0.003657 (24/12 01:06)
+- Monitoring Tag: vendeu JOE a 0.02006 (24/12 01:06)
+- Monitoring Tag: vendeu MANTRA a 0.001193 (24/12 01:06)
+- Monitoring Tag: vendeu RVN a 0.0005876 (24/12 01:06)
+- Monitoring Tag: vendeu SAGA a 0.0114 (24/12 01:06)
+- Monitoring Tag: vendeu TNSR a 0.01266 (24/12 01:06)
+- Monitoring Tag: vendeu WAXP a 0.002895 (24/12 01:06)
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.07969 | +1.35% | vendido; saída 06/01 10:00 |
-| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003739 | -1.85% | vendido; saída 30/12 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.11269 | **-22.93%** | vendido; saída 31/12 10:00 |
-| Desbloqueio | RESOLV | 21/12 | 0.01142 | 0.00857 | **+24.96%** | com hedge +24.71%; recompra 28/12 |
-| Desbloqueio | ZORA | 23/12 | 0.003771 | 0.00356 | +5.60% | com hedge +4.25%; recompra 30/12 |
-| Desbloqueio | ALT | 20/12 | 0.003889 | 0.003827 | +1.59% | com hedge -0.71%; recompra 27/12 |
-| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001053 | +0.38% | com hedge +0.26%; recompra 31/12 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.0787 | +2.57% | vendido; saída 06/01 10:00 |
+| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003725 | -1.47% | vendido; saída 30/12 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.11393 | **-24.28%** | vendido; saída 31/12 10:00 |
+| Desbloqueio | RESOLV | 21/12 | 0.01142 | 0.00844 | **+26.09%** | com hedge +25.79%; recompra 28/12 |
+| Desbloqueio | ZORA | 23/12 | 0.003771 | 0.003555 | +5.73% | com hedge +4.33%; recompra 30/12 |
+| Desbloqueio | ALT | 20/12 | 0.003889 | 0.003826 | +1.62% | com hedge -0.73%; recompra 27/12 |
+| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001049 | +0.76% | com hedge +0.58%; recompra 31/12 |
+| Monitoring Tag | BB | 24/12 01:06 | 0.003657 | 0.003655 | +0.05% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | JOE | 24/12 01:06 | 0.02006 | 0.02007 | -0.05% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | WAXP | 24/12 01:06 | 0.002895 | 0.002898 | -0.10% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | MANTRA | 24/12 01:06 | 0.001193 | 0.001196 | -0.25% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | SAGA | 24/12 01:06 | 0.0114 | 0.01144 | -0.35% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | TNSR | 24/12 01:06 | 0.01266 | 0.01271 | -0.39% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | RVN | 24/12 01:06 | 0.0005876 | 0.000591 | -0.58% | vendido; saída 25/12 01:00 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
 ## Próximos eventos
 
 - 25/12 · Desbloqueio: venda prevista de EIGEN, MAV
-- 27/12 · Desbloqueio: recompra de ALT
-- 28/12 · Desbloqueio: recompra de RESOLV
-- 29/12 · Virada do mês: comprar WIN no fechamento
+- 25/12 · Monitoring Tag: saída de BB (25/12 01:00)
+- 25/12 · Monitoring Tag: saída de JOE (25/12 01:00)
+- 25/12 · Monitoring Tag: saída de MANTRA (25/12 01:00)
 
 ## Outros
 

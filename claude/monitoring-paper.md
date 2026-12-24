@@ -5,7 +5,7 @@
 > é detectado (5–65 min depois) e recomprar 24h após o anúncio. Custo 0.5% e funding real;
 > excesso sobre vender o BTC nos mesmos minutos. **Só reavaliar com 24 anúncios fechados.**
 
-_Atualizado em 24/12/2026 00:06 (Brasília)._
+_Atualizado em 24/12/2026 01:06 (Brasília)._
 
 ## Monitoring Tag (decide)
 
@@ -14,6 +14,16 @@ _Atualizado em 24/12/2026 00:06 (Brasília)._
 **Média por trade:** líquido +6.19% · excesso -0.04% · líquido positivo em 5/7
 
 _Referência do estudo 38 (entrando com 60 min): +3.4% líquido._
+
+| Token | Anúncio | Venda | Preço | Recompra |
+|---|---|---|---|---|
+| BBUSDT | 24/12/2026 01:00 | +6 min | 0.003657 | 25/12/2026 01:00 |
+| JOEUSDT | 24/12/2026 01:00 | +6 min | 0.02006 | 25/12/2026 01:00 |
+| MANTRAUSDT | 24/12/2026 01:00 | +6 min | 0.001193 | 25/12/2026 01:00 |
+| RVNUSDT | 24/12/2026 01:00 | +6 min | 0.0005876 | 25/12/2026 01:00 |
+| SAGAUSDT | 24/12/2026 01:00 | +6 min | 0.0114 | 25/12/2026 01:00 |
+| TNSRUSDT | 24/12/2026 01:00 | +6 min | 0.01266 | 25/12/2026 01:00 |
+| WAXPUSDT | 24/12/2026 01:00 | +6 min | 0.002895 | 25/12/2026 01:00 |
 
 | Token | Anúncio | Latência | Bruto | Funding | Líquido | Excesso |
 |---|---|---|---|---|---|---|
@@ -38,8 +48,9 @@ _Referência do estudo 38 (entrando com 60 min): +3.4% líquido._
 | MOVRUSDT | 08/12/2026 00:00 | 6 min | +3.68% | +0.005% | +3.18% | +5.80% |
 | EPICUSDT | 14/10/2026 03:00 | 6 min | +8.85% | +0.005% | +8.36% | +8.73% |
 
-<details><summary>Descartados (4)</summary>
+<details><summary>Descartados (5)</summary>
 
+- STRAX (principal, 24/12/2026 01:00): perpetuo nao negociando
 - GLMR (deslistagem, 08/12/2026 00:00): perpetuo nao negociando
 - GNS (deslistagem, 08/12/2026 00:00): sem perpetuo
 - MITO (principal, 20/11/2026 03:00): perpetuo nao negociando
