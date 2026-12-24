@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 24/12 13:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 24/12 14:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -43,21 +43,21 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.07784 | +3.64% | vendido; saída 06/01 10:00 |
-| Competição | APR | 24/12 08:06 | 0.02307 | 0.02317 | -0.43% | vendido; saída 07/01 10:00 |
-| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003754 | -2.26% | vendido; saída 30/12 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.1175 | **-28.18%** | vendido; saída 31/12 10:00 |
-| Desbloqueio | RESOLV | 21/12 | 0.01142 | 0.00794 | **+30.47%** | com hedge +33.44%; recompra 28/12 |
-| Desbloqueio | ZORA | 23/12 | 0.003771 | 0.003823 | -1.38% | com hedge +0.41%; recompra 30/12 |
-| Desbloqueio | ALT | 20/12 | 0.003889 | 0.003948 | -1.52% | com hedge -0.68%; recompra 27/12 |
-| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001078 | -1.99% | com hedge +1.09%; recompra 31/12 |
-| Monitoring Tag | JOE | 24/12 01:06 | 0.02006 | 0.01803 | **+10.12%** | vendido; saída 25/12 01:00 |
-| Monitoring Tag | SAGA | 24/12 01:06 | 0.0114 | 0.01138 | +0.18% | vendido; saída 25/12 01:00 |
-| Monitoring Tag | RVN | 24/12 01:06 | 0.0005876 | 0.0005883 | -0.12% | vendido; saída 25/12 01:00 |
-| Monitoring Tag | BB | 24/12 01:06 | 0.003657 | 0.003665 | -0.22% | vendido; saída 25/12 01:00 |
-| Monitoring Tag | MANTRA | 24/12 01:06 | 0.001193 | 0.001227 | -2.85% | vendido; saída 25/12 01:00 |
-| Monitoring Tag | TNSR | 24/12 01:06 | 0.01266 | 0.01311 | -3.55% | vendido; saída 25/12 01:00 |
-| Monitoring Tag | WAXP | 24/12 01:06 | 0.002895 | 0.003047 | -5.25% | vendido; saída 25/12 01:00 |
+| Competição | APR | 24/12 08:06 | 0.02307 | 0.02329 | -0.95% | vendido; saída 07/01 10:00 |
+| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003728 | -1.55% | vendido; saída 30/12 10:00 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.08408 | -4.09% | vendido; saída 06/01 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.11637 | **-26.94%** | vendido; saída 31/12 10:00 |
+| Desbloqueio | RESOLV | 21/12 | 0.01142 | 0.00812 | **+28.90%** | com hedge +32.12%; recompra 28/12 |
+| Desbloqueio | ALT | 20/12 | 0.003889 | 0.003949 | -1.54% | com hedge -0.45%; recompra 27/12 |
+| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001076 | -1.80% | com hedge +1.53%; recompra 31/12 |
+| Desbloqueio | ZORA | 23/12 | 0.003771 | 0.003845 | -1.96% | com hedge +0.07%; recompra 30/12 |
+| Monitoring Tag | JOE | 24/12 01:06 | 0.02006 | 0.01815 | +9.52% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | RVN | 24/12 01:06 | 0.0005876 | 0.0005823 | +0.90% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | SAGA | 24/12 01:06 | 0.0114 | 0.0113 | +0.88% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | BB | 24/12 01:06 | 0.003657 | 0.003649 | +0.22% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | MANTRA | 24/12 01:06 | 0.001193 | 0.001218 | -2.10% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | TNSR | 24/12 01:06 | 0.01266 | 0.0131 | -3.48% | vendido; saída 25/12 01:00 |
+| Monitoring Tag | WAXP | 24/12 01:06 | 0.002895 | 0.003016 | -4.18% | vendido; saída 25/12 01:00 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
