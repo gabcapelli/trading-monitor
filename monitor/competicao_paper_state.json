@@ -113,7 +113,8 @@
   293151,
   293172,
   293214,
-  293219
+  293219,
+  293233
  ],
  "trades": {
   "291880": {
@@ -181,6 +182,18 @@
    "saida_ts": 1799240400000,
    "sym": "TRUSTUSDT",
    "p_in": 0.08078
+  },
+  "293233": {
+   "anuncio_id": 293233,
+   "code": "2b19e6b993cd4370be0ada8fdb8c43fe",
+   "titulo": "Binance Alpha Trading Competition: Trade Capricorn (APR) and Share $200K Worth of Rewards (2026-12-24)",
+   "release": 1798110008033,
+   "token": "APR",
+   "status": "aberto",
+   "entrada_ts": 1798110360000,
+   "saida_ts": 1799326800000,
+   "sym": "APRUSDT",
+   "p_in": 0.02307
   }
  }
 }
