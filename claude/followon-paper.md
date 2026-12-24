@@ -7,7 +7,7 @@
 > ex-data e taxa real de aluguel (BTC) publicada pela B3 (`BTBLoanBalance`).
 > **Só reavaliar com 30 trades fechados.**
 
-_Atualizado em 23/12/2026 23:06 (Brasília)._
+_Atualizado em 24/12/2026 00:06 (Brasília)._
 
 **Trades fechados:** 0 de 30 (0%)
 
