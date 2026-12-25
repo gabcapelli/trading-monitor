@@ -5,28 +5,25 @@
 > é detectado (5–65 min depois) e recomprar 24h após o anúncio. Custo 0.5% e funding real;
 > excesso sobre vender o BTC nos mesmos minutos. **Só reavaliar com 24 anúncios fechados.**
 
-_Atualizado em 25/12/2026 00:06 (Brasília)._
+_Atualizado em 25/12/2026 01:06 (Brasília)._
 
 ## Monitoring Tag (decide)
 
-**Anúncios fechados:** 2 de 24 (8%) · trades fechados: 7
+**Anúncios fechados:** 3 de 24 (12%) · trades fechados: 14
 
-**Média por trade:** líquido +6.19% · excesso -0.04% · líquido positivo em 5/7
+**Média por trade:** líquido +3.39% · excesso +2.86% · líquido positivo em 8/14
 
 _Referência do estudo 38 (entrando com 60 min): +3.4% líquido._
 
-| Token | Anúncio | Venda | Preço | Recompra |
-|---|---|---|---|---|
-| BBUSDT | 24/12/2026 01:00 | +6 min | 0.003657 | 25/12/2026 01:00 |
-| JOEUSDT | 24/12/2026 01:00 | +6 min | 0.02006 | 25/12/2026 01:00 |
-| MANTRAUSDT | 24/12/2026 01:00 | +6 min | 0.001193 | 25/12/2026 01:00 |
-| RVNUSDT | 24/12/2026 01:00 | +6 min | 0.0005876 | 25/12/2026 01:00 |
-| SAGAUSDT | 24/12/2026 01:00 | +6 min | 0.0114 | 25/12/2026 01:00 |
-| TNSRUSDT | 24/12/2026 01:00 | +6 min | 0.01266 | 25/12/2026 01:00 |
-| WAXPUSDT | 24/12/2026 01:00 | +6 min | 0.002895 | 25/12/2026 01:00 |
-
 | Token | Anúncio | Latência | Bruto | Funding | Líquido | Excesso |
 |---|---|---|---|---|---|---|
+| BBUSDT | 24/12/2026 01:00 | 6 min | -0.90% | +0.025% | -1.38% | +3.79% |
+| JOEUSDT | 24/12/2026 01:00 | 6 min | +12.26% | +0.010% | +11.77% | +16.95% |
+| MANTRAUSDT | 24/12/2026 01:00 | 6 min | -2.35% | -0.082% | -2.93% | +2.34% |
+| RVNUSDT | 24/12/2026 01:00 | 6 min | +2.86% | +0.025% | +2.38% | +7.55% |
+| SAGAUSDT | 24/12/2026 01:00 | 6 min | +3.86% | +0.025% | +3.38% | +8.55% |
+| TNSRUSDT | 24/12/2026 01:00 | 6 min | -3.87% | +0.025% | -4.35% | +0.82% |
+| WAXPUSDT | 24/12/2026 01:00 | 6 min | -4.35% | +0.025% | -4.83% | +0.34% |
 | BANKUSDT | 20/11/2026 03:00 | 6 min | +11.56% | +0.030% | +11.09% | +1.80% |
 | INITUSDT | 20/11/2026 03:00 | 6 min | +12.18% | -1.336% | +10.34% | +2.42% |
 | ONEUSDT | 20/11/2026 03:00 | 6 min | +8.70% | +0.011% | +8.21% | -1.06% |

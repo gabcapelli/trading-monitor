@@ -495,13 +495,19 @@
    "titulo": "Binance Will Extend the Monitoring Tag to Include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR & WAXP on 2026-12-24",
    "release": 1798084808297,
    "detectado": 1798085160000,
-   "status": "aberto",
+   "status": "fechado",
    "sym": "BBUSDT",
    "entrada_ts": 1798085160000,
    "p_in": 0.003657,
    "btc_in": 47143.0,
    "latencia_min": 6,
-   "saida_ts": 1798171200000
+   "saida_ts": 1798171200000,
+   "p_out": 0.00369,
+   "btc_out": 49353.1,
+   "funding": 0.025,
+   "bruto": -0.9023789991796649,
+   "liq": -1.377378999179665,
+   "excesso": 3.785697703618207
   },
   "principal|JOE|293127": {
    "braco": "principal",
@@ -510,13 +516,19 @@
    "titulo": "Binance Will Extend the Monitoring Tag to Include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR & WAXP on 2026-12-24",
    "release": 1798084808297,
    "detectado": 1798085160000,
-   "status": "aberto",
+   "status": "fechado",
    "sym": "JOEUSDT",
    "entrada_ts": 1798085160000,
    "p_in": 0.02006,
    "btc_in": 47143.0,
    "latencia_min": 6,
-   "saida_ts": 1798171200000
+   "saida_ts": 1798171200000,
+   "p_out": 0.0176,
+   "btc_out": 49353.1,
+   "funding": 0.010453,
+   "bruto": 12.263210368893319,
+   "liq": 11.773663368893319,
+   "excesso": 16.95128707169119
   },
   "principal|MANTRA|293127": {
    "braco": "principal",
@@ -525,13 +537,19 @@
    "titulo": "Binance Will Extend the Monitoring Tag to Include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR & WAXP on 2026-12-24",
    "release": 1798084808297,
    "detectado": 1798085160000,
-   "status": "aberto",
+   "status": "fechado",
    "sym": "MANTRAUSDT",
    "entrada_ts": 1798085160000,
    "p_in": 0.001193,
    "btc_in": 47143.0,
    "latencia_min": 6,
-   "saida_ts": 1798171200000
+   "saida_ts": 1798171200000,
+   "p_out": 0.001221,
+   "btc_out": 49353.1,
+   "funding": -0.082008,
+   "bruto": -2.3470243084660503,
+   "liq": -2.9290323084660503,
+   "excesso": 2.3410523943318218
   },
   "principal|RVN|293127": {
    "braco": "principal",
@@ -540,13 +558,19 @@
    "titulo": "Binance Will Extend the Monitoring Tag to Include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR & WAXP on 2026-12-24",
    "release": 1798084808297,
    "detectado": 1798085160000,
-   "status": "aberto",
+   "status": "fechado",
    "sym": "RVNUSDT",
    "entrada_ts": 1798085160000,
    "p_in": 0.0005876,
    "btc_in": 47143.0,
    "latencia_min": 6,
-   "saida_ts": 1798171200000
+   "saida_ts": 1798171200000,
+   "p_out": 0.0005708,
+   "btc_out": 49353.1,
+   "funding": 0.025,
+   "bruto": 2.8590878148400223,
+   "liq": 2.384087814840022,
+   "excesso": 7.547164517637894
   },
   "principal|SAGA|293127": {
    "braco": "principal",
@@ -555,13 +579,19 @@
    "titulo": "Binance Will Extend the Monitoring Tag to Include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR & WAXP on 2026-12-24",
    "release": 1798084808297,
    "detectado": 1798085160000,
-   "status": "aberto",
+   "status": "fechado",
    "sym": "SAGAUSDT",
    "entrada_ts": 1798085160000,
    "p_in": 0.0114,
    "btc_in": 47143.0,
    "latencia_min": 6,
-   "saida_ts": 1798171200000
+   "saida_ts": 1798171200000,
+   "p_out": 0.01096,
+   "btc_out": 49353.1,
+   "funding": 0.025,
+   "bruto": 3.8596491228070295,
+   "liq": 3.3846491228070295,
+   "excesso": 8.547725825604902
   },
   "principal|TNSR|293127": {
    "braco": "principal",
@@ -570,13 +600,19 @@
    "titulo": "Binance Will Extend the Monitoring Tag to Include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR & WAXP on 2026-12-24",
    "release": 1798084808297,
    "detectado": 1798085160000,
-   "status": "aberto",
+   "status": "fechado",
    "sym": "TNSRUSDT",
    "entrada_ts": 1798085160000,
    "p_in": 0.01266,
    "btc_in": 47143.0,
    "latencia_min": 6,
-   "saida_ts": 1798171200000
+   "saida_ts": 1798171200000,
+   "p_out": 0.01315,
+   "btc_out": 49353.1,
+   "funding": 0.025,
+   "bruto": -3.870458135860977,
+   "liq": -4.3454581358609765,
+   "excesso": 0.8176185669368952
   },
   "principal|WAXP|293127": {
    "braco": "principal",
@@ -585,13 +621,19 @@
    "titulo": "Binance Will Extend the Monitoring Tag to Include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR & WAXP on 2026-12-24",
    "release": 1798084808297,
    "detectado": 1798085160000,
-   "status": "aberto",
+   "status": "fechado",
    "sym": "WAXPUSDT",
    "entrada_ts": 1798085160000,
    "p_in": 0.002895,
    "btc_in": 47143.0,
    "latencia_min": 6,
-   "saida_ts": 1798171200000
+   "saida_ts": 1798171200000,
+   "p_out": 0.003021,
+   "btc_out": 49353.1,
+   "funding": 0.025,
+   "bruto": -4.352331606217619,
+   "liq": -4.827331606217618,
+   "excesso": 0.3357450965802533
   }
  }
 }
