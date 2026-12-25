@@ -7,7 +7,7 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-24 (calendário de 2026-12-24)._
+_Atualizado em 2026-12-25 (calendário de 2026-12-25)._
 
 **Trades fechados:** 58 de 150 (39%)
 
@@ -23,13 +23,13 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | RESOLV | 2026-12-28 | 3.2% | 2026-12-21 | 0.01142 |
 | ZORA | 2026-12-30 | 2.8% | 2026-12-23 | 0.003771 |
 | GUN | 2026-12-31 | 5.8% | 2026-12-24 | 0.001057 |
+| EIGEN | 2027-01-01 | 3.8% | 2026-12-25 | 0.07079 |
+| MAV | 2027-01-01 | 4.0% | 2026-12-25 | 0.005812 |
 
 ## Próximas entradas (calendário atual)
 
 | Token | Desbloqueio | % da oferta | % insiders | Entrada prevista |
 |---|---|---|---|---|
-| EIGEN | 2027-01-01 | 3.8% | 100% | 2026-12-25 |
-| MAV | 2027-01-01 | 4.0% | 84% | 2026-12-25 |
 | ZETA | 2027-01-02 | 2.5% | 51% | 2026-12-26 |
 | STO | 2027-01-03 | 4.3% | 61% | 2026-12-27 |
 | MOVE | 2027-01-09 | 3.3% | 70% | 2027-01-02 |
@@ -44,6 +44,7 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | UXLINK | 2027-01-18 | 1.1% | 100% | 2027-01-11 |
 | KAITO | 2027-01-20 | 3.3% | 53% | 2027-01-13 |
 | ZRO | 2027-01-20 | 3.3% | 100% | 2027-01-13 |
+| H | 2027-01-24 | 6.0% | 55% | 2027-01-17 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 
