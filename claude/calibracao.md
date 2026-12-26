@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-26 06:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-26 07:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -11,14 +11,14 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
 | Aceitos (R:R >= 2) | 180 | 180 | 53 (29%) | +21.64R (+0.120R/sinal) |
-| Descartados por R:R baixo | 994 | 987 | 633 (64%) | -40.29R (-0.041R/sinal) |
-| TODOS | 1174 | 1167 | 686 (59%) | -18.65R (-0.016R/sinal) |
+| Descartados por R:R baixo | 995 | 988 | 633 (64%) | -41.29R (-0.042R/sinal) |
+| TODOS | 1175 | 1168 | 686 (59%) | -19.65R (-0.017R/sinal) |
 
 **MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=686, mediana 0.33R, maximo 1.00R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
-**MFE dos erros** (quanto o preco foi A FAVOR antes de bater stop) — n=481, mediana 0.37R, 18% chegaram a 1R a favor.
+**MFE dos erros** (quanto o preco foi A FAVOR antes de bater stop) — n=482, mediana 0.37R, 18% chegaram a 1R a favor.
 
 > Le-se assim: se muitos erros chegaram perto de 1R antes de virar, o problema esta no ALVO/saida, nao na entrada. Se a mediana for baixa, o problema esta na entrada e mexer no alvo nao resolve.
 
@@ -26,7 +26,8 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| LINK/USDT | B | compra | nao | proximo | 4.11 | 1.74 | aberto | 0.497 | 0.587 | — | 2026-12-26 04:06 |
+| DOGE/USDT | B | venda | nao | proximo | 0.39 | 0.39 | aberto | — | — | — | 2026-12-26 07:06 |
+| LINK/USDT | B | compra | nao | proximo | 4.11 | 1.74 | -1.00 | 1.152 | 0.587 | 3 | 2026-12-26 04:06 |
 | SUI/USDT | B | compra | nao | proximo | 5.79 | 0.22 | -1.00 | 1.093 | 0.174 | 2 | 2026-12-25 16:06 |
 | LINK/USDT | B | compra | nao | proximo | 4.76 | 1.03 | +1.03 | 0.497 | 1.645 | 3 | 2026-12-25 16:06 |
 | DOGE/USDT | B | venda | nao | proximo | 0.56 | 0.49 | +0.49 | 0.037 | 0.935 | 1 | 2026-12-25 12:06 |
@@ -50,4 +51,3 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | WLD/USDT | B | venda | nao | proximo | 1.37 | 1.04 | +1.04 | 0.434 | 1.184 | 6 | 2026-12-24 11:06 |
 | WLD/USDT | B | venda | nao | proximo | 1.33 | 0.98 | -1.00 | 1.12 | 0.294 | 2 | 2026-12-24 09:06 |
 | SOL/USDT | B | venda | nao | proximo | 5.21 | 1.65 | -1.00 | 1.097 | 0.366 | 2 | 2026-12-24 08:06 |
-| ARB/USDT | B | venda | sim | proximo | 4.44 | 2.68 | -1.00 | 1.41 | 0.312 | 1 | 2026-12-24 07:06 |
