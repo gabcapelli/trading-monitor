@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 26/12 13:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 26/12 14:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -34,17 +34,17 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003517 | +4.20% | vendido; saída 30/12 10:00 |
-| Competição | APR | 24/12 08:06 | 0.02307 | 0.02296 | +0.48% | vendido; saída 07/01 10:00 |
+| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003492 | +4.88% | vendido; saída 30/12 10:00 |
+| Competição | APR | 24/12 08:06 | 0.02307 | 0.02295 | +0.52% | vendido; saída 07/01 10:00 |
 | Competição | TRUST | 23/12 08:06 | 0.08078 | 0.08337 | -3.21% | vendido; saída 06/01 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.11435 | **-24.74%** | vendido; saída 31/12 10:00 |
-| Desbloqueio | RESOLV | 21/12 | 0.01142 | 0.00776 | **+32.05%** | com hedge +33.51%; recompra 28/12 |
-| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.0221 | +3.79% | com hedge +2.28%; recompra 02/01 |
-| Desbloqueio | MAV | 25/12 | 0.005812 | 0.00566 | +2.62% | com hedge +1.38%; recompra 01/01 |
-| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06925 | +2.18% | com hedge +0.94%; recompra 01/01 |
-| Desbloqueio | ALT | 20/12 | 0.003889 | 0.003883 | +0.15% | com hedge -0.46%; recompra 27/12 |
-| Desbloqueio | ZORA | 23/12 | 0.003771 | 0.003824 | -1.41% | com hedge -1.17%; recompra 30/12 |
-| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001088 | -2.93% | com hedge -1.39%; recompra 31/12 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.11729 | **-27.95%** | vendido; saída 31/12 10:00 |
+| Desbloqueio | RESOLV | 21/12 | 0.01142 | 0.00766 | **+32.92%** | com hedge +34.27%; recompra 28/12 |
+| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02208 | +3.87% | com hedge +2.26%; recompra 02/01 |
+| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005653 | +2.74% | com hedge +1.39%; recompra 01/01 |
+| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06916 | +2.30% | com hedge +0.96%; recompra 01/01 |
+| Desbloqueio | ALT | 20/12 | 0.003889 | 0.003881 | +0.21% | com hedge -0.52%; recompra 27/12 |
+| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001079 | -2.08% | com hedge -0.65%; recompra 31/12 |
+| Desbloqueio | ZORA | 23/12 | 0.003771 | 0.003868 | -2.57% | com hedge -2.45%; recompra 30/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
