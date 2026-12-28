@@ -44,6 +44,14 @@ So reavaliar com 24 ANUNCIOS NOVOS do braco principal com trade fechado (~2
 anos no ritmo mensal). Antes disso e ruido. Criterio na leitura: media de
 `liq` e de `excesso` com IC95 > 0, bootstrap por anuncio.
 
+LEITURA ANTECIPADA (acrescentada em 28/12/2026, a pedido do Gabriel, DEPOIS de ver
+os 3 primeiros anuncios; a regra do trade nao mudou). Uma unica vez, com os 12
+PRIMEIROS anuncios fechados, bootstrap por anuncio (5000, semente 42):
+- media de `liq` e de `excesso` com IC de 99.5% inteiro > 0 -> aprova antes;
+- media de `liq` <= 0 -> encerra;
+- fora disso, segue ate os 24 com o criterio acima.
+Com so 12 grupos o IC bootstrap e otimista; por isso a barra e 99.5% e nao 95%.
+
 Rode sem argumento (o workflow chama assim). Teste: `--simular <id do anuncio>
 <minutos de latencia>` reprocessa um anuncio antigo numa pasta temporaria
 (MONITORING_PAPER_DIR), com precos reais.
@@ -51,6 +59,7 @@ Rode sem argumento (o workflow chama assim). Teste: `--simular <id do anuncio>
 
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -71,6 +80,7 @@ MAX_ATRASO = 90 * MIN
 MIN_LISTADO = 30 * 86_400_000
 CUSTO = 0.5
 META = 24
+META_ANTES = 12          # leitura antecipada, unica (ver docstring)
 EXCLUIR = {"AEUR", "VAI", "USDS", "SUSD", "RENBTC", "IDRT", "USDP"}
 CMS = "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId={}&pageNo=1&pageSize=20"
 RE_TAG = re.compile(r"Extend the Monitoring Tag to (?:Include )?(.+?)(?:,? (?:and )?Remove .*)? on \d{4}-\d{2}-\d{2}\s*$")
@@ -245,13 +255,39 @@ def _media(xs):
     return sum(xs) / len(xs) if xs else None
 
 
+def leitura_antecipada(fe):
+    """Texto da leitura unica com os META_ANTES primeiros anuncios fechados."""
+    release = {t["anuncio_id"]: t["release"] for t in fe}
+    ids = sorted(release, key=lambda i: (release[i], i))[:META_ANTES]
+    if len(ids) < META_ANTES:
+        return f"**Leitura antecipada:** {len(ids)} de {META_ANTES} anúncios"
+    grupos = [[t for t in fe if t["anuncio_id"] == i] for i in ids]
+    rnd = random.Random(42)
+    sorteios = [[t for g in rnd.choices(grupos, k=len(grupos)) for t in g] for _ in range(5000)]
+    res = {}
+    for k in ("liq", "excesso"):
+        ms = sorted(_media([t[k] for t in s]) for s in sorteios)
+        res[k] = (_media([t[k] for g in grupos for t in g]), ms[12], ms[4987])
+    if res["liq"][1] > 0 and res["excesso"][1] > 0:
+        dec = "APROVA ANTES"
+    elif res["liq"][0] <= 0:
+        dec = "ENCERRA"
+    else:
+        dec = f"SEGUE até {META} anúncios"
+    return (f"**Leitura antecipada ({META_ANTES} primeiros anúncios): {dec}** · " + " · ".join(
+        f"{n} {res[k][0]:+.2f}% IC99.5 [{res[k][1]:+.2f}, {res[k][2]:+.2f}]"
+        for k, n in (("liq", "líquido"), ("excesso", "excesso"))))
+
+
 def escreve_ledger(estado, agora):
     tr = list(estado.get("trades", {}).values())
     L = ["# Registro em papel — venda nas 24h após a Monitoring Tag", "",
          "> Gerado por `monitor/monitoring_paper.py`. **Nenhuma ordem é enviada.**",
          "> Regra congelada em 05/10/2026 (estudo 38): vender o perpétuo no minuto em que o anúncio",
          "> é detectado (5–65 min depois) e recomprar 24h após o anúncio. Custo 0.5% e funding real;",
-         "> excesso sobre vender o BTC nos mesmos minutos. **Só reavaliar com 24 anúncios fechados.**", "",
+         "> excesso sobre vender o BTC nos mesmos minutos. **Só reavaliar com 24 anúncios fechados.**",
+         "> **Leitura antecipada** (criada em 28/12/2026, depois de ver os 3 primeiros anúncios): uma única vez, com os",
+         "> 12 primeiros. Aprova antes se líquido e excesso tiverem IC de 99.5% acima de zero; encerra se o líquido médio for ≤ 0.", "",
          f"_Atualizado em {_h(agora)} (Brasília)._", ""]
     for braco, titulo in (("principal", "Monitoring Tag (decide)"), ("deslistagem", "Deslistagem, saída em 4h (exploratório)")):
         fe = [t for t in tr if t["braco"] == braco and t["status"] == "fechado"]
@@ -265,6 +301,7 @@ def escreve_ledger(estado, agora):
                      f"excesso {_media([t['excesso'] for t in fe]):+.2f}% · "
                      f"líquido positivo em {sum(t['liq'] > 0 for t in fe)}/{len(fe)}")
         if braco == "principal":
+            L.append("\n" + leitura_antecipada(fe))
             L.append("\n_Referência do estudo 38 (entrando com 60 min): +3.4% líquido._")
         L.append("")
         if ab:
