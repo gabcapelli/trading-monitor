@@ -7,11 +7,11 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-27 (calendário de 2026-12-27)._
+_Atualizado em 2026-12-28 (calendário de 2026-12-28)._
 
-**Trades fechados:** 59 de 150 (39%)
+**Trades fechados:** 60 de 150 (40%)
 
-**Média por trade:** puro +4.54% · com hedge +0.40% · hedge positivo em 32/59 (54%)
+**Média por trade:** puro +5.06% · com hedge +0.99% · hedge positivo em 33/60 (55%)
 
 _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.1%._
 
@@ -19,7 +19,6 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 
 | Token | Desbloqueio | % da oferta | Venda em (abertura) | Preço de entrada |
 |---|---|---|---|---|
-| RESOLV | 2026-12-28 | 3.2% | 2026-12-21 | 0.01142 |
 | ZORA | 2026-12-30 | 2.8% | 2026-12-23 | 0.003771 |
 | GUN | 2026-12-31 | 5.8% | 2026-12-24 | 0.001057 |
 | EIGEN | 2027-01-01 | 3.8% | 2026-12-25 | 0.07079 |
@@ -45,6 +44,7 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | ZRO | 2027-01-20 | 3.3% | 100% | 2027-01-13 |
 | H | 2027-01-24 | 6.0% | 55% | 2027-01-17 |
 | ALT | 2027-01-26 | 2.2% | 54% | 2027-01-19 |
+| RESOLV | 2027-01-27 | 3.0% | 100% | 2027-01-20 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 
@@ -52,6 +52,7 @@ _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só 
 
 | Token | Desbloqueio | % da oferta | Retorno do token | Cesta | Puro | Com hedge | Obs. |
 |---|---|---|---|---|---|---|---|
+| RESOLV | 2026-12-28 | 3.2% | -36.69% | +0.32% | +35.76% | +35.83% |  |
 | ALT | 2026-12-27 | 3.1% | +0.44% | -0.52% | -0.44% | -1.22% |  |
 | H | 2026-12-24 | 6.4% | +0.42% | +8.08% | +0.27% | +8.10% |  |
 | ZRO | 2026-12-21 | 3.4% | +8.42% | +3.27% | -8.40% | -5.39% |  |
