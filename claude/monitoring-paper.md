@@ -4,14 +4,18 @@
 > Regra congelada em 05/10/2026 (estudo 38): vender o perpétuo no minuto em que o anúncio
 > é detectado (5–65 min depois) e recomprar 24h após o anúncio. Custo 0.5% e funding real;
 > excesso sobre vender o BTC nos mesmos minutos. **Só reavaliar com 24 anúncios fechados.**
+> **Leitura antecipada** (criada em 28/12/2026, depois de ver os 3 primeiros anúncios): uma única vez, com os
+> 12 primeiros. Aprova antes se líquido e excesso tiverem IC de 99.5% acima de zero; encerra se o líquido médio for ≤ 0.
 
-_Atualizado em 28/12/2026 18:06 (Brasília)._
+_Atualizado em 28/12/2026 19:06 (Brasília)._
 
 ## Monitoring Tag (decide)
 
 **Anúncios fechados:** 3 de 24 (12%) · trades fechados: 14
 
 **Média por trade:** líquido +3.39% · excesso +2.86% · líquido positivo em 8/14
+
+**Leitura antecipada:** 3 de 12 anúncios
 
 _Referência do estudo 38 (entrando com 60 min): +3.4% líquido._
 
