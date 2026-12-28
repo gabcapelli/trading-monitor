@@ -3060,4 +3060,13 @@ Log `claude/estudo175.log`. São 250 pares com mercado em won, 541 eventos, 470 
 - **Descritivos (não decidem):** com alta ≥ 15%, excesso de +1,87% [+0,17, +3,60], mas líquido de +1,03% com IC cruzando zero. É um de vários recortes, visto depois do resultado.
 - **Não variar** limiar, prazo ou stop sobre estes eventos.
 
-Próximo número livre: 176.
+## 176. PRÉ-REGISTRO (28/12/2026, antes de cruzar qualquer juro com preço): juros de empréstimo da OKX disparam, vender o perpétuo
+
+`monitor/replay_juros_okx.py` (regra congelada no docstring). Tentativa única. Antes do registro só vi uma amostra de juros: 14% das janelas de 100 h em 60 moedas têm pico ≥ 50% ao ano.
+- **Hipótese:** o motivo comum para tomar uma alt emprestada é vendê-la a descoberto no spot. Juro alto é gente pagando caro para ficar vendida. Em ações, aluguel caro precede retorno pior. Sentido fixo: **vender**.
+- **Contra:** o funding extremo já falhou (27, 103, 104, 115), e o funding negativo dessas moedas é pago pelo vendido. Também se toma emprestado por farm, sem opinião de preço.
+- **Dado novo:** `lending-rate-history` da OKX sem informar moeda devolve todas daquela hora, inclusive as removidas depois (sem viés de sobrevivência). Leitura de 4 em 4 horas desde 01/03/2022; campo `rate`, juro anual de quem toma emprestado.
+- **Universo:** moedas com perpétuo na Binance e volume médio de 30 dias ≥ US$ 10 milhões/dia.
+- **Evento:** juro ≥ 50% ao ano, sem leitura ≥ 50% nas 168 h anteriores.
+- **Trade:** vende uma hora depois da leitura, recompra em 72 h, sem stop. Custo de 0,5% e funding real. Entradas de 15/03/2022 a 11/2026.
+- **Passa se:** líquido, excesso sobre vender a média das outras moedas do universo e excesso − placebo de −720 h com IC95 inteiro acima de zero, e líquido médio positivo em 2022–24 e em 2025–26. Com n < 30, SEM AMOSTRA.
