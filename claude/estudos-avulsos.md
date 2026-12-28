@@ -3081,3 +3081,18 @@ Log `claude/estudo175.log`. São 250 pares com mercado em won, 541 eventos, 470 
 - **Elegíveis:** 35 dias de vida ou mais e volume médio de 30 dias entre US$ 1 e 200 milhões/dia: **162 avisos, 127 moedas, 133 semanas**.
 - **Trade (à vista, sem funding):** compra na primeira abertura de hora a partir de 60 min depois do aviso, vende 72 h depois. Custo de 0,5%.
 - **Passa se:** líquido, excesso sobre 20 moedas sorteadas da mesma faixa de volume e excesso − placebo de −720 h com IC95 inteiro acima de zero, e líquido médio positivo em 2020–22 e em 2023–26. Com n < 30, SEM AMOSTRA.
+
+### Resultado do 177 (28/12/2026): NÃO PASSA (falha nos 4 critérios)
+
+Log `claude/estudo177.log`. São 162 trades, 127 moedas e 133 semanas.
+
+| Comprado por 72 h | Média | IC95 |
+|---|---|---|
+| **Líquido** | **−2,05%** | [−4,12, +0,10] |
+| Excesso sobre moedas parecidas | −0,90% | [−2,22, +0,43] |
+| Excesso − placebo −720 h | −0,48% | [−2,30, +1,30] |
+| 2020–22 / 2023–26 | −2,04% / −2,06% | |
+
+- **Leitura:** a promoção não puxa o preço. O sinal é o contrário do esperado, com 63 de 162 positivos e mediana de −3,15%. O mecanismo do 87 não se estende às moedas promovidas.
+- **Visto depois do resultado (não decide):** em 7 dias a moeda fica 2,66% abaixo das parecidas (IC95 [−4,68, −0,56]). Contra o placebo a diferença é de 2,80%, com IC cruzando zero por pouco ([−5,99, +0,23]). Vender é a direção dos estudos 91 e 108, mas aqui foi escolhida depois de ver o dado. **Não testar sobre estes 162 avisos.** Só valeria como regra nova em avisos de outra corretora.
+- **Cuidado de dado:** a COCOS trocou 1.000 por 1 em 01/2021 e aparece com +96.103% no spot. Isso distorceu só o placebo de 7 dias, já corrigido. Em estudos com moedas pequenas à vista, conferir retornos acima de 1.000%.

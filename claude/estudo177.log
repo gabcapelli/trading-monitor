@@ -1,0 +1,42 @@
+avisos 162 -> 162 trades, 127 moedas, 133 semanas
+  DECIDE liquido                                 n=  162 media  -2.050% IC95 [ -4.120,  +0.096]
+  DECIDE excesso sobre moedas parecidas          n=  162 media  -0.904% IC95 [ -2.221,  +0.430]
+  DECIDE excesso - placebo -720h                 n=  162 media  -0.480% IC95 [ -2.304,  +1.301]
+  liquido 2020-22 -2.044% (n=87) | 2023-26 -2.057% (n=75)
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA
+descritivos (nao decidem):
+  excesso nas 24h ANTES do aviso                 n=  162 media  +0.441% IC95 [ -0.545,  +1.496]
+  saida em 24h liq                               n=  162 media  -1.542% IC95 [ -2.659,  -0.396]
+  saida em 24h excesso                           n=  162 media  -0.444% IC95 [ -1.200,  +0.396]
+  saida em 7 dias liq                            n=  162 media  -4.301% IC95 [ -7.128,  -1.303]
+  saida em 7 dias excesso                        n=  162 media  -2.658% IC95 [ -4.683,  -0.559]
+  volume < 30 mi liq                             n=  121 media  -2.031% IC95 [ -4.415,  +0.434]
+  volume < 30 mi excesso                         n=  121 media  -0.591% IC95 [ -2.048,  +0.977]
+  rendimento >= 20% liq                          n=   73 media  -3.315% IC95 [ -6.488,  +0.200]
+  rendimento >= 20% excesso                      n=   73 media  -1.067% IC95 [ -3.269,  +1.238]
+    2020: n=10 liq -2.43% exc -2.00%
+    2021: n=32 liq +1.80% exc +1.33%
+    2022: n=45 liq -4.69% exc -1.24%
+    2023: n=17 liq +0.78% exc +0.72%
+    2024: n=25 liq -2.74% exc -2.89%
+    2025: n=29 liq -3.11% exc -1.50%
+    2026: n=4 liq -2.24% exc -2.41%
+  sem os 3 maiores liq                           n=  159 media  -2.979% IC95 [ -4.756,  -1.199]
+  mediana liq -3.147% | mediana excesso -0.531% | positivos 63/162
+    GLMRUSDT     2022-02-18 08:00 ret -39.59% exc -33.36% | Binance Staking Launches GLMR Staking with Up to 239.98% APY
+    ACEUSDT      2024-04-11 06:00 ret -39.03% exc -14.65% | Binance Adds ACE on Simple Earn Locked Products
+    TKOUSDT      2021-05-18 10:00 ret -35.19% exc -9.84% | Earn Up to 36.49% APY on TKO with Binance Staking & Savings
+    ICXUSDT      2021-02-15 07:00 ret +37.31% exc +26.52% | Binance Staking Launches ICX Staking with Up to 21.79% APY
+    VITEUSDT     2021-08-05 12:00 ret +46.43% exc +34.02% | Earn 16% APY on VITE with Binance Savings
+    AVAXUSDT     2021-02-08 12:00 ret +59.36% exc +33.20% | Binance Staking Launches AVAX Staking with Up to 32.79% APY
+CONFERENCIA POSTERIOR (depois de ver o resultado, nao decide): 7 dias, sentido da venda
+  vendido 7d liquido (sem funding)               n=  162 media  +3.301% IC95 [ +0.303,  +6.128]
+  vendido 7d excesso                             n=  162 media  +2.658% IC95 [ +0.559,  +4.683]
+  vendido 7d excesso - placebo -720h             n=  162 media -26.855% IC95 [-91.042,  +5.322]
+  2020-22 excesso vendido                        n=   87 media  +2.836% IC95 [ +0.127,  +5.460]
+  2020-22 exc - placebo vendido                  n=   87 media -52.315% IC95 [-178.799,  +6.448]
+  2023-26 excesso vendido                        n=   75 media  +2.452% IC95 [ -0.946,  +5.445]
+  2023-26 exc - placebo vendido                  n=   75 media  +2.678% IC95 [ -1.692,  +7.204]
+CORRECAO (28/12): o placebo de 7 dias acima tem COCOSUSDT com +96.103% (troca de 1000 por 1 em 01/2021) como controle.
+Sem ele, vendido 7d excesso - placebo = +2.801% IC95 [-0.227, +5.994]. O teste principal (72 h) nao tem retorno impossivel e nao muda.
