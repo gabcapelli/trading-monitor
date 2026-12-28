@@ -7,11 +7,11 @@
 > venda + compra da cesta dos 20 majors. Custo 0.18% por perna e funding real.
 > **Só reavaliar com 150 trades fechados.** Antes disso é ruído.
 
-_Atualizado em 2026-12-24 (calendário de 2026-12-24)._
+_Atualizado em 2026-12-28 (calendário de 2026-12-28)._
 
-**Trades fechados:** 58 de 150 (39%)
+**Trades fechados:** 60 de 150 (40%)
 
-**Média por trade:** puro +4.63% · com hedge +0.43% · hedge positivo em 32/58 (55%)
+**Média por trade:** puro +5.06% · com hedge +0.99% · hedge positivo em 33/60 (55%)
 
 _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.1%._
 
@@ -19,19 +19,17 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 
 | Token | Desbloqueio | % da oferta | Venda em (abertura) | Preço de entrada |
 |---|---|---|---|---|
-| ALT | 2026-12-27 | 3.1% | 2026-12-20 | 0.003889 |
-| RESOLV | 2026-12-28 | 3.2% | 2026-12-21 | 0.01142 |
 | ZORA | 2026-12-30 | 2.8% | 2026-12-23 | 0.003771 |
 | GUN | 2026-12-31 | 5.8% | 2026-12-24 | 0.001057 |
+| EIGEN | 2027-01-01 | 3.8% | 2026-12-25 | 0.07079 |
+| MAV | 2027-01-01 | 4.0% | 2026-12-25 | 0.005812 |
+| ZETA | 2027-01-02 | 2.5% | 2026-12-26 | 0.02297 |
+| STO | 2027-01-03 | 4.3% | 2026-12-27 | 0.01629 |
 
 ## Próximas entradas (calendário atual)
 
 | Token | Desbloqueio | % da oferta | % insiders | Entrada prevista |
 |---|---|---|---|---|
-| EIGEN | 2027-01-01 | 3.8% | 100% | 2026-12-25 |
-| MAV | 2027-01-01 | 4.0% | 84% | 2026-12-25 |
-| ZETA | 2027-01-02 | 2.5% | 51% | 2026-12-26 |
-| STO | 2027-01-03 | 4.3% | 61% | 2026-12-27 |
 | MOVE | 2027-01-09 | 3.3% | 70% | 2027-01-02 |
 | CARV | 2027-01-11 | 4.9% | 100% | 2027-01-04 |
 | PUMP | 2027-01-12 | 1.3% | 100% | 2027-01-05 |
@@ -44,6 +42,9 @@ _Referência do backtest (2025–2026): puro +2.9%, excesso sobre o universo +2.
 | UXLINK | 2027-01-18 | 1.1% | 100% | 2027-01-11 |
 | KAITO | 2027-01-20 | 3.3% | 53% | 2027-01-13 |
 | ZRO | 2027-01-20 | 3.3% | 100% | 2027-01-13 |
+| H | 2027-01-24 | 6.0% | 55% | 2027-01-17 |
+| ALT | 2027-01-26 | 2.2% | 54% | 2027-01-19 |
+| RESOLV | 2027-01-27 | 3.0% | 100% | 2027-01-20 |
 
 _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só no dia da entrada._
 
@@ -51,6 +52,8 @@ _Passa pelos filtros (perpétuo com ≥ 30 dias, mesmo token a ≥ 14 dias) só 
 
 | Token | Desbloqueio | % da oferta | Retorno do token | Cesta | Puro | Com hedge | Obs. |
 |---|---|---|---|---|---|---|---|
+| RESOLV | 2026-12-28 | 3.2% | -36.69% | +0.32% | +35.76% | +35.83% |  |
+| ALT | 2026-12-27 | 3.1% | +0.44% | -0.52% | -0.44% | -1.22% |  |
 | H | 2026-12-24 | 6.4% | +0.42% | +8.08% | +0.27% | +8.10% |  |
 | ZRO | 2026-12-21 | 3.4% | +8.42% | +3.27% | -8.40% | -5.39% |  |
 | LISTA | 2026-12-21 | 4.9% | +23.28% | +3.27% | -23.29% | -20.28% |  |
