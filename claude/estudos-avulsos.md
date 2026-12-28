@@ -3096,3 +3096,13 @@ Log `claude/estudo177.log`. São 162 trades, 127 moedas e 133 semanas.
 - **Leitura:** a promoção não puxa o preço. O sinal é o contrário do esperado, com 63 de 162 positivos e mediana de −3,15%. O mecanismo do 87 não se estende às moedas promovidas.
 - **Visto depois do resultado (não decide):** em 7 dias a moeda fica 2,66% abaixo das parecidas (IC95 [−4,68, −0,56]). Contra o placebo a diferença é de 2,80%, com IC cruzando zero por pouco ([−5,99, +0,23]). Vender é a direção dos estudos 91 e 108, mas aqui foi escolhida depois de ver o dado. **Não testar sobre estes 162 avisos.** Só valeria como regra nova em avisos de outra corretora.
 - **Cuidado de dado:** a COCOS trocou 1.000 por 1 em 01/2021 e aparece com +96.103% no spot. Isso distorceu só o placebo de 7 dias, já corrigido. Em estudos com moedas pequenas à vista, conferir retornos acima de 1.000%.
+
+## 178. PRÉ-REGISTRO (28/12/2026, antes de olhar qualquer preço destes avisos): promoção de rendimento na KuCoin, Bybit ou OKX, vender por 7 dias
+
+`monitor/replay_earn_venda.py` e `monitor/avisos_earn_outras.py` (regra congelada nos docstrings). Tentativa única, aprovada pelo Gabriel em 28/12.
+- **Origem:** no 177, a moeda promovida pela Binance ficou 2,66% abaixo das parecidas em 7 dias. Isso foi visto depois do resultado, então só vale se repetir em avisos independentes. Sentido e prazo ficam fixos: **vender, 7 dias**.
+- **Eventos:** escolhidos só pelo título, entre 14.399 avisos da KuCoin (desde 2020), 9.359 da Bybit e 920 da OKX. Uma única moeda, travada ela mesma. Fora: moeda promovida pela Binance a até 14 dias e repetição em menos de 7 dias.
+- **Elegíveis:** perpétuo da Binance com 35 dias ou mais e volume médio de 30 dias entre US$ 5 milhões e US$ 1 bilhão/dia: **82 avisos** (47 KuCoin, 18 Bybit, 17 OKX).
+- **Trade:** vende o perpétuo na primeira abertura de hora a partir de 60 min depois do aviso, recompra 168 h depois, sem stop. Custo de 0,5% e funding real.
+- **Passa se:** líquido, excesso sobre vender 20 perpétuos sorteados da mesma faixa e excesso − placebo de −720 h com IC95 inteiro acima de zero, e líquido médio positivo em 2020–23 e em 2024–26. Com n < 30, SEM AMOSTRA.
+- **Ressalva fixa:** poder baixo. Com 82 trades de 7 dias em alts, só um efeito de uns 3% ou mais apareceria com clareza. Um "não passa" aqui não prova que o efeito não existe.
