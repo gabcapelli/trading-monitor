@@ -83,3 +83,13 @@ def precarregar_1h(pares, t0, t1, trab=16):
         return s, {t: v[0] for t, v in D.klines("futures/um", s, t0, t1).items() if v[4] > 0}
     with ThreadPoolExecutor(trab) as ex:
         return dict(ex.map(c, pares))
+
+
+def spot_usdt():
+    """todos os pares USDT a vista da Binance no arquivo, inclusive deslistados; sem moedas de dolar e sem tokens alavancados"""
+    fp = os.path.join(DIR, "_spot_usdt.json")
+    if not os.path.exists(fp):
+        syms = set(_lista("data/spot/monthly/klines/", r"<Prefix>data/spot/monthly/klines/([A-Z0-9]+USDT)/</Prefix>"))
+        alav = {s for s in syms for f in ("UP", "DOWN", "BULL", "BEAR") if s[:-4].endswith(f) and (s[:-4][:-len(f)] + "USDT" in syms or s[:-4] == f)}
+        json.dump(sorted(s for s in syms - alav if not re.search(r"USD|DAI|EUR|GBP|AUD|^UST", s[:-4])), open(fp, "w"))
+    return json.load(open(fp))

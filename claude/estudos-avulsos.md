@@ -3070,3 +3070,14 @@ Log `claude/estudo175.log`. São 250 pares com mercado em won, 541 eventos, 470 
 - **Evento:** juro ≥ 50% ao ano, sem leitura ≥ 50% nas 168 h anteriores.
 - **Trade:** vende uma hora depois da leitura, recompra em 72 h, sem stop. Custo de 0,5% e funding real. Entradas de 15/03/2022 a 11/2026.
 - **Passa se:** líquido, excesso sobre vender a média das outras moedas do universo e excesso − placebo de −720 h com IC95 inteiro acima de zero, e líquido médio positivo em 2022–24 e em 2025–26. Com n < 30, SEM AMOSTRA.
+
+## 177. PRÉ-REGISTRO (28/12/2026, antes de olhar qualquer preço): a Binance paga rendimento extra a quem trava a moeda, comprar
+
+`monitor/replay_earn.py` e `monitor/avisos_earn.py` (regra congelada nos docstrings). Tentativa única. Antes do registro só vi títulos, datas e volumes.
+- **Hipótese:** a mesma do 87 (BNB antes do Launchpool), a única regra comprada de anúncio que passou. Para receber o rendimento é preciso ter a moeda: quem não tem compra, e o que é travado sai da oferta. Sentido fixo: **comprar**.
+- **Contra:** há limite por pessoa, boa parte já tinha a moeda, e a promoção pode vir em moeda fraca.
+- **Correção da varredura de 15/12:** a família tinha sido descartada olhando só um mês ("quase tudo em stablecoin"). No histórico são 247 avisos desde 2019.
+- **Eventos:** escolhidos só pelo título. Uma única moeda, e a moeda travada é ela mesma ("trave ETH e ganhe X" fica fora). Qualquer moeda com par USDT à vista, inclusive as deslistadas depois; exigir perpétuo escolheria as que deram certo.
+- **Elegíveis:** 35 dias de vida ou mais e volume médio de 30 dias entre US$ 1 e 200 milhões/dia: **162 avisos, 127 moedas, 133 semanas**.
+- **Trade (à vista, sem funding):** compra na primeira abertura de hora a partir de 60 min depois do aviso, vende 72 h depois. Custo de 0,5%.
+- **Passa se:** líquido, excesso sobre 20 moedas sorteadas da mesma faixa de volume e excesso − placebo de −720 h com IC95 inteiro acima de zero, e líquido médio positivo em 2020–22 e em 2023–26. Com n < 30, SEM AMOSTRA.
