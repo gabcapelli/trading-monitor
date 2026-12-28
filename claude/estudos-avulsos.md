@@ -1022,6 +1022,13 @@ Script: `monitor/replay_latencia.py` · logs: `claude/latencia.log`, `claude/lat
   - **Medidas:** custo de 0.5%, funding real e excesso sobre o BTC.
 - **Braço exploratório:** deslistagem com saída em 4h. Não decide.
 - **Leitura:** só com **24 anúncios** fechados (~2 anos).
+- **Leitura antecipada (acrescentada em 28/12/2026, depois de ver os 3 primeiros anúncios; a regra do trade não mudou):** uma única vez, com os 12 primeiros anúncios fechados, bootstrap por anúncio. O script calcula sozinho.
+  - Líquido e excesso com IC de 99.5% inteiro acima de zero: aprova antes.
+  - Líquido médio ≤ 0: encerra.
+  - Fora disso, segue até os 24 com o critério original. Com 12 grupos o IC bootstrap é otimista, por isso a barra mais alta.
+- **Réplica na KuCoin (viabilidade, 28/12/2026): SEM AMOSTRA.** Nenhum retorno foi olhado. O "ST" dos títulos da KuCoin é aviso de **retirada**, não um selo de alerta separado.
+  - Dos 13.274 avisos desde 2021, 133 são de retirada (2 sem token lido). Depois de tirar pares removidos sem retirada do token e homônimos, sobram 64 tokens com nome de perpétuo da Binance.
+  - Em 45 deles o perpétuo já estava sem negócios na data. Restam **19 trades em 11 avisos**, 7 com volume abaixo de US$ 1 milhão no dia, e o KDA veio 6 dias depois do aviso da própria Binance.
 - **Validação:** a simulação do anúncio de 04/09/2026 reproduziu ao centésimo o cálculo do estudo 38.
 
 ## 39. Réplica na Upbit: venda nas 24h após a designação de "token de alerta" — 05/10/2026
