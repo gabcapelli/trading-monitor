@@ -3071,6 +3071,21 @@ Log `claude/estudo175.log`. São 250 pares com mercado em won, 541 eventos, 470 
 - **Trade:** vende uma hora depois da leitura, recompra em 72 h, sem stop. Custo de 0,5% e funding real. Entradas de 15/03/2022 a 11/2026.
 - **Passa se:** líquido, excesso sobre vender a média das outras moedas do universo e excesso − placebo de −720 h com IC95 inteiro acima de zero, e líquido médio positivo em 2022–24 e em 2025–26. Com n < 30, SEM AMOSTRA.
 
+### Resultado do 176 (28/12/2026): NÃO PASSA (falha nos 4 critérios)
+
+Log `claude/estudo176.log`. São 1.829 trades, 208 pares e 237 semanas, com as moedas que a OKX removeu depois.
+
+| Vendido por 72 h | Média | IC95 |
+|---|---|---|
+| **Líquido** | **−1,04%** | [−2,04, −0,01] |
+| Excesso sobre vender o universo | +0,09% | [−0,42, +0,59] |
+| Excesso − placebo −720 h | +0,13% | [−0,54, +0,79] |
+| 2022–24 / 2025–26 | −1,15% / −0,87% | |
+
+- **Leitura:** juro alto para tomar a moeda emprestada não prevê queda. O excesso é zero com IC estreito (±0,5%), ou seja, não é falta de amostra: se existisse um efeito que pagasse o custo, teria aparecido. O resultado das ações não se transfere.
+- **Descritivos:** pico ≥ 100% dá o mesmo zero (+0,20%). Em 24 h o excesso é +0,32% [+0,01, +0,63], menor que o custo de 0,5%. O funding cobra 0,30% do vendido por trade.
+- **Família funding e empréstimo encerrada** (27, 103, 104, 115, 135, 176). Não testar o lado comprado sobre estes eventos.
+
 ## 177. PRÉ-REGISTRO (28/12/2026, antes de olhar qualquer preço): a Binance paga rendimento extra a quem trava a moeda, comprar
 
 `monitor/replay_earn.py` e `monitor/avisos_earn.py` (regra congelada nos docstrings). Tentativa única. Antes do registro só vi títulos, datas e volumes.
@@ -3122,3 +3137,5 @@ Log `claude/estudo178.log`. São 82 trades, 50 moedas e 65 semanas.
 - **Cauda de sempre:** a mediana é positiva (+3,27%, 49 de 82), e três altas de +35% a +81% em 7 dias (SENT, SPX, BONK) comem o ganho.
 - **Descritivo:** Bybit +7,06% líquido (n=18) e OKX −7,81% (n=17). São amostras pequenas em sentidos opostos: ruído. Não separar por corretora.
 - **Família "promoção de rendimento" encerrada** (177 e 178).
+
+Próximo número livre: 179.

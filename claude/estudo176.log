@@ -1,0 +1,29 @@
+moedas com juros e perp 250 | eventos 1841 -> 1829 trades em 237 semanas, 208 pares
+  DECIDE liquido                                 n= 1829 media  -1.035% IC95 [ -2.042,  -0.008]
+  DECIDE excesso sobre vender o universo         n= 1829 media  +0.093% IC95 [ -0.415,  +0.587]
+  DECIDE excesso - placebo -720h                 n= 1814 media  +0.125% IC95 [ -0.535,  +0.790]
+  liquido 2022-24 -1.153% (n=1053) | 2025-26 -0.874% (n=776)
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA
+descritivos (nao decidem):
+  bruto                                          n= 1829 media  -0.231% IC95 [ -1.245,  +0.803]
+  funding do trade (+ = vendido recebe)          n= 1829 media  -0.303% IC95 [ -0.366,  -0.246]
+  saida em 24h liq                               n= 1831 media  -0.424% IC95 [ -0.942,  +0.098]
+  saida em 24h excesso                           n= 1831 media  +0.322% IC95 [ +0.005,  +0.630]
+  saida em 7 dias liq                            n= 1826 media  -0.707% IC95 [ -2.328,  +0.956]
+  saida em 7 dias excesso                        n= 1826 media  -0.108% IC95 [ -0.858,  +0.647]
+  pico >= 100% liq                               n=  998 media  -0.960% IC95 [ -2.451,  +0.469]
+  pico >= 100% excesso                           n=  998 media  +0.201% IC95 [ -0.771,  +1.077]
+    2022: n=269 liq +0.59% exc +0.35%
+    2023: n=347 liq -1.44% exc +0.93%
+    2024: n=437 liq -1.99% exc +0.05%
+    2025: n=609 liq -1.35% exc -0.71%
+    2026: n=167 liq +0.86% exc +0.99%
+  sem os 3 maiores liq                           n= 1826 media  -1.109% IC95 [ -2.109,  -0.116]
+  mediana -0.065% | positivos 910/1829
+    SNXUSDT        2025-10-11 01:00 juros 57% ret +122.44% funding -0.02% liq -122.96%
+    OPUSDT         2022-07-26 01:00 juros 365% ret +109.85% funding +0.05% liq -110.30%
+    BIGTIMEUSDT    2023-11-30 05:00 juros 100% ret +91.79% funding -0.12% liq -92.41%
+    BLURUSDT       2026-11-27 05:00 juros 63% ret -62.01% funding -20.57% liq +40.94%
+    RENUSDT        2022-05-09 09:00 juros 365% ret -46.39% funding -0.35% liq +45.54%
+    WUSDT          2026-10-12 05:00 juros 191% ret -47.23% funding -0.47% liq +46.26%
