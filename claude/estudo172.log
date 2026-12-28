@@ -1,0 +1,16 @@
+trades 17 | pares com profundidade 238
+DECISAO: SEM AMOSTRA (n < 30)
+  DECIDE liquido                             n=   17 media  +6.873% IC95 [ +1.883, +11.775]
+  DECIDE excesso sobre o top 20              n=   17 media  +5.824% IC95 [ +0.130, +11.134]
+  DECIDE excesso - placebo -720h             n=   17 media  -9.607% IC95 [-33.340, +14.702]
+  2023-24 liq medio +3.236% (n=2) | 2025-26 liq medio +7.358% (n=15)
+  mediana +10.675% | positivos 13/17 | pior -17.62 | melhor +29.09
+    PNUTUSDT       2025-02-17 R_rel 0.50 ret +17.57% liq -17.62%
+    PIPPINUSDT     2026-04-11 R_rel 0.48 ret +7.01% liq -5.68%
+    WLFIUSDT       2025-10-18 R_rel 0.46 ret +3.08% liq -3.19%
+    LABUSDT        2026-08-04 R_rel 0.46 ret -15.25% liq +16.10%
+    BTWUSDT        2026-11-07 R_rel 0.44 ret -36.83% liq +29.09%
+  por par: [('AVAXUSDT', 3), ('REEFUSDT', 2), ('PNUTUSDT', 2), ('LABUSDT', 2), ('PIPPINUSDT', 2), ('WCTUSDT', 2), ('WLFIUSDT', 1), ('RIVERUSDT', 1), ('EVAAUSDT', 1), ('BTWUSDT', 1)]
+criterios: [True, True, False, True] 
+DECISAO: SEM AMOSTRA
+descritivos (nao decidem):

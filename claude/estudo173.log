@@ -1,0 +1,32 @@
+trades 508 | pares baixados 240 (sem spot: 46)
+  DECIDE liquido                             n=  508 media  +0.970% IC95 [ -0.017,  +1.968]
+  DECIDE excesso sobre o top 20              n=  508 media  +0.668% IC95 [ +0.025,  +1.329]
+  DECIDE excesso - placebo -720h             n=  508 media  +0.649% IC95 [ -0.308,  +1.585]
+  2023-24 liq medio +0.712% (n=268) | 2025-26 liq medio +1.257% (n=240)
+  mediana +0.008% | positivos 254/508 | pior -27.90 | melhor +47.49
+    SUIUSDT        2026-09-19 01:00 perp lado -1 ret +27.79% liq -27.90%
+    ENAUSDT        2025-03-03 01:00 spot lado +1 ret -24.58% liq -24.13%
+    WLDUSDT        2024-11-12 01:00 spot lado +1 ret -21.11% liq -21.48%
+    1000PEPEUSDT   2026-08-20 01:00 spot lado +1 ret +42.71% liq +42.33%
+    TRUMPUSDT      2025-04-23 01:00 spot lado +1 ret +47.61% liq +47.49%
+criterios: [False, True, False, True] 
+DECISAO: NAO PASSA
+descritivos (nao decidem):
+  so spot puxou liq                          n=  320 media  +0.831% IC95 [ -0.802,  +2.490]
+  so spot puxou excesso                      n=  320 media  +1.069% IC95 [ +0.269,  +1.912]
+  so perpetuo puxou liq                      n=  188 media  +1.206% IC95 [ -0.217,  +2.574]
+  so perpetuo puxou excesso                  n=  188 media  -0.015% IC95 [ -1.096,  +1.152]
+  dias de alta liq                           n=  288 media  +0.640% IC95 [ -0.923,  +2.153]
+  dias de alta excesso                       n=  288 media  +0.491% IC95 [ -0.449,  +1.442]
+  dias de queda liq                          n=  220 media  +1.400% IC95 [ +0.173,  +2.559]
+  dias de queda excesso                      n=  220 media  +0.899% IC95 [ +0.050,  +1.833]
+  BTC+ETH liq                                n=   80 media  -1.225% IC95 [ -2.515,  +0.146]
+  BTC+ETH excesso                            n=   80 media  -0.152% IC95 [ -1.316,  +1.030]
+  resto liq                                  n=  428 media  +1.380% IC95 [ +0.291,  +2.524]
+  resto excesso                              n=  428 media  +0.821% IC95 [ +0.097,  +1.566]
+  saida em 24h liq                           n=  547 media  +0.326% IC95 [ -0.410,  +0.973]
+  saida em 24h excesso                       n=  547 media  +0.444% IC95 [ +0.030,  +0.874]
+  saida em 7 dias liq                        n=  462 media  +1.169% IC95 [ -0.416,  +3.020]
+  saida em 7 dias excesso                    n=  462 media  +0.791% IC95 [ -0.284,  +1.935]
+  evento 1.5 desvio liq                      n=  948 media  +0.557% IC95 [ -0.259,  +1.409]
+  evento 1.5 desvio excesso                  n=  948 media  +0.454% IC95 [ -0.125,  +1.062]

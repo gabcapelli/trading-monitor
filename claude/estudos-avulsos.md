@@ -2980,6 +2980,10 @@ Log `claude/estudo169.log`. São 15.660 trades em 238 pares (8.267 no desenvolvi
 - **Descritivos (não decidem):** limiar de 0,67, saída em 3 dias, sem o filtro de preço, profundidade a 2%, o inverso (comprar com R_rel ≥ 2) e BTC+ETH contra o resto.
 - **Ressalva fixa:** no top 20 o formador raramente sai, então pode faltar amostra ou o efeito ser pequeno.
 
+### Resultado do 172 (24/12/2026, registrado em 28/12): SEM AMOSTRA
+
+Log `claude/estudo172.log`. Só 17 trades em 238 pares (o mínimo era 30), como a ressalva do pré-registro previa: no top 20 o formador raramente sai. Líquido +6,87% [+1,88, +11,78] e excesso +5,82% [+0,13, +11,13], mas excesso − placebo −9,61% [−33,3, +14,7]. 15 dos 17 são de 2025–26. Não decide nada. **Não baixar o limiar nem ampliar o universo para completar a amostra** depois de ter visto este número.
+
 ## 173. PRÉ-REGISTRO (22/12/2026, antes de baixar candles de spot e de olhar retorno): quem puxou o movimento, o spot ou o perpétuo
 
 `monitor/replay_spot_perp.py` (regra congelada no docstring). Tentativa única.
@@ -2992,3 +2996,38 @@ Log `claude/estudo169.log`. São 15.660 trades em 238 pares (8.267 no desenvolvi
 - **Amostra:** entradas de 01/03/2023 a 11/2026. Com n < 30, fica SEM AMOSTRA.
 - **Passa se:** líquido, excesso e excesso − placebo com IC95 inteiro acima de zero, e líquido médio positivo em 2023–24 e em 2025–26.
 - **Descritivos (não decidem):** só "spot puxou", só "perpétuo puxou", dias de alta contra dias de queda, saída em 24h e em 7 dias, evento a 1,5 desvio e BTC+ETH contra o resto.
+
+### Resultado do 173 (28/12/2026): NÃO PASSA (2 de 4 critérios), por um fio
+
+Log `claude/estudo173.log`. Rodada com os preços pré-carregados até 30/11 (o script baixava de novo os diários de dezembro, que a regra não usa); regra intacta.
+
+| 508 trades, 03/2023 a 11/2026 | Média | IC95 | Critério |
+|---|---|---|---|
+| **Líquido** | **+0,970%** | [−0,017, +1,968] | falha por 0,017 |
+| Excesso sobre o top 20 | +0,668% | [+0,025, +1,329] | ok |
+| Excesso − placebo −720h | +0,649% | [−0,308, +1,585] | falha |
+| 2023–24 / 2025–26 | +0,712% / +1,257% | | ok |
+
+- **Leitura:** melhor resultado direcional desde o 46. A mediana é zero (+0,008%, 254 de 508 positivos): o ganho vem da cauda.
+- **Contra:** o 55 testou a mesma tese em 1h e saiu ao contrário. O 46 também falhou por um fio e perdeu no papel.
+- **Descritivos (não decidem):** "spot puxou" tem excesso de +1,07% [+0,27, +1,91]; "perpétuo puxou", −0,02%. BTC+ETH −1,23% líquido; o resto +1,38%.
+- **Não variar** sobre 2023–26 (só spot, sem BTC/ETH, só quedas seriam escolha depois de ver o dado). O teste honesto é a regra igual em 2020–22, que ela nunca viu: estudo 174.
+
+## 174. PRÉ-REGISTRO (28/12/2026, antes de baixar os candles de 2020–22 e de olhar retorno): repetição do 173 em dado novo
+
+`monitor/replay_spot_perp_2020.py` (regra congelada no docstring). Tentativa única.
+- **Regra:** a do 173, sem nenhuma mudança (o script importa a função `trades()`). Entradas de 01/03/2020 com saída antes de 01/03/2023.
+- **Única diferença:** a lista de perpétuos inclui os que morreram antes de 2023 (LUNA, SRM), que o arquivo usado no 173 não tem.
+- **Passa se:** (1) só na repetição, média acima de zero no líquido, no excesso e no excesso − placebo; (2) juntando 173 e 174 (2020–26), os três com **IC97,5** inteiro acima de zero, porque é a segunda olhada na mesma regra; (3) líquido médio positivo em 2020–21 e em 2022–02/2023. Com n < 30, SEM AMOSTRA.
+- **Se falhar:** a tese "quem puxou o movimento" fica encerrada (55, 173, 174).
+
+## 175. PRÉ-REGISTRO (28/12/2026, antes de olhar qualquer retorno depois do evento): pump coreano, vender quando a alta vem da Upbit
+
+`monitor/replay_pump_coreano.py` (regra congelada no docstring). Tentativa única. Antes do registro só contei eventos.
+- **Hipótese:** no spot em won não há venda a descoberto nem arbitragem fácil, e o público é varejo. Quando a alta vem desse público, o preço passa do ponto e devolve. Sentido fixo: **vender**.
+- **Por que não repete:** o 53 usou o prêmio numa carteira long-short; o 79 vendeu qualquer pump; o 41 e o 109 são sobre listagem. Aqui a medida é a fatia do volume coreano, dado nunca usado.
+- **Evento:** perpétuo sobe ≥ 10% no dia, a fatia da Upbit (volume em moedas ÷ volume do perpétuo) é ≥ 3× a mediana dos 30 dias anteriores e o volume na Upbit é ≥ US$ 5 milhões.
+- **Trade:** vende em d+1 01:00 UTC, recompra 72h depois, sem stop. Custo de 0,5% e funding real. Entradas de 01/2021 a 11/2026.
+- **Controle:** altas do mesmo tamanho (faixas de 10–15%, 15–25% e 25%+) nas mesmas moedas, com fatia coreana ≤ 1× a mediana.
+- **Passa se:** líquido, excesso sobre vender o top 20 e excesso − controle com IC95 inteiro acima de zero, e líquido médio positivo em 2021–23 e em 2024–26. Com n < 30, SEM AMOSTRA.
+- **Ressalvas fixas:** moedas que a Upbit removeu não têm histórico (viés contra a hipótese). Sem stop, a cauda de squeeze aparece inteira: olhar o pior trade.
