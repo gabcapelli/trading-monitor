@@ -1,0 +1,35 @@
+repeticao (2020-03 a 2023-02): 480 trades | 173 (2023-03 a 2026-11): 508 (esperado 508)
+REPETICAO SOZINHA (decide pela media; IC95 descritivo)
+  liquido                                        n=  480 media  +0.162% IC95 [ -1.540,  +1.924]
+  excesso sobre o top 20                         n=  480 media  -0.156% IC95 [ -1.203,  +0.839]
+  excesso - placebo                              n=  477 media  -0.634% IC95 [ -2.158,  +0.827]
+JUNTANDO 173 + 174 (decide, IC97.5)
+  liquido                                        n=  988 media  +0.577% IC97.5 [ -0.503,  +1.698]
+  excesso sobre o top 20                         n=  988 media  +0.267% IC97.5 [ -0.437,  +0.948]
+  excesso - placebo                              n=  985 media  +0.027% IC97.5 [ -0.973,  +0.991]
+  liquido 2020-21 +1.058% (n=298) | 2022-02/2023 -1.304% (n=182)
+criterios: [False, False, False] 
+DECISAO: NAO PASSA
+descritivos da repeticao (nao decidem):
+  so spot puxou liq                              n=  234 media  +0.634% IC95 [ -1.710,  +3.116]
+  so spot puxou excesso                          n=  234 media  +0.686% IC95 [ -0.682,  +2.185]
+  so perpetuo puxou liq                          n=  246 media  -0.286% IC95 [ -2.983,  +2.355]
+  so perpetuo puxou excesso                      n=  246 media  -0.957% IC95 [ -2.608,  +0.396]
+  BTC+ETH liq                                    n=   70 media  -0.330% IC95 [ -2.099,  +1.425]
+  BTC+ETH excesso                                n=   70 media  -1.754% IC95 [ -3.480,  -0.018]
+  resto liq                                      n=  410 media  +0.247% IC95 [ -1.574,  +2.042]
+  resto excesso                                  n=  410 media  +0.117% IC95 [ -1.154,  +1.270]
+  2020 liq                                       n=  110 media  +0.336% IC95 [ -2.622,  +3.464]
+  2020 excesso                                   n=  110 media  +0.456% IC95 [ -1.693,  +2.837]
+  2021 liq                                       n=  188 media  +1.481% IC95 [ -1.686,  +4.501]
+  2021 excesso                                   n=  188 media  -1.010% IC95 [ -3.015,  +0.653]
+  2022+ liq                                      n=  182 media  -1.304% IC95 [ -3.423,  +0.850]
+  2022+ excesso                                  n=  182 media  +0.356% IC95 [ -0.886,  +1.624]
+  sem os 3 maiores liq                           n=  477 media  -0.282% IC95 [ -1.875,  +1.291]
+  mediana -0.004% | positivos 239/480
+    DOGEUSDT       2021-04-15 perp lado -1 ret +113.07% liq -112.83%
+    VETUSDT        2020-07-05 perp lado -1 ret +40.66% liq -40.98%
+    EOSUSDT        2021-01-10 spot lado +1 ret -33.11% liq -33.75%
+    DOGEUSDT       2022-10-27 spot lado +1 ret +63.75% liq +63.56%
+    ETCUSDT        2021-05-02 spot lado +1 ret +69.72% liq +69.26%
+    XRPUSDT        2020-11-21 spot lado +1 ret +80.47% liq +79.45%

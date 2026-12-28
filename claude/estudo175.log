@@ -1,0 +1,33 @@
+pares 250 | eventos 541 -> 470 trades em 164 semanas | controles 1491 -> 1309 trades
+  DECIDE liquido                                 n=  470 media  -0.172% IC95 [ -1.757,  +1.377]
+  DECIDE excesso sobre vender o top 20           n=  470 media  +0.455% IC95 [ -0.949,  +1.766]
+  DECIDE excesso - excesso do controle           n=  470 x 1309 media  +0.888% IC95 [ -0.808,  +2.504]
+  liquido 2021-23 -1.122% (n=149) | 2024-26 +0.269% (n=321)
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA
+descritivos (nao decidem):
+  controle liquido                               n= 1309 media  -0.914% IC95 [ -2.737,  +0.972]
+  controle excesso                               n= 1309 media  -0.748% IC95 [ -1.767,  +0.255]
+  excesso - placebo -720h                        n=  465 media  -0.392% IC95 [ -2.164,  +1.352]
+  saida em 24h liq                               n=  530 media  +0.054% IC95 [ -0.887,  +0.979]
+  saida em 24h excesso                           n=  530 media  +0.846% IC95 [ -0.030,  +1.671]
+  saida em 7 dias liq                            n=  424 media  -1.161% IC95 [ -4.352,  +1.698]
+  saida em 7 dias excesso                        n=  424 media  -0.687% IC95 [ -3.531,  +1.811]
+  rel >= 5 liq                                   n=  139 media  +0.825% IC95 [ -1.233,  +2.766]
+  rel >= 5 excesso                               n=  139 media  +1.469% IC95 [ -0.492,  +3.277]
+  alta >= 15% liq                                n=  252 media  +1.026% IC95 [ -1.215,  +3.178]
+  alta >= 15% excesso                            n=  252 media  +1.872% IC95 [ +0.170,  +3.599]
+    2021: n=64 liq -5.03%
+    2022: n=35 liq +3.05%
+    2023: n=50 liq +0.96%
+    2024: n=52 liq -1.56%
+    2025: n=122 liq +1.47%
+    2026: n=147 liq -0.08%
+  sem os 3 maiores liq                           n=  467 media  -0.345% IC95 [ -1.923,  +1.172]
+  mediana +2.639% | positivos 277/470
+    CHZUSDT        2021-03-02 alta 12% ret +119.75% liq -120.08%
+    IOTAUSDT       2021-09-02 alta 15% ret +68.48% liq -68.81%
+    IOSTUSDT       2021-01-14 alta 21% ret +56.85% liq -57.22%
+    VIRTUALUSDT    2025-11-02 alta 35% ret -25.97% liq +25.51%
+    MOCAUSDT       2025-01-31 alta 16% ret -31.24% liq +27.26%
+    SAHARAUSDT     2025-07-24 alta 69% ret -29.66% liq +27.48%

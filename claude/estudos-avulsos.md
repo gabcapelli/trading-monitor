@@ -3021,6 +3021,19 @@ Log `claude/estudo173.log`. Rodada com os preços pré-carregados até 30/11 (o 
 - **Passa se:** (1) só na repetição, média acima de zero no líquido, no excesso e no excesso − placebo; (2) juntando 173 e 174 (2020–26), os três com **IC97,5** inteiro acima de zero, porque é a segunda olhada na mesma regra; (3) líquido médio positivo em 2020–21 e em 2022–02/2023. Com n < 30, SEM AMOSTRA.
 - **Se falhar:** a tese "quem puxou o movimento" fica encerrada (55, 173, 174).
 
+### Resultado do 174 (28/12/2026): NÃO PASSA (falha nos 3 critérios)
+
+Log `claude/estudo174.log`. São 480 trades em 96 pares; os 508 do 173 foram reproduzidos exatamente na mesma rodada.
+
+| | n | Líquido | Excesso | Excesso − placebo |
+|---|---|---|---|---|
+| **Só a repetição (2020–22), IC95** | 480 | +0,16% [−1,54, +1,92] | −0,16% [−1,20, +0,84] | −0,63% [−2,16, +0,83] |
+| 173 + 174 (2020–26), IC97,5 | 988 | +0,58% [−0,50, +1,70] | +0,27% [−0,44, +0,95] | +0,03% [−0,97, +0,99] |
+
+- **Leitura:** em dado novo o efeito do 173 some. O excesso muda de sinal e, sem os 3 maiores trades, o líquido fica em −0,28%. 2020–21 deu +1,06%, 2022 em diante −1,30%.
+- **Descritivo:** "spot puxou" segue com excesso positivo (+0,69%), mas com IC [−0,68, +2,19]. Não é prova.
+- **Família "quem puxou o movimento" encerrada** (55, 173, 174). Não testar só o lado do spot sobre 2020–26.
+
 ## 175. PRÉ-REGISTRO (28/12/2026, antes de olhar qualquer retorno depois do evento): pump coreano, vender quando a alta vem da Upbit
 
 `monitor/replay_pump_coreano.py` (regra congelada no docstring). Tentativa única. Antes do registro só contei eventos.
@@ -3031,3 +3044,20 @@ Log `claude/estudo173.log`. Rodada com os preços pré-carregados até 30/11 (o 
 - **Controle:** altas do mesmo tamanho (faixas de 10–15%, 15–25% e 25%+) nas mesmas moedas, com fatia coreana ≤ 1× a mediana.
 - **Passa se:** líquido, excesso sobre vender o top 20 e excesso − controle com IC95 inteiro acima de zero, e líquido médio positivo em 2021–23 e em 2024–26. Com n < 30, SEM AMOSTRA.
 - **Ressalvas fixas:** moedas que a Upbit removeu não têm histórico (viés contra a hipótese). Sem stop, a cauda de squeeze aparece inteira: olhar o pior trade.
+
+### Resultado do 175 (28/12/2026): NÃO PASSA (falha nos 4 critérios)
+
+Log `claude/estudo175.log`. São 250 pares com mercado em won, 541 eventos, 470 trades em 164 semanas e 1.309 trades de controle.
+
+| | Média | IC95 |
+|---|---|---|
+| **Líquido** | **−0,17%** | [−1,76, +1,38] |
+| Excesso sobre vender o top 20 | +0,46% | [−0,95, +1,77] |
+| Excesso − controle (alta igual sem os coreanos) | +0,89% | [−0,81, +2,50] |
+| 2021–23 / 2024–26 | −1,12% / +0,27% | |
+
+- **Leitura:** o quadro dos estudos de venda de pump se repete. O trade típico ganha (mediana +2,64%, 277 de 470 positivos), mas a cauda de alta come tudo (CHZ em 03/2021, −120%). A direção contra o controle é a esperada, sem prova.
+- **Descritivos (não decidem):** com alta ≥ 15%, excesso de +1,87% [+0,17, +3,60], mas líquido de +1,03% com IC cruzando zero. É um de vários recortes, visto depois do resultado.
+- **Não variar** limiar, prazo ou stop sobre estes eventos.
+
+Próximo número livre: 176.
