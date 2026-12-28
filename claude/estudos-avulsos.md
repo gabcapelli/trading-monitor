@@ -3106,3 +3106,19 @@ Log `claude/estudo177.log`. São 162 trades, 127 moedas e 133 semanas.
 - **Trade:** vende o perpétuo na primeira abertura de hora a partir de 60 min depois do aviso, recompra 168 h depois, sem stop. Custo de 0,5% e funding real.
 - **Passa se:** líquido, excesso sobre vender 20 perpétuos sorteados da mesma faixa e excesso − placebo de −720 h com IC95 inteiro acima de zero, e líquido médio positivo em 2020–23 e em 2024–26. Com n < 30, SEM AMOSTRA.
 - **Ressalva fixa:** poder baixo. Com 82 trades de 7 dias em alts, só um efeito de uns 3% ou mais apareceria com clareza. Um "não passa" aqui não prova que o efeito não existe.
+
+### Resultado do 178 (28/12/2026): NÃO PASSA (falha nos 4 critérios)
+
+Log `claude/estudo178.log`. São 82 trades, 50 moedas e 65 semanas.
+
+| Vendido por 7 dias | Média | IC95 |
+|---|---|---|
+| **Líquido** | **−0,90%** | [−5,67, +3,55] |
+| Excesso sobre vender parecidas | −1,22% | [−5,13, +2,20] |
+| Excesso − placebo −720 h | +0,73% | [−5,43, +8,45] |
+| 2020–23 / 2024–26 | +0,02% / −1,31% | |
+
+- **Leitura:** a queda vista no 177 não se repete em avisos independentes; o excesso sai até do lado contrário. Como o registro avisava, o teste é fraco (IC de ±4 a 5 pontos): ele não confirma a pista, mas também não prova que ela é zero.
+- **Cauda de sempre:** a mediana é positiva (+3,27%, 49 de 82), e três altas de +35% a +81% em 7 dias (SENT, SPX, BONK) comem o ganho.
+- **Descritivo:** Bybit +7,06% líquido (n=18) e OKX −7,81% (n=17). São amostras pequenas em sentidos opostos: ruído. Não separar por corretora.
+- **Família "promoção de rendimento" encerrada** (177 e 178).

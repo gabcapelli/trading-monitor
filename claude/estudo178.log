@@ -1,0 +1,32 @@
+avisos 82 -> 82 trades, 50 moedas, 65 semanas
+  DECIDE liquido                                 n=   82 media  -0.904% IC95 [ -5.666,  +3.546]
+  DECIDE excesso sobre vender parecidas          n=   82 media  -1.219% IC95 [ -5.128,  +2.197]
+  DECIDE excesso - placebo -720h                 n=   82 media  +0.734% IC95 [ -5.425,  +8.450]
+  liquido 2020-23 +0.024% (n=25) | 2024-26 -1.310% (n=57)
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA
+descritivos (nao decidem):
+  funding (+ = vendido recebe)                   n=   82 media  -0.676% IC95 [ -1.926,  +0.075]
+  kucoin liq                                     n=   47 media  -1.454% IC95 [ -7.657,  +4.221]
+  kucoin excesso                                 n=   47 media  -0.255% IC95 [ -5.272,  +4.420]
+  bybit liq                                      n=   18 media  +7.059% IC95 [ +0.520, +12.999]
+  bybit excesso                                  n=   18 media  +3.499% IC95 [ -1.239,  +8.340]
+  okx liq                                        n=   17 media  -7.813% IC95 [-20.860,  +2.896]
+  okx excesso                                    n=   17 media  -8.880% IC95 [-18.819,  -0.966]
+  saida em 72h liq                               n=   82 media  +0.149% IC95 [ -2.684,  +3.040]
+  saida em 72h excesso                           n=   82 media  -0.371% IC95 [ -2.434,  +1.622]
+    2020: n=4 liq -8.66% exc -1.81%
+    2021: n=2 liq +7.31% exc +5.32%
+    2022: n=13 liq +0.45% exc +1.21%
+    2023: n=6 liq +2.47% exc +2.72%
+    2024: n=24 liq -3.42% exc -5.90%
+    2025: n=17 liq +8.38% exc +3.93%
+    2026: n=16 liq -8.44% exc -3.79%
+  sem os 3 maiores liq                           n=   79 media  -2.172% IC95 [ -7.113,  +2.170]
+  mediana liq +3.273% | mediana excesso +0.724% | positivos 49/82
+    okx    1000BONKUSDT 2024-11-07 08:00 ret +81.39% exc -66.90% | BONK launching on On-chain Earn
+    kucoin SENTUSDT     2026-01-26 12:00 ret +34.67% exc -54.00% | KuCoin Earn Will Be Launching the SENT Saving Coin
+    kucoin SPXUSDT      2025-03-19 10:00 ret +74.93% exc -62.58% | KuCoin Earn Will Be Launching the SPX Saving Coin
+    kucoin DYMUSDT      2024-04-08 10:00 ret -30.70% exc +13.12% | DYM Staking is Now Supported on KuCoin Earn
+    bybit  MONUSDT      2025-12-11 16:00 ret -29.14% exc +24.36% | Bybit On-Chain Earn: Monad (MON) Now Supported!
+    kucoin FARTCOINUSDT 2025-02-12 10:00 ret -41.02% exc +38.33% | KuCoin Earn Will Be Launching the FARTCOIN Saving Coin
