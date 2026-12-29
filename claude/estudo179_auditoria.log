@@ -1,0 +1,34 @@
+agrupado por MES
+  liq                                            meses=56 media +9.80% IC95 [+3.04, +17.44] IC99 [+1.19, +20.37]
+  exc                                            meses=56 media +6.72% IC95 [+1.60, +12.62] IC99 [+0.24, +14.83]
+  dpl                                            meses=53 media +8.96% IC95 [+3.03, +16.13] IC99 [+1.37, +19.04]
+3 melhores meses [('2024-02', 13, 76.0), ('2021-01', 22, 34.4), ('2021-04', 33, 10.1)]
+  liq sem os 3 melhores meses                    meses=53 media +5.10% IC95 [-0.09, +10.62] IC99 [-1.42, +12.65]
+  exc sem os 3 melhores meses                    meses=53 media +5.64% IC95 [+0.62, +10.78] IC99 [-0.85, +12.30]
+  dpl sem os 3 melhores meses                    meses=50 media +9.13% IC95 [+3.91, +15.05] IC99 [+2.59, +17.55]
+  sem os 5 maiores: liq +6.23% exc +3.23%
+  sem os 10 maiores: liq +3.87% exc +0.92%
+  sem os 20 maiores: liq +0.55% exc -1.70%
+extremos conferidos com 1h
+  entrada 1h depois, liq                         n=  368 media  +9.444% IC95 [ +3.058, +16.277]
+  entrada 6h depois, liq                         n=  368 media +10.091% IC95 [ +3.530, +17.278]
+  entrada 24h depois, liq                        n=  368 media  +7.972% IC95 [ +2.304, +14.050]
+    1000FLOKIUSDT 2024-02-28 diario +429.7% | 1h +429.7% | sinal +18% | max de 2023-05-05
+    ARKMUSDT      2024-02-17 diario +248.8% | 1h +248.8% | sinal +17% | max de 2023-12-20
+    AIOTUSDT      2025-08-08 diario +234.1% | 1h +234.1% | sinal +7% | max de 2025-05-08
+    STORJUSDT     2021-03-17 diario +221.4% | 1h +221.4% | sinal +6% | max de 2021-02-14
+    BTWUSDT       2026-08-05 diario +221.2% | 1h +221.2% | sinal +27% | max de 2026-06-20
+    DOGEUSDT      2021-04-14 diario +187.7% | 1h +187.7% | sinal +34% | max de 2021-02-08
+    LRCUSDT       2021-11-02 diario +185.2% | 1h +185.2% | sinal +61% | max de 2021-02-13
+    USUSDT        2026-07-04 diario +175.1% | 1h +175.1% | sinal +2% | max de 2025-12-12
+    DOLOUSDT      2025-07-15 diario +167.1% | 1h +167.1% | sinal +5% | max de 2025-05-02
+    PIPPINUSDT    2025-12-01 diario +124.9% | 1h +124.9% | sinal +48% | max de 2025-01-25
+  custo 1.0%                                     n=  368 media  +9.304% IC95 [ +2.838, +16.202]
+  custo 1.5%                                     n=  368 media  +8.804% IC95 [ +2.338, +15.702]
+  sinal <5%                                      n=   44 media  +9.784% IC95 [ -1.865, +22.530]
+  sinal 5-15%                                    n=  121 media +12.597% IC95 [ +4.531, +21.231]
+  sinal >15%                                     n=  203 media  +8.144% IC95 [ -1.041, +18.141]
+pior ponto no caminho: mediana -19.1 | p10 -53.6
+  carteira ate 2 posicoes de 10% do capital: 148 trades, capital final 4.23x, pior queda (so fechados) -22% | {'2020': 1.18, '2021': 1.66, '2022': 1.47, '2023': 1.75, '2024': 1.97, '2025': 2.44, '2026': 4.23}
+  carteira ate 5 posicoes de 10% do capital: 255 trades, capital final 8.90x, pior queda (so fechados) -28% | {'2020': 1.37, '2021': 2.53, '2022': 2.24, '2023': 2.53, '2024': 3.46, '2025': 5.9, '2026': 8.9}
+  carteira ate 10 posicoes de 10% do capital: 320 trades, capital final 13.21x, pior queda (so fechados) -41% | {'2020': 1.37, '2021': 3.22, '2022': 2.85, '2023': 3.23, '2024': 5.8, '2025': 8.81, '2026': 13.21}

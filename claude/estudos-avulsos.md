@@ -3174,3 +3174,47 @@ Próximo número livre: 179.
 - **Muda só o necessário:** volume médio ≥ US$ 1 milhão/dia (no 179 eram 5) e sem funding. Compra na abertura do dia seguinte, vende 14 dias depois, custo de 0,5%.
 - **Leitura fixada antes:** CONFIRMA se o líquido e o excesso − controle tiverem IC95 inteiro acima de zero. NÃO CONFIRMA se uma das duas médias for ≤ 0. No meio, INCONCLUSIVO.
 - **Ressalva fixa:** 150 dos 225 eventos são de 2021, ano de alta geral. Por isso o excesso − controle pesa mais que o líquido.
+
+### Resultado do 179 (29/12/2026): PASSA nos 4 critérios
+
+Log `claude/estudo179_181.log`; auditoria `claude/estudo179_auditoria.log`. São 368 trades, 220 moedas e 142 semanas.
+
+| Comprado por 14 dias | Média | IC95 |
+|---|---|---|
+| **Líquido** | **+9,80%** | [+3,34, +16,70] |
+| **Excesso sobre as 50 maiores** | **+6,72%** | [+1,43, +12,71] |
+| **Excesso − rompimento comum** | **+8,96%** | [+3,52, +15,41] |
+| 2020–23 / 2024–26 | +9,15% / +10,42% | |
+
+- **O ganho vem de poucos trades.** Mediana de −3,08%, 172 de 368 positivos. Sem os 10 maiores, o líquido cai para +3,87%; sem os 20 maiores, +0,55%. Quem pula sinais pode perder justamente os que pagam.
+- **Auditoria (descritiva):** entrar 1 h, 6 h ou 24 h depois dá +9,44%, +10,09% e +7,97%, todos com IC acima de zero. Com custo de 1,5%, +8,80%. Agrupando por mês, os três IC95 seguem acima de zero. Os 10 maiores ganhos batem com os candles de 1 h.
+- **Ponto fraco:** sem os 3 melhores meses, o líquido é +5,10% com IC tocando o zero ([−0,09, +10,62]).
+- **Risco no caminho:** o pior ponto mediano é de −19%, e em 1 de cada 10 trades passa de −54%. Não serve com alavancagem.
+- **A hipótese é aproximada.** A máxima é a do histórico na Binance. FLOKI (+426%) já tinha negociado mais alto fora dela em 2021, então "ninguém preso no prejuízo" não vale para todos os casos.
+
+### Resultados do 180 e do 181 (29/12/2026): NÃO PASSAM (falham nos 4 critérios)
+
+| | Líquido | Excesso | Excesso − placebo |
+|---|---|---|---|
+| 180, comprar as fortes na queda (n=310) | −1,19% [−5,03, +2,89] | −0,07% [−2,87, +3,35] | +0,61% [−2,89, +4,41] |
+| 181, vender as fracas na alta (n=405) | −1,64% [−4,63, +1,31] | +1,23% [−0,65, +3,01] | −0,75% [−3,46, +1,90] |
+
+Segurar a queda ou ficar para trás na alta não prevê a semana seguinte. Família encerrada.
+
+### Resultado do 182 (29/12/2026): CONFIRMA pelo critério, com ressalva séria
+
+Log `claude/estudo182.log`; recorte por época em `claude/estudo179_recente.log`. São 225 trades, 163 moedas e 91 semanas.
+
+| Comprado por 14 dias, à vista | Média | IC95 |
+|---|---|---|
+| **Líquido** | **+18,19%** | [+2,91, +34,13] |
+| **Excesso − rompimento comum** | **+14,88%** | [+1,55, +29,32] |
+| Excesso sobre o mercado (não decidia) | +5,31% | [−3,13, +14,67] |
+
+- **A confirmação é de 2020–21.** De 2022 a 2026 são só 41 trades, com líquido de −5,64% [−15,75, +6,24]. A amostra é pequena para concluir, mas não apoia a regra nas moedas à vista de hoje.
+- **No perpétuo o quadro é o contrário:** de 2022 a 2026 são 209 trades, líquido de +9,53% [+1,14, +18,37] e excesso − controle de +13,23% [+5,88, +21,24]. As moedas que ficam só no spot hoje são as menos disputadas, mas essa explicação veio depois do dado.
+- **Não é prova totalmente independente:** as moedas e datas são outras, mas o mercado de 2021 é o mesmo do 179.
+
+**Conclusão da rodada:** o 179 é o resultado direcional mais forte do projeto e vai para o papel se o Gabriel aprovar. Um PASSA em cerca de 180 estudos ainda pode ser sorte. **Não variar** prazo, base, volume ou stop sobre estes eventos.
+
+Próximo número livre: 183.

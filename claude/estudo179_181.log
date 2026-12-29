@@ -1,0 +1,77 @@
+674 pares carregados
+
+=== 179 maxima historica depois de base, comprado 14d: 368 trades, 220 moedas, 142 semanas
+  DECIDE liquido                                 n=  368 media  +9.804% IC95 [ +3.338, +16.702]
+  DECIDE excesso                                 n=  368 media  +6.716% IC95 [ +1.434, +12.713]
+  DECIDE excesso - controle                      n=  293 media  +8.958% IC95 [ +3.523, +15.406]
+  liquido 2020-23 +9.145% (n=178) | 2024-26 +10.422% (n=190)
+criterios: [True, True, True, True] 
+DECISAO: PASSA
+descritivos (nao decidem):
+  funding                                        n=  368 media  +0.050% IC95 [ -1.060,  +1.354]
+  sem os 3 maiores                               n=  365 media  +7.381% IC95 [ +1.599, +13.228]
+    2020: n=15 liq +21.68% exc +13.19%
+    2021: n=144 liq +8.96% exc +1.47%
+    2022: n=5 liq -24.04% exc -11.85%
+    2023: n=14 liq +9.47% exc +3.97%
+    2024: n=72 liq +13.40% exc +12.05%
+    2025: n=54 liq +9.25% exc +13.08%
+    2026: n=64 liq +8.06% exc +7.69%
+  mediana liq -3.08% | mediana exc -4.91% | positivos 172/368
+    BULLAUSDT     2026-02-01 liq -92.6% exc -91.5%
+    TRADOORUSDT   2026-04-13 liq -88.6% exc -83.1%
+    TUTUSDT       2026-08-10 liq -69.6% exc -82.1%
+    AIOTUSDT      2025-08-08 liq +241.7% exc +239.5%
+    ARKMUSDT      2024-02-17 liq +246.2% exc +228.5%
+    1000FLOKIUSDT 2024-02-28 liq +426.0% exc +394.0%
+
+=== 180 forca relativa na queda, comprado 7d: 310 trades, 125 moedas, 62 semanas
+  DECIDE liquido                                 n=  310 media  -1.193% IC95 [ -5.027,  +2.887]
+  DECIDE excesso                                 n=  310 media  -0.065% IC95 [ -2.870,  +3.348]
+  DECIDE excesso - controle                      n=  310 media  +0.610% IC95 [ -2.892,  +4.408]
+  liquido 2020-23 -0.236% (n=225) | 2024-26 -3.728% (n=85)
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA
+descritivos (nao decidem):
+  funding                                        n=  310 media  +0.261% IC95 [ -0.040,  +0.660]
+  sem os 3 maiores                               n=  307 media  -2.957% IC95 [ -6.221,  +0.188]
+    2020: n=35 liq +8.60% exc +0.63%
+    2021: n=90 liq +0.40% exc +0.89%
+    2022: n=70 liq -5.95% exc -0.87%
+    2023: n=30 liq +0.89% exc +0.18%
+    2024: n=40 liq -5.31% exc -6.12%
+    2025: n=25 liq -6.58% exc -3.11%
+    2026: n=20 liq +2.99% exc +12.76%
+  mediana liq -2.91% | mediana exc -2.44% | positivos 118/310
+    LUNAUSDT      2022-05-06 liq -94.7% exc -54.9%
+    AKEUSDT       2026-11-15 liq -56.5% exc -51.6%
+    CRVUSDT       2022-05-06 liq -47.1% exc -1.8%
+    IOSTUSDT      2021-01-12 liq +91.1% exc +55.8%
+    AVAXUSDT      2021-01-12 liq +97.6% exc +60.1%
+    EVAAUSDT      2026-11-15 liq +349.2% exc +356.1%
+
+=== 181 fraqueza relativa na alta, vendido 7d: 405 trades, 163 moedas, 81 semanas
+  DECIDE liquido                                 n=  405 media  -1.635% IC95 [ -4.627,  +1.307]
+  DECIDE excesso                                 n=  405 media  +1.225% IC95 [ -0.648,  +3.005]
+  DECIDE excesso - controle                      n=  400 media  -0.750% IC95 [ -3.464,  +1.902]
+  liquido 2020-23 -1.795% (n=290) | 2024-26 -1.232% (n=115)
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA
+descritivos (nao decidem):
+  funding                                        n=  405 media  +0.024% IC95 [ -0.284,  +0.328]
+  sem os 3 maiores                               n=  402 media  -2.231% IC95 [ -4.815,  +0.421]
+    2020: n=55 liq -5.44% exc -2.21%
+    2021: n=115 liq -5.97% exc +1.86%
+    2022: n=70 liq +6.48% exc +1.42%
+    2023: n=50 liq +0.23% exc +3.56%
+    2024: n=50 liq -0.35% exc +2.35%
+    2025: n=35 liq -4.00% exc -4.63%
+    2026: n=30 liq +0.53% exc +5.69%
+  mediana liq +0.95% | mediana exc +3.37% | positivos 215/405
+    DOGEUSDT      2021-02-03 liq -121.3% exc -80.7%
+    BTWUSDT       2026-09-19 liq -106.2% exc -96.6%
+    YFIUSDT       2020-11-06 liq -82.8% exc -70.6%
+    ENSUSDT       2022-05-05 liq +56.7% exc +10.0%
+    ARIAUSDT      2026-04-14 liq +82.8% exc +86.0%
+    LUNAUSDT      2022-05-05 liq +95.2% exc +51.6%
+[13s]

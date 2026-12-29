@@ -1,0 +1,23 @@
+182: 225 eventos, 163 moedas, 91 semanas, com >= 5 controles 160 | {'2019': 7, '2020': 29, '2021': 150, '2022': 5, '2023': 12, '2024': 16, '2025': 1, '2026': 5}
+  DECIDE liquido                                 n=  225 media +18.190% IC95 [ +2.912, +34.130]
+  excesso (desc.)                                n=  225 media  +5.311% IC95 [ -3.133, +14.671]
+  DECIDE excesso - controle                      n=  160 media +14.877% IC95 [ +1.553, +29.320]
+DECISAO: CONFIRMA
+    2019: n=7 liq -6.19% exc -10.24%
+    2020: n=29 liq +13.65% exc +5.84%
+    2021: n=148 liq +26.83% exc +9.14%
+    2022: n=7 liq -5.77% exc +2.09%
+    2023: n=12 liq +1.72% exc -0.84%
+    2024: n=16 liq -10.60% exc -14.56%
+    2025: n=1 liq -17.39% exc -10.73%
+    2026: n=5 liq -4.90% exc -3.36%
+  sem os 3 maiores                               n=  222 media +13.492% IC95 [ +1.016, +27.078]
+  mediana -0.06% | positivos 112/225
+    CTXCUSDT      2024-12-14 liq -69.6% exc -48.2%
+    PNTUSDT       2021-05-06 liq -63.4% exc -20.5%
+    JUVUSDT       2021-05-19 liq -61.9% exc -27.6%
+    MFTUSDT       2021-01-26 liq +282.4% exc +217.2%
+    XVSUSDT       2021-01-24 liq +312.5% exc +263.9%
+    RVNUSDT       2021-02-10 liq +326.3% exc +312.1%
+    CHRUSDT       2021-03-05 liq +352.1% exc +298.3%
+    GALAUSDT      2021-11-16 liq +419.1% exc +420.0%
