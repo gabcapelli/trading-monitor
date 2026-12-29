@@ -3146,3 +3146,22 @@ Log `claude/estudo178.log`. São 82 trades, 50 moedas e 65 semanas.
 - **Família "promoção de rendimento" encerrada** (177 e 178).
 
 Próximo número livre: 179.
+
+## 179 a 181. PRÉ-REGISTRO (29/12/2026, antes de olhar qualquer retorno depois do sinal): máxima histórica, força relativa na queda e fraqueza relativa na alta
+
+`monitor/replay_maxima_forca.py` (regras congeladas no docstring). Uma tentativa cada. Antes do registro só contei eventos. Candles diários de 674 perpétuos cripto da Binance, inclusive deslistados, até 30/11/2026, sem ouro tokenizado.
+
+| | 179 | 180 | 181 |
+|---|---|---|---|
+| **Sinal** | Fechamento acima do maior fechamento da história, feito há 30 dias ou mais | BTC cai ≥ 5% no dia: as 5 que mais seguraram entre as 50 de maior volume | BTC sobe ≥ 5% no dia: as 5 que menos subiram entre as 50 |
+| **Trade** | Comprar, 14 dias | Comprar, 7 dias | Vender, 7 dias |
+| **Hipótese** | Ninguém está preso no prejuízo esperando empatar para vender | Há comprador absorvendo a queda | Há vendedor segurando a alta |
+| **Custo** | 0,5% + funding real | 0,3% + funding real | 0,3% + funding real |
+| **Controle** | Rompimento comum de 30 dias, com o preço ainda ≤ 70% da máxima histórica e alta do dia parecida | As 5 mais fortes, 14 dias antes | As 5 mais fracas, 14 dias antes |
+| **Amostra** | 368 eventos, 220 moedas, 150 semanas | 62 dias, 310 trades | 81 dias, 405 trades |
+
+- **Por que não repete:** 34, 45, 46 e 62 rompem máximas de 20 a 55 dias sem olhar se há oferta presa acima. Os estudos de momentum (16, 18, 163) não condicionam ao dia de estresse do mercado.
+- **Entrada:** abertura do dia seguinte ao sinal (00:00 UTC). Sem stop.
+- **Passa se (tudo junto):** líquido, excesso sobre a média das 50 de maior volume e excesso − controle com IC95 inteiro acima de zero (bootstrap por semana), e líquido médio positivo em 2020–23 e em 2024–26. Com n < 30 trades ou < 20 semanas, SEM AMOSTRA.
+- **Ressalva fixa:** são três testes na mesma rodada, então um PASSA no limite é fraco. Os trades do mesmo dia andam juntos, e o que vale é o número de semanas.
+- **Descartado na viabilidade:** réplica da Monitoring Tag no selo de alerta da Bithumb. A API oficial só devolve os 5 avisos mais recentes e ignora a paginação. SEM DADO.
