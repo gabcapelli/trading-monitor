@@ -3226,3 +3226,19 @@ Próximo número livre: 183.
 - **Conferência antes de ligar:** o histórico inteiro passou pela função do papel e deu os mesmos 368 sinais do estudo. Um ciclo completo com preços da API (PIEVERSE, 11/2026) bateu no líquido e no excesso.
 - **Leitura fixada antes do 1º trade:** com 60 trades fechados (cerca de 1 ano), líquido ou excesso médio ≤ 0 encerra. Com 120, aprova só se os dois IC95 ficarem acima de zero. O poder é baixo: mesmo com o efeito inteiro do estudo, 120 trades confirmam em menos da metade das vezes.
 - **Fora do registro:** os seis sinais de 30/11 a 28/12/2026 (EVAA, FIGHT, BTW, CAP, VVV e MAGMA), anteriores ao início. Os sinais contam a partir do fechamento de 29/12.
+
+## 183 a 186. PRÉ-REGISTRO (29/12/2026, antes de olhar qualquer retorno depois do sinal): quem está preso e quem está comprando
+
+`monitor/replay_presos.py` (regras congeladas no docstring). Uma tentativa cada. Antes do registro só contei eventos. Dado novo: candle diário completo de 674 perpétuos, inclusive deslistados, com máxima, mínima e número de negócios (`monitor/dados_ohlc.py`), até 30/11/2026.
+
+| | Sinal | Trade | Hipótese | Amostra |
+|---|---|---|---|---|
+| **183** | Fechamento abaixo da mínima histórica, feita há ≥ 30 dias | Vender, 14 dias | Todo comprador no prejuízo, sem preço antigo de referência | 1.209 eventos, 157 semanas |
+| **184** | Volume recorde de 60 dias e ≥ 3× a média, com preço parado (< 5%) | Comprar, 14 dias | Prêmio de volume alto das ações: a atenção traz compradores | 1.382 eventos, 306 semanas |
+| **185** | Fechamento acima do preço médio de compra depois de ≥ 60 dias abaixo | Vender, 14 dias | Quem ficou preso vende quando empata (a outra face do 179) | 575 eventos, 170 semanas |
+| **186** | Negócio médio ≥ 2× o normal em dia de alta de até 10% | Comprar, 7 dias | Comprador grande divide a ordem em vários dias | 563 eventos, 221 semanas |
+
+- **Por que não repete:** o 79 vende alta de 50% com volume; os 68 e 69 usam compra agressiva candle a candle; os 34, 45 e 46 rompem 7 a 55 dias. Nenhum estudo olhou a mínima histórica, o preço médio de compra ou o número de negócios.
+- **Comum aos quatro:** volume médio ≥ US$ 5 milhões/dia, ≥ 90 dias de perpétuo, entrada na abertura do dia seguinte, custo de 0,5% e funding real. As vendas têm stop de +30%.
+- **Controle:** o mesmo movimento do dia, em outra moeda e a até 15 dias, sem a condição testada.
+- **Passa se (tudo junto):** líquido, excesso sobre as 50 maiores e excesso − controle com **IC de 98,75%** inteiro acima de zero (95% corrigido para 4 testes), e líquido médio positivo em 2020–23 e em 2024–26.
