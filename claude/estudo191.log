@@ -1,0 +1,16 @@
+=== 191 vendido no token, comprado em BTC, 7d: 205 trades, 120 semanas
+  DECIDE liquido protegido                       n=  205 media  -3.605% IC95 [ -7.630,  -0.097]
+  DECIDE diferenca contra parecidas              n=  179 media  -1.749% IC95 [ -4.760,  +0.773]
+  liquido 1a metade (ate 2024-08-16) -1.99% | 2a -5.20%
+criterios: [False, False, False] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  bruto sem protecao                             n=  205 media  -2.066% IC95 [ -6.416,  +2.035]
+  funding das duas pernas                        n=  205 media  -0.466% IC95 [ -1.190,  -0.069]
+  liquido kraken                                 n=  103 media  -3.555% IC95 [ -9.754,  +1.615]
+  liquido coinone                                n=   71 media  -6.169% IC95 [-13.210,  -0.409]
+  liquido okx                                    n=   31 media  +2.098% IC95 [ -3.147,  +7.454]
+    2020: n=2 liq -8.4 | 2021: n=26 liq -7.4 | 2022: n=21 liq +0.5 | 2023: n=31 liq -0.9 | 2024: n=35 liq -5.8 | 2025: n=75 liq -1.1 | 2026: n=15 liq -14.8
+  sem os 3 maiores                               n=  202 media  -4.132% IC95 [ -8.213,  -0.705]
+  mediana liq +0.36% | positivos 108/205
+    RSRUSDT 2024-11-27 -215%; RIVERUSDT 2026-01-21 -143%; AVAXUSDT 2021-01-06 -83%; CRVUSDT 2021-01-16 -82%; RLCUSDT 2022-05-06 +30%; ZECUSDT 2025-11-25 +30%; TOKENUSDT 2025-01-16 +31%; API3USDT 2022-05-06 +34%

@@ -3311,3 +3311,19 @@ Logs `claude/estudo187_190.log` e `claude/estudo187_auditoria.log`. Médias por 
 - **Datas falsas excluídas na contagem:** a OKX dá a mesma data (29/01/2021 08:08) para 58 moedas, e a Coinone tem lotes parecidos. Nessas duas, dia com 5 ou mais moedas fica fora.
 - **Controle:** até 20 moedas da mesma data com alta parecida nos 30 dias anteriores.
 - **Passa se (tudo junto):** líquido protegido e diferença contra o controle com IC95 inteiro acima de zero, e líquido médio positivo nas duas metades. É um teste só, por isso IC95.
+
+### Resultado do 191 (29/12/2026): NÃO PASSA, e derruba a hipótese do 187 ao 189
+
+Log `claude/estudo191.log`. Falha nos três critérios.
+
+| Medida (n=205) | Média | IC95 |
+|---|---|---|
+| Líquido protegido | −3,61% | [−7,63, −0,10] |
+| Diferença contra moedas parecidas | −1,75% | [−4,76, +0,77] |
+
+- **O efeito não se repete.** No 187 ao 189 a estreante ficava 3,3 pontos atrás das parecidas; aqui ficou à frente. O achado anterior era provavelmente acaso ou particular daqueles mercados.
+- **Cauda da venda:** RSR (−215%) e RIVER (−143%) em 7 dias. A mediana é de +0,36%, mas poucos disparos consomem tudo.
+- **Limite do 187, visto depois:** a Bithumb também tem dias com 8 a 14 moedas na mesma data, talvez migração e não estreia. Não muda a decisão, porque o 187 não passou.
+- **Família "estreia em outro mercado" encerrada:** 29, 41, 109, 111, 116, 166 e 187 a 191. Não abrir com outra corretora, prazo ou proteção.
+
+Próximo número livre: 192.
