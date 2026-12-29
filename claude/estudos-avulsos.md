@@ -3218,3 +3218,11 @@ Log `claude/estudo182.log`; recorte por época em `claude/estudo179_recente.log`
 **Conclusão da rodada:** o 179 é o resultado direcional mais forte do projeto e vai para o papel se o Gabriel aprovar. Um PASSA em cerca de 180 estudos ainda pode ser sorte. **Não variar** prazo, base, volume ou stop sobre estes eventos.
 
 Próximo número livre: 183.
+
+### Papel do 179 (ligado em 29/12/2026, aprovado pelo Gabriel)
+
+`monitor/maxima_paper.py` → `claude/maxima-paper.md`, no workflow horário.
+- **Regra:** a do estudo, congelada no docstring. Todos os sinais entram, sem limite de posições e sem alavancagem.
+- **Conferência antes de ligar:** o histórico inteiro passou pela função do papel e deu os mesmos 368 sinais do estudo. Um ciclo completo com preços da API (PIEVERSE, 11/2026) bateu no líquido e no excesso.
+- **Leitura fixada antes do 1º trade:** com 60 trades fechados (cerca de 1 ano), líquido ou excesso médio ≤ 0 encerra. Com 120, aprova só se os dois IC95 ficarem acima de zero. O poder é baixo: mesmo com o efeito inteiro do estudo, 120 trades confirmam em menos da metade das vezes.
+- **Fora do registro:** os seis sinais de 30/11 a 28/12/2026 (EVAA, FIGHT, BTW, CAP, VVV e MAGMA), anteriores ao início. Os sinais contam a partir do fechamento de 29/12.
