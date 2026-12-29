@@ -3165,3 +3165,12 @@ Próximo número livre: 179.
 - **Passa se (tudo junto):** líquido, excesso sobre a média das 50 de maior volume e excesso − controle com IC95 inteiro acima de zero (bootstrap por semana), e líquido médio positivo em 2020–23 e em 2024–26. Com n < 30 trades ou < 20 semanas, SEM AMOSTRA.
 - **Ressalva fixa:** são três testes na mesma rodada, então um PASSA no limite é fraco. Os trades do mesmo dia andam juntos, e o que vale é o número de semanas.
 - **Descartado na viabilidade:** réplica da Monitoring Tag no selo de alerta da Bithumb. A API oficial só devolve os 5 avisos mais recentes e ignora a paginação. SEM DADO.
+
+## 182. PRÉ-REGISTRO (29/12/2026, antes de olhar qualquer retorno destes eventos): repetição do 179 em moedas à vista que ele não usou
+
+`monitor/replay_maxima_spot.py` (regra congelada no docstring). Tentativa única.
+- **Por quê:** o 179 passou nos 4 critérios, mas é um entre cerca de 180 estudos, e um PASSA por sorte era esperado. Aqui a mesma regra roda sem ajuste em eventos novos.
+- **Eventos:** pares USDT à vista da Binance, inclusive deslistados, só quando a moeda não era elegível no 179 (sem perpétuo, ou perpétuo com menos de 60 dias) e a 14 dias ou mais de um evento dele. **225 eventos, 163 moedas, 91 semanas**; 160 com 5 ou mais controles.
+- **Muda só o necessário:** volume médio ≥ US$ 1 milhão/dia (no 179 eram 5) e sem funding. Compra na abertura do dia seguinte, vende 14 dias depois, custo de 0,5%.
+- **Leitura fixada antes:** CONFIRMA se o líquido e o excesso − controle tiverem IC95 inteiro acima de zero. NÃO CONFIRMA se uma das duas médias for ≤ 0. No meio, INCONCLUSIVO.
+- **Ressalva fixa:** 150 dos 225 eventos são de 2021, ano de alta geral. Por isso o excesso − controle pesa mais que o líquido.
