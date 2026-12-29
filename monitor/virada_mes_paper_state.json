@@ -4,7 +4,8 @@
    "compra": "2026-12-29",
    "ultimo": "2026-12-30",
    "venda": "2027-01-06",
-   "status": "aguardando"
+   "status": "aguardando",
+   "avisou_compra": true
   }
  },
  "iniciado": "2026-12-12",
