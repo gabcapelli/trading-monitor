@@ -3350,3 +3350,33 @@ Próximo número livre: 192.
 - **Hipóteses:** no 193, fundos vendem tudo por regra de risco e o preço volta. No 194, a tese mais repetida do mercado: mais dólar no sistema, BTC sobe.
 - **Controles:** no 193, o mesmo trade aberto nos 90 dias em volta. No 194, as semanas de liquidez em baixa.
 - **Passa se (tudo junto):** líquido e diferença contra o controle com IC de 97,5% inteiro acima de zero, e os dois positivos nas duas metades.
+
+### Resultado do 192 (29/12/2026): INCONCLUSIVO
+
+Log `claude/estudo192.log`. São 69 trades, 53 moedas e 45 semanas.
+
+| Comprado por 14 dias, perpétuo da Bybit | Média | IC95 |
+|---|---|---|
+| Líquido | +8,20% | [−5,55, +28,25] |
+| Excesso − rompimento comum (n=45) | +1,84% | [−17,47, +30,02] |
+| Excesso sobre o mercado (não decidia) | +6,52% | [−7,73, +26,94] |
+
+- **A média é parecida com a do 179 (+9,80%), mas vem de um trade.** TURBO (+464%, 05/2024) responde por 6,7 dos 8,2 pontos. Sem os 3 maiores, −3,03%. Mediana de −6,05%, 31 de 69 positivos.
+- **2025 e 2026 somam 21 trades com líquido negativo** (−4,7% e −39,3%), poucos para concluir.
+- **Leitura:** não derruba nem reforça o 179. Combina com o que já se sabia: ganho concentrado em pouquíssimos disparos. O papel segue sem mudança.
+
+### Resultados do 193 e do 194 (29/12/2026): NÃO PASSAM
+
+Log `claude/estudo193_194.log`. IC de 97,5%.
+
+| | n | Líquido | Diferença contra o controle |
+|---|---|---|---|
+| 193, comprar depois do disparo do VIX | 77 | −1,33% [−4,30, +1,65] | −2,37% [−5,30, +0,54] |
+| 194, BTC nas semanas de liquidez em alta | 242 de 484 semanas | **+1,82%** [+0,39, +3,56] | +1,67% [−0,20, +3,71] |
+
+- **193:** o tombo da bolsa não é ponto de compra em cripto; em média o preço seguiu caindo. Não testar a venda sobre estes eventos.
+- **194 passa em 2 de 3 critérios.** Falha por pouco na diferença contra as semanas de baixa. O efeito encolheu: diferença de +2,20 pontos por semana até 03/2022 e +1,05 depois, e em 2024 saiu ao contrário (+0,43% contra +2,92%).
+  - O líquido positivo sozinho não basta: o BTC subiu no período, e ficar comprado em qualquer metade das semanas também renderia.
+  - Não há amostra independente (é um ativo e uma história só). Só o tempo decide. **Não variar** a janela de 4 semanas nem a fórmula.
+
+Próximo número livre: 195.

@@ -1,0 +1,27 @@
+=== 193 VIX +15% no dia, comprar BTC e ETH 7d: 77 trades, 64 meses
+  DECIDE liquido                      -1.329%  IC97.5 [-4.297, +1.648]
+  DECIDE diferenca do controle        -2.370%  IC97.5 [-5.296, +0.542]
+  metades (liquido, diferenca): ate 2021-07-19 -1.66 / -3.53 | depois -1.01 / -1.24
+criterios: [False, False, False] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  so BTC, IC95                        -0.198%  IC95 [-2.784, +2.466]
+  mediana -1.47% | positivos 33/77 | 2020-03-05 -50%; 2018-01-29 -40%; 2018-11-12 -27%; 2021-09-28 +25%; 2020-03-16 +25%; 2021-01-27 +29%
+
+=== 194 liquidez do Fed subindo, BTC comprado na semana: 484 semanas, 242 compradas
+  DECIDE liquido por semana           +1.821%  IC97.5 [+0.394, +3.563]
+  DECIDE diferenca do controle        +1.671%  IC97.5 [-0.204, +3.708]
+  metades (liquido, diferenca): ate 2022-03-30 +2.66 / +2.20 | depois +0.91 / +1.05
+criterios: [True, False, True] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+    2017: alta +8.96% (n=13) | baixa +6.09%
+    2018: alta -2.96% (n=12) | baixa -1.76%
+    2019: alta +1.41% (n=27) | baixa +1.74%
+    2020: alta +4.57% (n=36) | baixa +3.01%
+    2021: alta +1.31% (n=34) | baixa -0.52%
+    2022: alta +0.33% (n=18) | baixa -2.44%
+    2023: alta +3.34% (n=25) | baixa +0.93%
+    2024: alta +0.43% (n=25) | baixa +2.92%
+    2025: alta +0.52% (n=27) | baixa -0.48%
+    2026: alta -0.06% (n=25) | baixa -1.40%

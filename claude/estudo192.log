@@ -1,0 +1,11 @@
+192: 69 eventos, 53 moedas, 45 semanas, com >= 5 controles 45 | {'2023': 7, '2024': 41, '2025': 19, '2026': 2}
+  DECIDE liquido                                 n=   69 media  +8.197% IC95 [ -5.554, +28.249]
+  DECIDE excesso - controle                      n=   45 media  +1.839% IC95 [-17.470, +30.024]
+DECISAO: INCONCLUSIVO 
+descritivos (nao decidem):
+  excesso                                        n=   69 media  +6.516% IC95 [ -7.728, +26.944]
+  funding                                        n=   69 media  -0.338% IC95 [ -0.946,  +0.386]
+    2023: n=7 liq +26.7 exc +21.4 | 2024: n=41 liq +13.3 exc +6.1 | 2025: n=19 liq -4.7 exc +5.6 | 2026: n=2 liq -39.3 exc -29.3
+  sem os 3 maiores                               n=   66 media  -3.034% IC95 [-10.579,  +5.427]
+  mediana -6.05% | positivos 31/69
+    CUDISUSDT 2025-09-15 -60%; L3USDT 2025-03-28 -47%; REXUSDT 2025-05-03 -47%; PLAYSOUTUSDT 2026-04-16 -45%; 10000LADYSUSDT 2024-03-09 +56%; MOCAUSDT 2024-12-17 +67%; AGIUSDT 2024-02-29 +74%; KASUSDT 2023-11-05 +133%; ZORAUSDT 2025-07-22 +169%; 1000TURBOUSDT 2024-05-18 +464%
