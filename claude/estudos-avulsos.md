@@ -3293,10 +3293,21 @@ Logs `claude/estudo187_190.log` e `claude/estudo187_auditoria.log`. Médias por 
 | 189, par em lira, vender | 106 | +3,01% [−1,95, +7,93] | **+4,39%** [+0,90, +7,71] | **+14,30%** [+6,09, +23,33] |
 | 190, pedido de ETF, comprar | 61 | +0,17% [−4,92, +7,00] | +1,28% [−2,88, +7,17] | +0,78% [−4,51, +7,07] |
 
-- **189 falha em um critério só, o líquido.** O 187 falha em dois, o 188 e o 190 em três ou mais.
+- **189 falha em um critério só, o líquido.** O 187 falha em dois; o 188 e o 190, nos quatro.
 - **O controle de 30 dias antes foi generoso demais:** a moeda costuma ganhar a estreia porque subiu (placebo de −9,9% no 189), o que infla a diferença.
 - **Auditoria com controle mais justo (descritiva):** outras moedas, na mesma data, com alta parecida nos 30 dias anteriores e sem estreia. Elas não devolvem (−0,22% [−1,01, +0,52]). As estreantes ficam +3,25% [+1,59, +4,89] à frente na venda, n=233. A devolução relativa existe e vem da estreia, não da alta anterior.
 - **Por que não passa mesmo assim:** a venda sozinha carrega o risco do mercado inteiro. Um trade ruim custa de 50% a 68%.
 - **190:** o pedido de ETF não move o preço de forma aproveitável. Sem o trade de HBAR (+105%), a média fica negativa.
 - **Conferência:** 90 de 91 avisos de par em lira batem com a data usada (o outro é LUNA, trocada de rede), e 5 trades extremos batem com a API da Binance.
 - **Não variar** prazo ou sentido sobre estes eventos. A versão protegida com BTC só pode ser decidida em mercados novos.
+
+## 191. PRÉ-REGISTRO (29/12/2026, antes de olhar qualquer preço depois destas estreias): porta nova de varejo, com proteção em BTC
+
+`monitor/replay_portas_hedge.py` (regra congelada no docstring). Repete a ideia do 187 ao 189 em três mercados que nenhum estudo olhou: **Kraken** (par em dólar), **Coinone** (par em won) e **OKX** (par USDT à vista).
+
+- **Trade:** na primeira meia-noite UTC depois da estreia, vende o perpétuo do token e compra o mesmo valor em perpétuo de BTC. Desfaz os dois 7 dias depois. Custo de 0,7% (0,5% + 0,2%) e funding real das duas pernas.
+- **Por que com proteção:** nos três estudos anteriores o token ficou atrás do mercado, mas a venda sozinha não passou por carregar o risco do mercado.
+- **Amostra:** 205 eventos em 120 semanas (103 Kraken, 71 Coinone, 31 OKX). Fora as moedas com estreia já vista (Upbit, Coinbase, Bithumb, Bybit, lira) a menos de 14 dias.
+- **Datas falsas excluídas na contagem:** a OKX dá a mesma data (29/01/2021 08:08) para 58 moedas, e a Coinone tem lotes parecidos. Nessas duas, dia com 5 ou mais moedas fica fora.
+- **Controle:** até 20 moedas da mesma data com alta parecida nos 30 dias anteriores.
+- **Passa se (tudo junto):** líquido protegido e diferença contra o controle com IC95 inteiro acima de zero, e líquido médio positivo nas duas metades. É um teste só, por isso IC95.

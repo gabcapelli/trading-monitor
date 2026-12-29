@@ -3,7 +3,10 @@ Estreias a vista de moedas que tem perpetuo na Binance (estudos 187 a 189). Guar
 - bithumb: inicio (ms) do 1o dia coreano com volume no par KRW (so moedas ainda listadas).
 - bybit:   1a hora (ms) com volume do par USDT a vista (inclui removidas).
 - lira:    1o arquivo mensal e 1o dia do par TRY a vista na Binance (data.binance.vision, inclui removidos).
-Uso: python estreias_corretoras.py bithumb | bybit | lira     Cache: cache_anuncios/estreias_<fonte>.json
+- kraken:  hora (ms) do 1o negocio do par em dolar (so pares ainda listados). Estudo 191.
+- coinone: inicio (ms) do 1o dia com volume do par KRW (so moedas ainda listadas). Estudo 191.
+- okx:     hora de listagem oficial do par USDT a vista (so pares ainda listados). Estudo 191.
+Uso: python estreias_corretoras.py bithumb | bybit | lira | kraken | coinone | okx     Cache: cache_anuncios/estreias_<fonte>.json
 """
 import json, os, re, sys, threading, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -73,11 +76,37 @@ def lira(b, ini):
     return int(datetime.fromisoformat((d[0] if d else m[0] + "-01")).replace(tzinfo=timezone.utc).timestamp() * 1000)
 
 
+def kraken(par, ini):
+    v = get(f"https://api.kraken.com/0/public/Trades?pair={par}&since=0&count=1", passo=1.1)
+    r = [x for k, x in (v.get("result") or {}).items() if k != "last"]
+    return int(r[0][0][2] * 1000) if r and r[0] else None
+
+
+def coinone(b, ini):
+    ts, menor = "", None
+    while True:
+        v = (get(f"https://api.coinone.co.kr/public/v2/chart/KRW/{b}?interval=1d&size=500{ts}", passo=.15) or {}).get("chart") or []
+        c = [x["timestamp"] for x in v if float(x["target_volume"]) > 0]
+        if c: menor = min(c + ([menor] if menor else []))
+        if len(v) < 500 or (menor and menor < ini): return menor
+        ts = f"&timestamp={min(x['timestamp'] for x in v) - 1}"
+
+
 if __name__ == "__main__":
     f, P, t0 = sys.argv[1], perps(), time.time()
     out = json.load(open(arq(f))) if os.path.exists(arq(f)) else {}
     alvo = sorted(set(P) - set(out))
-    fn = {"bithumb": bithumb, "bybit": bybit, "lira": lira}[f]
+    fn = {"bithumb": bithumb, "bybit": bybit, "lira": lira, "kraken": kraken, "coinone": coinone, "okx": None}[f]
+    if f == "okx":
+        r = get("https://www.okx.com/api/v5/public/instruments?instType=SPOT")["data"]
+        out = {x["baseCcy"]: int(x["listTime"]) for x in r if x["quoteCcy"] == "USDT" and x["baseCcy"] in P and x["listTime"]}; alvo = []
+    if f == "coinone":
+        vivos = {x["target_currency"].upper() for x in get("https://api.coinone.co.kr/public/v2/markets/KRW")["markets"]}
+        alvo = [b for b in alvo if b in vivos]
+    if f == "kraken":
+        r = get("https://api.kraken.com/0/public/AssetPairs")["result"]
+        par = {{"XBT": "BTC", "XDG": "DOGE"}.get(b, b): k for k, v in r.items() for b, q in [v["wsname"].split("/")] if q == "USD"}
+        alvo = [b for b in alvo if b in par]; fn = lambda b, i: kraken(par[b], i)
     if f == "bithumb":
         vivos = {x["market"][4:] for x in get("https://api.bithumb.com/v1/market/all") if x["market"].startswith("KRW-")}
         alvo = [b for b in alvo if b in vivos]
