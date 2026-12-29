@@ -3327,3 +3327,26 @@ Log `claude/estudo191.log`. Falha nos três critérios.
 - **Família "estreia em outro mercado" encerrada:** 29, 41, 109, 111, 116, 166 e 187 a 191. Não abrir com outra corretora, prazo ou proteção.
 
 Próximo número livre: 192.
+
+## 192. PRÉ-REGISTRO (29/12/2026, antes de olhar qualquer retorno destes eventos): repetição do 179 em moedas que a Binance não negociava
+
+`monitor/replay_maxima_bybit.py` (regra congelada no docstring), dado em `monitor/dados_bybit.py`: todos os perpétuos USDT da Bybit, inclusive os encerrados.
+
+- **Por quê:** o 179 é o único que passou nos últimos estudos, e o 182 só o confirmou em 2020–21. Aqui os eventos são de outra corretora, outras moedas e só de 2023 em diante.
+- **Eventos:** máxima histórica na Bybit depois de 30 dias ou mais de base, só quando a Binance não negociava a moeda (nem à vista, nem perpétuo com 60 dias). **75 eventos, 59 moedas, 48 semanas**; 49 com 5 ou mais controles.
+- **Muda só o necessário:** volume médio ≥ US$ 1 milhão/dia, como no 182. Prazo, base, custo e funding são os do 179.
+- **Leitura fixada antes (a do 182):** CONFIRMA se o líquido e o excesso − controle tiverem IC95 inteiro acima de zero. NÃO CONFIRMA se uma das duas médias for ≤ 0. No meio, INCONCLUSIVO.
+- **Consequência fixada antes:** o papel do 179 segue igual em qualquer caso. NÃO CONFIRMA vira ressalva escrita.
+
+## 193 e 194. PRÉ-REGISTRO (29/12/2026, antes de cruzar os sinais com qualquer preço): disparo do VIX e liquidez do Fed
+
+`monitor/replay_macro.py` (regras congeladas no docstring). Dado novo no projeto: FRED.
+
+| | Sinal | Trade | Amostra |
+|---|---|---|---|
+| **193** | VIX fecha 15% ou mais acima do dia anterior | Comprar BTC e ETH, 7 dias | 78 sinais desde 2017 |
+| **194** | Liquidez líquida do Fed (balanço − conta do Tesouro − recompra reversa) maior que 4 semanas antes | BTC comprado na semana seguinte | 491 semanas, 248 em alta |
+
+- **Hipóteses:** no 193, fundos vendem tudo por regra de risco e o preço volta. No 194, a tese mais repetida do mercado: mais dólar no sistema, BTC sobe.
+- **Controles:** no 193, o mesmo trade aberto nos 90 dias em volta. No 194, as semanas de liquidez em baixa.
+- **Passa se (tudo junto):** líquido e diferença contra o controle com IC de 97,5% inteiro acima de zero, e os dois positivos nas duas metades.

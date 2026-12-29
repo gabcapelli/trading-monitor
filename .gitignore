@@ -34,3 +34,5 @@ monitor/cache_forex/
 monitor/cache_liq/
 monitor/cache_pumpfun/
 monitor/cache_ohlc/
+monitor/cache_bybit/
+monitor/cache_macro/
