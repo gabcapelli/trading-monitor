@@ -3242,3 +3242,22 @@ Próximo número livre: 183.
 - **Comum aos quatro:** volume médio ≥ US$ 5 milhões/dia, ≥ 90 dias de perpétuo, entrada na abertura do dia seguinte, custo de 0,5% e funding real. As vendas têm stop de +30%.
 - **Controle:** o mesmo movimento do dia, em outra moeda e a até 15 dias, sem a condição testada.
 - **Passa se (tudo junto):** líquido, excesso sobre as 50 maiores e excesso − controle com **IC de 98,75%** inteiro acima de zero (95% corrigido para 4 testes), e líquido médio positivo em 2020–23 e em 2024–26.
+
+### Resultados do 183 ao 186 (29/12/2026): NENHUM PASSA
+
+Log `claude/estudo183_186.log`. Médias por trade, com IC de 98,75%.
+
+| | n | Líquido | Excesso | Excesso − controle |
+|---|---|---|---|---|
+| 183, vender a mínima histórica | 1.205 | −0,83% [−4,93, +3,35] | +0,67% [−1,65, +2,92] | **+1,93%** [+0,56, +3,30] |
+| 184, volume recorde parado | 1.377 | +1,43% [−2,38, +5,42] | +0,62% [−1,50, +2,98] | −0,14% [−2,15, +2,13] |
+| 185, volta ao preço médio | 575 | −2,61% [−6,09, +1,03] | +0,66% [−1,57, +3,00] | +3,01% [−0,28, +5,69] |
+| 186, negócio médio grande | 563 | −1,75% [−4,64, +1,53] | −1,97% [−4,51, +0,90] | −2,65% [−5,27, +0,28] |
+
+- **183:** a mínima histórica cai mais que uma mínima comum, mas a diferença é de 2 pontos e o trade perde. Dos 1.205, 211 pararam no stop de +30%.
+- **184:** o prêmio de volume das ações não aparece em cripto. O ano decide o resultado, não o sinal.
+- **185:** quem empata não derruba o preço a ponto de pagar o trade. **Isso não apoia a explicação dada ao 179** (falta de gente presa acima). O resultado do 179 continua o mesmo, mas o motivo dele segue sem prova.
+- **186:** o sinal sai ao contrário do esperado (mediana de −5,52%). Vender também não serve: a queda bruta é de 2,4%, e custo mais funding levam 1,7 ponto. O funding de +1,17% para o comprado indica muita gente vendida nesses dias.
+- **Não variar** limiar, prazo ou stop, nem testar o lado contrário sobre estes eventos.
+
+Próximo número livre: 187.

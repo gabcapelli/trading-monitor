@@ -1,0 +1,66 @@
+674 pares [2s]
+
+=== 183 minima historica, vendido 14d: 1205 trades, 436 moedas, 155 semanas
+  DECIDE liquido                                 n= 1205 media  -0.830% IC98.75 [ -4.925,  +3.346]
+  DECIDE excesso                                 n= 1205 media  +0.669% IC98.75 [ -1.651,  +2.916]
+  DECIDE excesso - controle                      n= 1167 media  +1.930% IC98.75 [ +0.561,  +3.296]
+  liquido 2020-23 -1.21% (n=247) | 2024-26 -0.73% (n=958)
+criterios: [False, False, True, False] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                                  n= 1205 media  -0.830% IC95 [ -4.059,  +2.575]
+  excesso, IC95                                  n= 1205 media  +0.669% IC95 [ -1.088,  +2.464]
+  funding                                        n= 1205 media  -0.335% IC95 [ -0.533,  -0.156]
+  sem os 3 maiores                               n= 1202 media  -0.972% IC95 [ -4.260,  +2.346]
+    2020: n=4 liq -10.1 exc +3.0 | 2021: n=6 liq +2.1 exc +12.3 | 2022: n=141 liq +1.5 exc +0.8 | 2023: n=96 liq -5.0 exc +1.3 | 2024: n=114 liq -10.3 exc +0.5 | 2025: n=463 liq -1.9 exc -0.7 | 2026: n=381 liq +3.5 exc +2.0
+  mediana liq -0.57% | positivos 581/1205 | stops 211
+    FTTUSDT 2022-11-10 -46%; INUSDT 2026-02-05 -44%; BERAUSDT 2026-02-01 -40%; MOODENGUSDT 2025-01-25 +53%; BAKEUSDT 2025-08-26 +55%; 1000SATSUSDT 2025-03-27 +59%
+
+=== 184 volume recorde com preco parado, comprado 14d: 1377 trades, 385 moedas, 306 semanas
+  DECIDE liquido                                 n= 1377 media  +1.432% IC98.75 [ -2.382,  +5.418]
+  DECIDE excesso                                 n= 1377 media  +0.621% IC98.75 [ -1.504,  +2.984]
+  DECIDE excesso - controle                      n= 1377 media  -0.141% IC98.75 [ -2.145,  +2.126]
+  liquido 2020-23 +1.85% (n=613) | 2024-26 +1.10% (n=764)
+criterios: [False, False, False, True] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                                  n= 1377 media  +1.432% IC95 [ -1.596,  +4.565]
+  excesso, IC95                                  n= 1377 media  +0.621% IC95 [ -1.045,  +2.377]
+  funding                                        n= 1377 media  +0.142% IC95 [ -0.068,  +0.375]
+  sem os 3 maiores                               n= 1374 media  +0.485% IC95 [ -2.102,  +3.241]
+    2020: n=47 liq +5.8 exc +2.3 | 2021: n=122 liq +3.9 exc -0.2 | 2022: n=147 liq -6.2 exc +0.8 | 2023: n=297 liq +4.4 exc -0.2 | 2024: n=334 liq +7.5 exc +3.2 | 2025: n=239 liq -5.4 exc -2.3 | 2026: n=191 liq -2.1 exc +1.0
+  mediana liq -2.99% | positivos 591/1377 | stops 0
+    DEGOUSDT 2025-06-04 -61%; PUMPUSDT 2025-07-15 -60%; USUSDT 2026-09-28 -57%; BELUSDT 2022-05-26 +227%; LABUSDT 2026-04-25 +429%; 1000PEPEUSDT 2024-02-24 +649%
+
+=== 185 volta ao preco medio de compra, vendido 14d: 575 trades, 342 moedas, 166 semanas
+  DECIDE liquido                                 n=  575 media  -2.608% IC98.75 [ -6.089,  +1.034]
+  DECIDE excesso                                 n=  575 media  +0.661% IC98.75 [ -1.567,  +2.996]
+  DECIDE excesso - controle                      n=  408 media  +3.005% IC98.75 [ -0.284,  +5.691]
+  liquido 2020-23 -4.41% (n=201) | 2024-26 -1.64% (n=374)
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                                  n=  575 media  -2.608% IC95 [ -5.359,  +0.285]
+  excesso, IC95                                  n=  575 media  +0.661% IC95 [ -1.111,  +2.521]
+  funding                                        n=  575 media  -0.209% IC95 [ -0.791,  +0.215]
+  sem os 3 maiores                               n=  572 media  -2.986% IC95 [ -5.700,  -0.247]
+    2020: n=16 liq +3.4 exc +8.0 | 2021: n=59 liq -10.1 exc +0.3 | 2022: n=26 liq +12.2 exc +5.4 | 2023: n=100 liq -6.6 exc -0.7 | 2024: n=185 liq -4.2 exc +0.3 | 2025: n=89 liq +0.4 exc +0.3 | 2026: n=100 liq +1.1 exc +0.8
+  mediana liq +0.25% | positivos 291/575 | stops 199
+    TRBUSDT 2023-09-08 -68%; ALPACAUSDT 2025-04-26 -55%; SKRUSDT 2026-08-31 -42%; AIOTUSDT 2026-11-09 +65%; BLESSUSDT 2026-08-06 +71%; UNFIUSDT 2022-06-08 +73%
+
+=== 186 negocio medio grande em dia de alta, comprado 7d: 563 trades, 274 moedas, 222 semanas
+  DECIDE liquido                                 n=  563 media  -1.745% IC98.75 [ -4.642,  +1.534]
+  DECIDE excesso                                 n=  563 media  -1.971% IC98.75 [ -4.508,  +0.900]
+  DECIDE excesso - controle                      n=  563 media  -2.653% IC98.75 [ -5.268,  +0.283]
+  liquido 2020-23 -0.88% (n=198) | 2024-26 -2.22% (n=365)
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                                  n=  563 media  -1.745% IC95 [ -4.048,  +0.741]
+  excesso, IC95                                  n=  563 media  -1.971% IC95 [ -3.948,  +0.128]
+  funding                                        n=  563 media  +1.168% IC95 [ +0.833,  +1.561]
+  sem os 3 maiores                               n=  560 media  -2.867% IC95 [ -4.769,  -0.888]
+    2020: n=35 liq +4.6 exc +0.0 | 2021: n=36 liq +2.5 exc -1.6 | 2022: n=42 liq -5.1 exc -1.2 | 2023: n=85 liq -2.5 exc -3.3 | 2024: n=94 liq -3.2 exc -3.8 | 2025: n=163 liq -4.9 exc -3.2 | 2026: n=108 liq +2.6 exc +1.5
+  mediana liq -5.52% | positivos 192/563 | stops 0
+    TACUSDT 2026-07-01 -94%; ARIAUSDT 2026-04-13 -83%; BANKUSDT 2026-07-25 -71%; AXSUSDT 2021-07-19 +139%; ENJUSDT 2026-04-10 +174%; LSKUSDT 2026-09-11 +310%
+[36s]
