@@ -3281,3 +3281,22 @@ Próximo número livre: 187.
 - **Controle:** a mesma moeda 30 dias antes.
 - **Passa se (tudo junto):** líquido, excesso sobre as 50 maiores e excesso − controle com IC de 98,75% inteiro acima de zero, e líquido médio positivo nas duas metades da amostra.
 - **Descartado sem rodar:** prêmio do USDT em dólar (Bitfinex, 2018–2026) contra o BTC. Só 20 sinais de alta e 19 de baixa em 8 anos: SEM AMOSTRA.
+
+### Resultados do 187 ao 190 (29/12/2026): NENHUM PASSA
+
+Logs `claude/estudo187_190.log` e `claude/estudo187_auditoria.log`. Médias por trade, com IC de 98,75%.
+
+| | n | Líquido | Excesso | Excesso − controle |
+|---|---|---|---|---|
+| 187, estreia na Bithumb, vender | 112 | +1,26% [−3,06, +5,63] | +2,20% [−1,39, +6,31] | **+5,71%** [+0,13, +12,60] |
+| 188, estreia na Bybit, vender | 78 | +0,85% [−6,23, +7,24] | +2,61% [−1,57, +6,27] | +2,59% [−2,84, +7,97] |
+| 189, par em lira, vender | 106 | +3,01% [−1,95, +7,93] | **+4,39%** [+0,90, +7,71] | **+14,30%** [+6,09, +23,33] |
+| 190, pedido de ETF, comprar | 61 | +0,17% [−4,92, +7,00] | +1,28% [−2,88, +7,17] | +0,78% [−4,51, +7,07] |
+
+- **189 falha em um critério só, o líquido.** O 187 falha em dois, o 188 e o 190 em três ou mais.
+- **O controle de 30 dias antes foi generoso demais:** a moeda costuma ganhar a estreia porque subiu (placebo de −9,9% no 189), o que infla a diferença.
+- **Auditoria com controle mais justo (descritiva):** outras moedas, na mesma data, com alta parecida nos 30 dias anteriores e sem estreia. Elas não devolvem (−0,22% [−1,01, +0,52]). As estreantes ficam +3,25% [+1,59, +4,89] à frente na venda, n=233. A devolução relativa existe e vem da estreia, não da alta anterior.
+- **Por que não passa mesmo assim:** a venda sozinha carrega o risco do mercado inteiro. Um trade ruim custa de 50% a 68%.
+- **190:** o pedido de ETF não move o preço de forma aproveitável. Sem o trade de HBAR (+105%), a média fica negativa.
+- **Conferência:** 90 de 91 avisos de par em lira batem com a data usada (o outro é LUNA, trocada de rede), e 5 trades extremos batem com a API da Binance.
+- **Não variar** prazo ou sentido sobre estes eventos. A versão protegida com BTC só pode ser decidida em mercados novos.

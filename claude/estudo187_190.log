@@ -1,0 +1,78 @@
+
+=== 187 bithumb, vendido 7d: 112 trades, 99 semanas
+  DECIDE liquido                                 n=  112 media  +1.259% IC98.75 [ -3.062,  +5.630]
+  DECIDE excesso                                 n=  112 media  +2.201% IC98.75 [ -1.388,  +6.305]
+  DECIDE excesso - controle                      n=  112 media  +5.705% IC98.75 [ +0.134, +12.604]
+  liquido 1a metade (ate 2024-02-01) +0.19% | 2a +2.33%
+criterios: [False, False, True, True] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                                  n=  112 media  +1.259% IC95 [ -1.996,  +4.526]
+  excesso, IC95                                  n=  112 media  +2.201% IC95 [ -0.659,  +5.281]
+  excesso - controle, IC95                       n=  112 media  +5.705% IC95 [ +1.059, +11.052]
+  placebo -30d                                   n=  112 media  -3.503% IC95 [ -8.178,  +0.486]
+  funding                                        n=  112 media  -0.494% IC95 [ -0.970,  -0.124]
+    2020: n=4 liq -18.1 exc -10.8 | 2021: n=13 liq -0.8 exc +2.1 | 2022: n=6 liq +2.0 exc +0.1 | 2023: n=27 liq +3.1 exc +3.7 | 2024: n=26 liq -3.9 exc -0.0 | 2025: n=19 liq +6.9 exc +4.0 | 2026: n=17 liq +5.7 exc +5.1
+  mediana liq +4.19% | positivos 70/112
+    YFIUSDT 2020-11-12 -53%; PROMUSDT 2026-08-25 -50%; BIOUSDT 2025-08-20 -49%; CELRUSDT 2021-06-04 +26%; DOGEUSDT 2021-05-15 +36%; BANKUSDT 2026-07-28 +73%
+
+=== 188 bybit, vendido 7d: 78 trades, 36 semanas
+  DECIDE liquido                                 n=   78 media  +0.846% IC98.75 [ -6.231,  +7.241]
+  DECIDE excesso                                 n=   78 media  +2.611% IC98.75 [ -1.566,  +6.265]
+  DECIDE excesso - controle                      n=   77 media  +2.587% IC98.75 [ -2.844,  +7.967]
+  liquido 1a metade (ate 2021-11-30) -0.35% | 2a +2.04%
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                                  n=   78 media  +0.846% IC95 [ -4.612,  +5.955]
+  excesso, IC95                                  n=   78 media  +2.611% IC95 [ -0.486,  +5.393]
+  excesso - controle, IC95                       n=   77 media  +2.587% IC95 [ -1.577,  +6.936]
+  placebo -30d                                   n=   77 media  +0.081% IC95 [ -3.943,  +3.152]
+  funding                                        n=   78 media  +0.181% IC95 [ +0.003,  +0.350]
+    2021: n=56 liq +1.3 exc +3.3 | 2022: n=13 liq +4.6 exc +6.2 | 2023: n=3 liq +8.3 exc +4.7 | 2024: n=1 liq -21.7 exc -19.2 | 2025: n=4 liq -19.3 exc -14.3 | 2026: n=1 liq +6.7 exc -1.8
+  mediana liq +3.12% | positivos 44/78
+    AXSUSDT 2021-10-01 -68%; OMUSDT 2025-02-14 -38%; CHZUSDT 2021-10-01 -36%; 1INCHUSDT 2021-12-03 +26%; RENUSDT 2021-12-02 +33%; MASKUSDT 2022-11-04 +36%
+
+=== 189 lira, vendido 7d: 106 trades, 85 semanas
+  DECIDE liquido                                 n=  106 media  +3.008% IC98.75 [ -1.949,  +7.931]
+  DECIDE excesso                                 n=  106 media  +4.385% IC98.75 [ +0.903,  +7.713]
+  DECIDE excesso - controle                      n=  106 media +14.303% IC98.75 [ +6.087, +23.325]
+  liquido 1a metade (ate 2023-10-13) +1.80% | 2a +4.22%
+criterios: [False, True, True, True] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                                  n=  106 media  +3.008% IC95 [ -0.798,  +6.934]
+  excesso, IC95                                  n=  106 media  +4.385% IC95 [ +1.684,  +6.963]
+  excesso - controle, IC95                       n=  106 media +14.303% IC95 [ +7.631, +21.511]
+  placebo -30d                                   n=  106 media  -9.918% IC95 [-16.483,  -4.052]
+  funding                                        n=  106 media  -0.050% IC95 [ -0.375,  +0.234]
+    2020: n=3 liq +6.5 exc +11.4 | 2021: n=21 liq -1.7 exc +0.2 | 2022: n=14 liq +3.3 exc +1.7 | 2023: n=20 liq +5.2 exc +6.2 | 2024: n=31 liq +2.9 exc +5.5 | 2025: n=14 liq +5.5 exc +6.1 | 2026: n=3 liq +5.2 exc +7.4
+  mediana liq +5.15% | positivos 66/106
+    EOSUSDT 2021-03-31 -51%; FTMUSDT 2021-12-18 -49%; VIRTUALUSDT 2025-05-07 -38%; ONTUSDT 2021-04-17 +36%; SAPIENUSDT 2025-11-07 +47%; HIGHUSDT 2024-06-06 +52%
+
+=== 190 pedido de ETF, comprado 7d: 61 trades, 43 semanas
+  DECIDE liquido                                 n=   61 media  +0.170% IC98.75 [ -4.921,  +7.003]
+  DECIDE excesso                                 n=   61 media  +1.276% IC98.75 [ -2.879,  +7.173]
+  DECIDE excesso - controle                      n=   61 media  +0.778% IC98.75 [ -4.508,  +7.073]
+  liquido 1a metade (ate 2025-08-16) +0.76% | 2a -0.40%
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                                  n=   61 media  +0.170% IC95 [ -4.032,  +5.261]
+  excesso, IC95                                  n=   61 media  +1.276% IC95 [ -2.134,  +5.698]
+  excesso - controle, IC95                       n=   61 media  +0.778% IC95 [ -3.363,  +5.473]
+  placebo -30d                                   n=   61 media  +0.499% IC95 [ -1.454,  +2.371]
+  funding                                        n=   61 media  -0.056% IC95 [ -0.111,  +0.004]
+    2024: n=8 liq +8.7 exc +8.9 | 2025: n=43 liq -0.2 exc +0.8 | 2026: n=10 liq -5.3 exc -2.6
+  mediana liq -1.58% | positivos 27/61
+    DOTUSDT 2025-02-01 -28%; ZECUSDT 2026-11-18 -24%; XRPUSDT 2024-12-03 -20%; TAOUSDT 2025-12-31 +32%; NEARUSDT 2025-05-07 +37%; HBARUSDT 2024-11-13 +105%
+
+=== 187 a 189 juntos (descritivo): 296 trades
+  liquido, IC95                                  n=  296 media  +1.776% IC95 [ -0.789,  +4.364]
+  excesso, IC95                                  n=  296 media  +3.091% IC95 [ +1.298,  +4.808]
+  excesso - controle, IC95                       n=  295 media  +7.981% IC95 [ +4.774, +11.470]
+  placebo -30d                                   n=  295 media  -4.873% IC95 [ -8.060,  -2.065]
+  funding                                        n=  296 media  -0.157% IC95 [ -0.372,  +0.030]
+    2020: n=7 liq -7.6 exc -1.3 | 2021: n=90 liq +0.3 exc +2.4 | 2022: n=33 liq +3.6 exc +3.2 | 2023: n=50 liq +4.3 exc +4.7 | 2024: n=58 liq -0.5 exc +2.6 | 2025: n=37 liq +3.5 exc +2.8 | 2026: n=21 liq +5.7 exc +5.1
+  mediana liq +3.73% | positivos 180/296
+    AXSUSDT 2021-10-01 -68%; YFIUSDT 2020-11-12 -53%; EOSUSDT 2021-03-31 -51%; SAPIENUSDT 2025-11-07 +47%; HIGHUSDT 2024-06-06 +52%; BANKUSDT 2026-07-28 +73%

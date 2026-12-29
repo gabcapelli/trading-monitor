@@ -1,0 +1,17 @@
+
+187 bithumb: alta mediana nos 30 dias antes +1.1%
+  excesso das parecidas sem estreia              n=   96 media  -1.370% IC95 [ -2.371,  -0.397]
+  excesso - parecidas                            n=   96 media  +3.338% IC95 [ +0.761,  +5.815]
+
+188 bybit: alta mediana nos 30 dias antes -7.9%
+  excesso das parecidas sem estreia              n=   66 media  +1.332% IC95 [ -0.269,  +2.825]
+  excesso - parecidas                            n=   66 media  +2.007% IC95 [ -0.461,  +4.478]
+
+189 lira: alta mediana nos 30 dias antes +20.9%
+  excesso das parecidas sem estreia              n=   71 media  -0.102% IC95 [ -1.327,  +0.993]
+  excesso - parecidas                            n=   71 media  +4.297% IC95 [ +1.022,  +7.569]
+
+juntos
+  exc                                            n=  295 media  +3.108% IC95 [ +1.392,  +4.828]
+  ctl                                            n=  233 media  -0.218% IC95 [ -1.007,  +0.517]
+  dif                                            n=  233 media  +3.253% IC95 [ +1.591,  +4.893]
