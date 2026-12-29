@@ -7,8 +7,14 @@
    "status": "aberto",
    "avisou_compra": true,
    "p_in": 168224.94
+  },
+  "2027-01": {
+   "compra": "2027-01-28",
+   "ultimo": "2027-01-29",
+   "venda": "2027-02-03",
+   "status": "aguardando"
   }
  },
  "iniciado": "2026-12-12",
- "proximo": "2027-01"
+ "proximo": "2027-02"
 }
