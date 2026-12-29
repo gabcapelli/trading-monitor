@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 29/12 18:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 29/12 19:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -18,7 +18,7 @@ _Nada pendente._
 | [Airdrop / token novo](claude/airdrop-paper.md) | 0 | 0/30 | — |
 | [Competição de trading](claude/competicao-paper.md) | 5 | 1/30 | +13.71% |
 | [Máxima histórica](claude/maxima-paper.md) | 0 | 0/60 | — |
-| [Virada do mês](claude/virada-mes-paper.md) | 0 | 0/24 | — |
+| [Virada do mês](claude/virada-mes-paper.md) | 1 | 0/24 | — |
 | [Follow-on B3](claude/followon-paper.md) | 0 | 0/30 | — |
 | [Sábado](claude/sabado-paper.md) · encerrado em 12/12/2026 | — | 11 | -1.29% |
 | [Setup A/B](claude/estudos-avulsos.md#setups-ab--encerrado-em-25092026) · encerrado | — | 34 | -0.13R |
@@ -36,17 +36,18 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003337 | +9.10% | vendido; saída 30/12 10:00 |
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.07642 | +5.40% | vendido; saída 06/01 10:00 |
-| Competição | APR | 24/12 08:06 | 0.02307 | 0.02221 | +3.73% | vendido; saída 07/01 10:00 |
-| Competição | UAI | 29/12 08:06 | 0.0272 | 0.0264 | +2.94% | vendido; saída 12/01 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.10995 | **-19.94%** | vendido; saída 31/12 10:00 |
-| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02094 | +8.84% | com hedge +3.97%; recompra 02/01 |
-| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06519 | +7.91% | com hedge +3.31%; recompra 01/01 |
-| Desbloqueio | STO | 27/12 | 0.01629 | 0.01535 | +5.77% | com hedge +2.22%; recompra 03/01 |
-| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005508 | +5.23% | com hedge +0.63%; recompra 01/01 |
-| Desbloqueio | ZORA | 23/12 | 0.003771 | 0.003616 | +4.11% | com hedge +0.93%; recompra 30/12 |
-| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001028 | +2.74% | com hedge +0.88%; recompra 31/12 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.07425 | +8.08% | vendido; saída 06/01 10:00 |
+| Competição | XNY | 16/12 08:06 | 0.003671 | 0.00342 | +6.84% | vendido; saída 30/12 10:00 |
+| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02691 | +1.07% | vendido; saída 12/01 10:00 |
+| Competição | APR | 24/12 08:06 | 0.02307 | 0.02299 | +0.35% | vendido; saída 07/01 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.1108 | **-20.87%** | vendido; saída 31/12 10:00 |
+| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02072 | +9.80% | com hedge +5.06%; recompra 02/01 |
+| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06504 | +8.12% | com hedge +3.65%; recompra 01/01 |
+| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005532 | +4.82% | com hedge +0.35%; recompra 01/01 |
+| Desbloqueio | STO | 27/12 | 0.01629 | 0.01553 | +4.67% | com hedge +1.25%; recompra 03/01 |
+| Desbloqueio | ZORA | 23/12 | 0.003771 | 0.003623 | +3.92% | com hedge +0.88%; recompra 30/12 |
+| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001035 | +2.08% | com hedge +0.36%; recompra 31/12 |
+| Virada do mês | Ibovespa | 29/12 | 168225 | — | — | saída 06/01 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 

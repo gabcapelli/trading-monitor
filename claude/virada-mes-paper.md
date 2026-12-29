@@ -5,7 +5,7 @@
 > e vender no fechamento do 3º pregão do mês seguinte. Líquido = retorno do Ibovespa − CDI − 0.05%.
 > **Só reavaliar com 24 eventos fechados.**
 
-_Atualizado em 29/12/2026 18:06 (Brasília)._
+_Atualizado em 29/12/2026 19:06 (Brasília)._
 
 **Eventos fechados:** 0 de 24
 
@@ -13,4 +13,4 @@ _Referência do estudo 120: +0.51% líquido e +0.68% de excesso (2000–26); +0.
 
 | Virada | Compra | Venda | Situação | Ibov compra | Ibov venda | CDI | Líquido | Excesso |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12 | 29/12/2026 | 06/01/2027 | aguardando | — | — | — | — | — |
+| 2026-12 | 29/12/2026 | 06/01/2027 | aberto | 168,225 | — | — | — | — |

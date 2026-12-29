@@ -4,8 +4,9 @@
    "compra": "2026-12-29",
    "ultimo": "2026-12-30",
    "venda": "2027-01-06",
-   "status": "aguardando",
-   "avisou_compra": true
+   "status": "aberto",
+   "avisou_compra": true,
+   "p_in": 168224.94
   }
  },
  "iniciado": "2026-12-12",
