@@ -3333,7 +3333,7 @@ Próximo número livre: 192.
 `monitor/replay_maxima_bybit.py` (regra congelada no docstring), dado em `monitor/dados_bybit.py`: todos os perpétuos USDT da Bybit, inclusive os encerrados.
 
 - **Por quê:** o 179 é o único que passou nos últimos estudos, e o 182 só o confirmou em 2020–21. Aqui os eventos são de outra corretora, outras moedas e só de 2023 em diante.
-- **Eventos:** máxima histórica na Bybit depois de 30 dias ou mais de base, só quando a Binance não negociava a moeda (nem à vista, nem perpétuo com 60 dias). **75 eventos, 59 moedas, 48 semanas**; 49 com 5 ou mais controles.
+- **Eventos:** máxima histórica na Bybit depois de 30 dias ou mais de base, só quando a Binance não negociava a moeda (nem à vista, nem perpétuo com 60 dias). **69 eventos, 53 moedas, 45 semanas** (já sem ETFs); 45 com 5 ou mais controles.
 - **Muda só o necessário:** volume médio ≥ US$ 1 milhão/dia, como no 182. Prazo, base, custo e funding são os do 179.
 - **Leitura fixada antes (a do 182):** CONFIRMA se o líquido e o excesso − controle tiverem IC95 inteiro acima de zero. NÃO CONFIRMA se uma das duas médias for ≤ 0. No meio, INCONCLUSIVO.
 - **Consequência fixada antes:** o papel do 179 segue igual em qualquer caso. NÃO CONFIRMA vira ressalva escrita.
