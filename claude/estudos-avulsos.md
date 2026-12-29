@@ -3261,3 +3261,23 @@ Log `claude/estudo183_186.log`. Médias por trade, com IC de 98,75%.
 - **Não variar** limiar, prazo ou stop, nem testar o lado contrário sobre estes eventos.
 
 Próximo número livre: 187.
+
+## 187 a 190. PRÉ-REGISTRO (29/12/2026, antes de olhar qualquer preço depois do evento): porta nova de varejo e pedido de ETF
+
+`monitor/replay_portas.py` (regras congeladas no docstring), datas em `monitor/estreias_corretoras.py` e `monitor/pedidos_etf.py`. Datas novas, nunca usadas aqui.
+
+| | Evento | Trade no perpétuo da Binance | Amostra |
+|---|---|---|---|
+| **187** | O token estreia em won na Bithumb | Vender, 7 dias | 112 eventos, 99 semanas |
+| **188** | O token estreia à vista na Bybit | Vender, 7 dias | 78 eventos, 36 semanas (56 em 2021) |
+| **189** | O token ganha par em lira turca na Binance | Vender, 7 dias | 106 eventos, 85 semanas |
+| **190** | Primeiro pedido S-1 de um emissor para ETF de uma altcoin | Comprar, 7 dias | 61 eventos, 43 semanas |
+
+- **Origem do 187 ao 189:** o descritivo do 166 mostrou o token devolvendo 7,1% contra o BTC nos 7 dias depois de estrear na Coinbase. Não dava para decidir nos mesmos eventos, então a mesma hipótese vai para três mercados novos.
+- **Origem do 190:** notícia lenta (outros emissores seguem, o institucional chega aos poucos). O lançamento do ETF tinha sido descartado por falta de casos; o pedido tem casos suficientes.
+- **Limites conhecidos antes de rodar:** a Bithumb só mostra moedas ainda listadas, o que pesa contra quem vende; a Bybit está quase toda em 2021; no 190, 12 dos 61 pedidos ou perto disso são de SOL.
+- **Comum aos quatro:** entrada na primeira meia-noite UTC depois do evento, perpétuo com ≥ 60 dias, volume médio ≥ US$ 5 milhões/dia, sem stop, custo de 0,5% e funding real.
+- **Fora:** moeda com listagem na Upbit ou Coinbase a menos de 14 dias (eventos já vistos nos estudos 41, 109 e 166).
+- **Controle:** a mesma moeda 30 dias antes.
+- **Passa se (tudo junto):** líquido, excesso sobre as 50 maiores e excesso − controle com IC de 98,75% inteiro acima de zero, e líquido médio positivo nas duas metades da amostra.
+- **Descartado sem rodar:** prêmio do USDT em dólar (Bitfinex, 2018–2026) contra o BTC. Só 20 sinais de alta e 19 de baixa em 8 anos: SEM AMOSTRA.
