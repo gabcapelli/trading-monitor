@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 29/12 11:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 29/12 11:20 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -17,12 +17,13 @@ _Nada pendente._
 | [Launchpool](claude/launchpool-paper.md) | 0 | 0/20 | — |
 | [Airdrop / token novo](claude/airdrop-paper.md) | 0 | 0/30 | — |
 | [Competição de trading](claude/competicao-paper.md) | 5 | 1/30 | +13.71% |
+| [Máxima histórica](claude/maxima-paper.md) | 0 | 0/60 | — |
 | [Virada do mês](claude/virada-mes-paper.md) | 0 | 0/24 | — |
 | [Follow-on B3](claude/followon-paper.md) | 0 | 0/30 | — |
 | [Sábado](claude/sabado-paper.md) · encerrado em 12/12/2026 | — | 11 | -1.29% |
 | [Setup A/B](claude/estudos-avulsos.md#setups-ab--encerrado-em-25092026) · encerrado | — | 34 | -0.13R |
 
-<sub>Média: Setup A/B em R por trade; desbloqueio com hedge; perpétuo novo com stop; Monitoring Tag, Launchpool, Airdrop e Competição líquidos (Monitoring Tag fechado em anúncios); virada do mês líquida do CDI; follow-on B3 líquido (com BTC real); sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>
+<sub>Média: Setup A/B em R por trade; desbloqueio com hedge; perpétuo novo com stop; Monitoring Tag, Launchpool, Airdrop, Competição e Máxima histórica líquidos (Monitoring Tag fechado em anúncios); virada do mês líquida do CDI; follow-on B3 líquido (com BTC real); sábado por fim de semana. Fechados = amostra atual / amostra mínima para reavaliar.</sub>
 
 ## Hoje
 
@@ -35,17 +36,17 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003284 | **+10.54%** | vendido; saída 30/12 10:00 |
+| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003321 | +9.53% | vendido; saída 30/12 10:00 |
 | Competição | APR | 24/12 08:06 | 0.02307 | 0.02116 | +8.28% | vendido; saída 07/01 10:00 |
-| Competição | UAI | 29/12 08:06 | 0.0272 | 0.0267 | +1.84% | vendido; saída 12/01 10:00 |
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.09161 | **-13.41%** | vendido; saída 06/01 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.11013 | **-20.14%** | vendido; saída 31/12 10:00 |
-| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005196 | **+10.60%** | com hedge +6.41%; recompra 01/01 |
-| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02086 | +9.19% | com hedge +4.73%; recompra 02/01 |
-| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06628 | +6.37% | com hedge +2.18%; recompra 01/01 |
-| Desbloqueio | STO | 27/12 | 0.01629 | 0.01534 | +5.83% | com hedge +2.70%; recompra 03/01 |
-| Desbloqueio | ZORA | 23/12 | 0.003771 | 0.003592 | +4.75% | com hedge +1.99%; recompra 30/12 |
-| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001046 | +1.04% | com hedge -0.42%; recompra 31/12 |
+| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02665 | +2.02% | vendido; saída 12/01 10:00 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.08851 | -9.57% | vendido; saída 06/01 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.10949 | **-19.44%** | vendido; saída 31/12 10:00 |
+| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005194 | **+10.63%** | com hedge +6.48%; recompra 01/01 |
+| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02103 | +8.45% | com hedge +4.02%; recompra 02/01 |
+| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06624 | +6.43% | com hedge +2.27%; recompra 01/01 |
+| Desbloqueio | STO | 27/12 | 0.01629 | 0.01541 | +5.40% | com hedge +2.31%; recompra 03/01 |
+| Desbloqueio | ZORA | 23/12 | 0.003771 | 0.003596 | +4.64% | com hedge +1.91%; recompra 30/12 |
+| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001044 | +1.23% | com hedge -0.20%; recompra 31/12 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
