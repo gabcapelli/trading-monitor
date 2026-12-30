@@ -3526,3 +3526,16 @@ Log `claude/estudo200.log`. 144 trades, 92 semanas, IC de 99,5%.
 - **Não variar** tamanho da estreia, prazo ou setor, nem inverter para compra.
 
 Próximo número livre: 201 (5º da rodada).
+
+## Fechamento da rodada 197 a 206 (30/12/2026): 4 estudos, nenhum passa, parada por falta de ideia boa
+
+Rodaram 197, 198, 199 e 200. Os 6 restantes do orçamento **não foram usados**. Candidatos ao 201 descartados na triagem, sem olhar retorno:
+
+- **Prêmio ou desconto do USDT frente ao dólar:** SEM AMOSTRA. Na Coinbase desde 05/2021, desvio ≥ 0,2% deu 3 episódios de prêmio e 7 de desconto; ≥ 0,3%, 1 e 1.
+- **Feriados coreanos:** o mecanismo não diz se é para comprar ou vender. Testar os dois lados seria escolher depois de ver.
+- **Conferências de ecossistema (Breakpoint, Devcon), comprar antes:** mesmo mecanismo do 117 e do 162, que falharam.
+- **Um ano de estreia como data presumida de desbloqueio:** variação do 25, que está em papel, e do 195.
+- **Rodadas de captação de projeto com token já negociado:** a API da DefiLlama passou a ser paga.
+- **COIN-M × USDT-M:** parente do 36 e da família do funding.
+
+Próximo número livre: 201.
