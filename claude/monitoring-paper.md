@@ -7,7 +7,7 @@
 > **Leitura antecipada** (criada em 28/12/2026, depois de ver os 3 primeiros anúncios): uma única vez, com os
 > 12 primeiros. Aprova antes se líquido e excesso tiverem IC de 99.5% acima de zero; encerra se o líquido médio for ≤ 0.
 
-_Atualizado em 30/12/2026 17:06 (Brasília)._
+_Atualizado em 30/12/2026 18:06 (Brasília)._
 
 ## Monitoring Tag (decide)
 
