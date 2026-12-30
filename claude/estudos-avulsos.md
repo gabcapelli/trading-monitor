@@ -3455,3 +3455,18 @@ Próximo número livre: 198 (2º da rodada).
 - **Amostra:** ~85 eventos em 2020–26; as contagens exatas estão no log. Tirei pelo nome os avisos que não são de negociação (chat, cartão, moeda isolada).
 - **Passa se:** líquido e trade − controle com IC de 99,5% acima de zero, e líquido positivo em 2020–22 e em 2023–26.
 - **Triagem da mesma rodada, sem estudo:** COIN-M × USDT-M (parente do 36 e do funding) descartado; feriados coreanos (o mecanismo não define o lado) e prêmio do USDT (uma série só, poucos eventos) na reserva.
+
+### Resultado do 198 (30/12/2026): NÃO PASSA (falha nos 3 critérios)
+
+Log `claude/estudo198.log`. 85 trades, 72 semanas, IC de 99,5%.
+
+| | Média por trade | IC de 99,5% |
+|---|---|---|
+| Líquido | −0,07% | [−1,17, +0,95] |
+| Trade − controle (movimento igual, sem pane) | −0,12% | [−1,19, +0,95] |
+
+- O movimento feito durante a pane devolve tanto quanto um movimento igual sem pane: nada. Quem ficou trancado numa corretora não faz falta ao preço, porque Binance e as outras seguem abertas.
+- Só as panes `major` e `critical` dão +1,65% (n=14, IC de 95% de +0,02 a +3,41). É um recorte entre cinco, visto depois do resultado, com metade do mínimo de amostra. **Não conta.** Só dá para olhar em panes novas, a partir de 31/12/2026, e a cerca de 2 por ano isso não chega a uma amostra.
+- **Não variar** tamanho do movimento, prazo, corretora ou gravidade sobre estes eventos.
+
+Próximo número livre: 199 (3º da rodada).

@@ -1,0 +1,18 @@
+=== 198: 85 trades, 72 semanas
+  DECIDE liquido                                 n=   85 media  -0.067% IC99.5 [ -1.170,  +0.952]
+  DECIDE trade - controle                        n=   76 media  -0.122% IC99.5 [ -1.190,  +0.954]
+  liquido 2020-22 -0.24% (n=48) | 2023-26 +0.15% (n=37)
+criterios: [False, False, False] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                                  n=   85 media  -0.067% IC95 [ -0.855,  +0.654]
+  trade - controle, IC95                         n=   76 media  -0.122% IC95 [ -0.874,  +0.641]
+  comprado (pane na queda)                       n=   45 media  +0.005% IC95 [ -1.158,  +1.055]
+  vendido (pane na alta)                         n=   40 media  -0.147% IC95 [ -1.326,  +1.070]
+  major e critical                               n=   14 media  +1.647% IC95 [ +0.023,  +3.409]
+  so Coinbase                                    n=   22 media  +0.511% IC95 [ -1.234,  +2.006]
+  movimento >= 3%                                n=   34 media  -0.124% IC95 [ -1.748,  +1.303]
+  mediana +0.14% | positivos 44/85
+    2022-11-08 C -14.8%; 2021-01-06 V -8.3%; 2021-06-17 C -7.3%; 2022-06-19 V -7.2%; 2022-05-12 C +7.4%; 2021-05-19 C +8.4%; 2021-02-01 C +9.1%; 2025-03-03 V +11.2%
+198: 501 panes, 85 eventos, 72 semanas, >= 5 controles 76
+   {'2020': 18, '2021': 20, '2022': 10, '2023': 9, '2024': 12, '2025': 11, '2026': 5} Counter({'kraken': 63, 'coinbase': 20, 'coinbase_exchange': 2}) altas 40 | duracao mediana h 1.7349980555555555
