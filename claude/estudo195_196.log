@@ -1,0 +1,35 @@
+[3s]
+
+=== 195: 1629 trades de 1629 eventos, 294 moedas, 84 blocos
+  DECIDE liquido                     n=1629  -1.87%  IC97.5 [-5.82, +1.91]
+  DECIDE excesso                     n=1629  -1.40%  IC97.5 [-3.01, +0.28]
+  DECIDE excesso - controle          n=1469  +0.00%  IC97.5 [-1.46, +1.40]
+  liquido 2020-23 -3.32% (n=595) | 2024-26 -1.04% (n=1034)
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                      n=1629  -1.87%  IC95 [-5.28, +1.41]
+  excesso, IC95                      n=1629  -1.40%  IC95 [-2.82, +0.07]
+  funding                            n=1629  +0.16%  IC95 [-0.07, +0.39]
+  sem os 3 maiores                   n=1626  -2.02%  IC95 [-5.51, +1.38]
+    2020: n=21 liq -10.8 exc +2.2 | 2021: n=212 liq -5.5 exc -1.6 | 2022: n=148 liq +2.6 exc +1.1 | 2023: n=214 liq -4.5 exc -1.4 | 2024: n=329 liq -3.2 exc +0.8 | 2025: n=413 liq +1.2 exc -0.7 | 2026: n=292 liq -1.8 exc -6.3
+    por tamanho da variacao: +20 a +28%: liq -0.4 exc -0.7 | +28 a +46%: liq -2.1 exc -1.6 | +46 a +298%: liq -3.1 exc -1.9
+  mediana liq -0.38% | positivos 807/1629 | stops 639
+    OMNIUSDT 2025-07-22 -39%; CUSDT 2026-03-17 -39%; USUALUSDT 2025-03-25 -38%; BLZUSDT 2023-08-29 -38%; BANKUSDT 2026-07-28 +73%; TAKEUSDT 2026-01-13 +75%; MAVIAUSDT 2025-10-28 +76%; MYXUSDT 2026-02-10 +82%
+
+=== 196: 176 trades de 176 eventos, 81 moedas, 61 blocos
+  DECIDE liquido                     n=176   +6.28%  IC97.5 [-5.13, +14.07]
+  DECIDE excesso                     n=176   +4.87%  IC97.5 [+0.02, +15.23]
+  DECIDE excesso - controle          n=157   +0.93%  IC97.5 [-2.38, +7.12]
+  liquido 2020-23 -4.48% (n=33) | 2024-26 +8.76% (n=143)
+criterios: [False, True, False, False] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                      n=176   +6.28%  IC95 [-4.15, +13.05]
+  excesso, IC95                      n=176   +4.87%  IC95 [+0.53, +13.74]
+  funding                            n=176   -0.08%  IC95 [-0.40, +0.54]
+  sem os 3 maiores                   n=173   +3.06%  IC95 [-6.30, +8.18]
+    2020: n=6 liq +8.2 exc -3.6 | 2021: n=9 liq -10.6 exc -1.4 | 2022: n=12 liq -8.7 exc +3.4 | 2023: n=6 liq +0.4 exc +3.6 | 2024: n=78 liq +9.9 exc +0.5 | 2025: n=36 liq +11.6 exc +14.7 | 2026: n=29 liq +2.2 exc +8.9
+    por tamanho da variacao: -50 a -9%: liq +1.9 exc -1.3 | -9 a -4%: liq +5.2 exc +2.1 | -4 a -2%: liq +11.5 exc +13.5
+  mediana liq +4.89% | positivos 107/176 | stops 0
+    LUNAUSDT 2022-05-03 -95%; PLAYUSDT 2026-06-02 -72%; LUNAUSDT 2021-05-04 -64%; SYNUSDT 2025-05-27 -54%; ZECUSDT 2025-09-02 +77%; FLMUSDT 2025-04-08 +97%; TRBUSDT 2024-04-30 +103%; ZECUSDT 2025-09-30 +374%

@@ -3396,3 +3396,18 @@ Próximo número livre: 195.
 - **Comum aos dois:** entrada na abertura de terça (um dia de folga depois da foto), volume ≥ US$ 5 milhões/dia, ≥ 90 dias de perpétuo, custo de 0,5% e funding real.
 - **Controle:** moedas com oferta parada (0 a +3%), na mesma data e com retorno de 28 dias parecido (±15 pontos).
 - **Passa se (tudo junto):** líquido, excesso sobre as 50 maiores e excesso − controle com **IC de 97,5%** inteiro acima de zero (95% corrigido para 2 testes, blocos de 4 semanas), e líquido médio positivo em 2020–23 e em 2024–26.
+
+### Resultados do 195 e do 196 (30/12/2026): NÃO PASSAM
+
+Log `claude/estudo195_196.log`. Médias por trade, com IC de 97,5% em blocos de 4 semanas.
+
+| | n | Líquido | Excesso | Excesso − controle | 2020–23 | 2024–26 |
+|---|---|---|---|---|---|---|
+| 195, vender quem emite muito | 1.629 | −1,87% [−5,82, +1,91] | −1,40% [−3,01, +0,28] | **0,00%** [−1,46, +1,40] | −3,32% | −1,04% |
+| 196, comprar quem queima | 176 | +6,28% [−5,13, +14,07] | +4,87% [+0,02, +15,23] | +0,93% [−2,38, +7,12] | −4,48% | +8,76% |
+
+- **195 (falha nos 4 critérios):** a moeda que emitiu muito cai igual à de oferta parada com o mesmo retorno recente. O intervalo é estreito, então isso é ausência de efeito, não falta de amostra. A emissão é pública e já está no preço. 639 dos 1.629 trades pararam no stop de +30%.
+- **196 (passa em 1 de 4):** o excesso fica acima de zero por 0,02 ponto, mas some contra moedas parecidas. Um trade de ZEC (+374%, set–out/2025) puxa a média; sem os 3 maiores, o líquido cai para +3,06% com IC cruzando zero. Comprado sem stop pegou a LUNA em 05/2022 (−95%).
+- **Não variar** limiar, janela, prazo ou stop, nem testar o lado contrário sobre estes eventos. Família "emissão líquida" encerrada. As fotos do CoinMarketCap ficam prontas para outra pergunta (oferta, valor de mercado e entrada no CMC, com moedas mortas).
+
+Próximo número livre: 197.
