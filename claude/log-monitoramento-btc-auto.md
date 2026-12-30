@@ -4,16 +4,6 @@
 
 | Data/Hora (BRT) | Par | Close 1h | High/Low 1h | Close 4h | Swing 1h ref | ATR 1h | Funding | Zona ativa | Status checklist |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 04:06 | BTC-USDT-SWAP | 48370.8 | 48447.2/48089.6 | 48578.3 | — | 433.56 | 0.0054% | B/compra@48610.8 (0t/1c) | zona_mapeada_setup_B |
-| 2026-12-28 04:06 | ETH-USDT-SWAP | 1548.8 | 1558.4/1541.0 | 1564.2 | res 1618.2 (ha 13 candles) | 14.91 | 0.0076% | — | zona_expirada_setup_B |
-| 2026-12-28 04:06 | SOL-USDT-SWAP | 58.93 | 59.20/58.74 | 59.34 | sup 59.63 (ha 17 candles) | 0.57071 | -0.0014% | — | invalidado_setup_B |
-| 2026-12-28 04:06 | XRP-USDT-SWAP | 0.77770 | 0.78060/0.77520 | 0.78220 | res 0.80920 (ha 12 candles) | 0.00703 | 0.0053% | — | zona_expirada_setup_B |
-| 2026-12-28 04:06 | DOGE-USDT-SWAP | 0.04765 | 0.04776/0.04746 | 0.04771 | sup 0.04768 (ha 17 candles) | 0.00049 | 0.0100% | B/venda@0.04799 (0t/0c) | zona_mapeada_setup_B |
-| 2026-12-28 04:06 | ARB-USDT-SWAP | 0.09759 | 0.09863/0.09738 | 0.09940 | — | 0.00134 | 0.0006% | B/venda@0.10174 (2t/7c) | zona_mapeada_setup_B |
-| 2026-12-28 04:06 | WLD-USDT-SWAP | 0.24430 | 0.24660/0.24390 | 0.24520 | sup 0.24320 (ha 5 candles) | 0.00374 | 0.0066% | — | sem_zona |
-| 2026-12-28 04:06 | SUI-USDT-SWAP | 0.55380 | 0.55770/0.55100 | 0.56110 | — | 0.00647 | 0.0056% | — | invalidado_setup_B |
-| 2026-12-28 04:06 | UNI-USDT-SWAP | 4.4400 | 4.5090/4.4190 | 4.5340 | — | 0.05929 | -0.0074% | B/compra@4.4070 (0t/0c) | zona_mapeada_setup_B |
-| 2026-12-28 04:06 | LINK-USDT-SWAP | 7.5550 | 7.6230/7.5390 | 7.6460 | sup 7.6240 (ha 7 candles) | 0.07864 | 0.0033% | A/venda@7.7520 (1t/7c) | zona_mapeada_setup_A |
 | 2026-12-28 05:06 | BTC-USDT-SWAP | 47980.8 | 48476.0/47650.0 | 47980.8 | res 50440.0 (ha 14 candles) | 449.03 | 0.0032% | B/compra@48610.8 (0t/2c) | zona_mapeada_setup_B |
 | 2026-12-28 05:06 | ETH-USDT-SWAP | 1530.0 | 1551.1/1520.7 | 1530.0 | — | 15.30 | 0.0045% | B/compra@1525.0 (0t/0c) | zona_mapeada_setup_B |
 | 2026-12-28 05:06 | SOL-USDT-SWAP | 58.44 | 59.06/58.00 | 58.44 | — | 0.59571 | -0.0022% | B/venda@58.31 (0t/0c) | zona_mapeada_setup_B |
@@ -484,3 +474,13 @@
 | 2026-12-30 02:06 | SUI-USDT-SWAP | 0.54750 | 0.54840/0.54420 | 0.54620 | sup 0.54300 (ha 8 candles) | 0.00529 | 0.0100% | B/venda@0.55470 (0t/6c) | zona_mapeada_setup_B |
 | 2026-12-30 02:06 | UNI-USDT-SWAP | 4.5270 | 4.5410/4.4970 | 4.5130 | res 4.5740 (ha 6 candles) | 0.05529 | 0.0009% | — | sem_zona |
 | 2026-12-30 02:06 | LINK-USDT-SWAP | 7.3700 | 7.3800/7.3230 | 7.3520 | sup 7.3350 (ha 10 candles) | 0.06571 | 0.0100% | — | sem_zona |
+| 2026-12-30 03:06 | BTC-USDT-SWAP | 48653.4 | 48813.6/47901.6 | 47875.1 | sup 47711.8 (ha 10 candles) | 365.67 | 0.0056% | — | sem_zona |
+| 2026-12-30 03:06 | ETH-USDT-SWAP | 1574.4 | 1578.7/1542.8 | 1538.3 | sup 1523.3 (ha 10 candles) | 12.47 | 0.0022% | — | sem_zona |
+| 2026-12-30 03:06 | SOL-USDT-SWAP | 60.14 | 60.32/59.06 | 59.06 | sup 58.64 (ha 10 candles) | 0.53000 | 0.0100% | B/venda@60.44 (0t/0c) | zona_mapeada_setup_B |
+| 2026-12-30 03:06 | XRP-USDT-SWAP | 0.75620 | 0.76050/0.74810 | 0.74780 | sup 0.74370 (ha 11 candles) | 0.00515 | 0.0061% | B/venda@0.75930 (0t/0c) | zona_mapeada_setup_B |
+| 2026-12-30 03:06 | DOGE-USDT-SWAP | 0.04671 | 0.04681/0.04596 | 0.04578 | sup 0.04564 (ha 11 candles) | 0.00039 | 0.0100% | — | sem_zona |
+| 2026-12-30 03:06 | ARB-USDT-SWAP | 0.09582 | 0.09649/0.09430 | 0.09405 | sup 0.09359 (ha 10 candles) | 0.00109 | 0.0019% | — | sem_zona |
+| 2026-12-30 03:06 | WLD-USDT-SWAP | 0.24760 | 0.24830/0.23800 | 0.23710 | sup 0.23240 (ha 10 candles) | 0.00357 | -0.0257% | — | sem_zona |
+| 2026-12-30 03:06 | SUI-USDT-SWAP | 0.55870 | 0.56130/0.54740 | 0.54620 | sup 0.54300 (ha 9 candles) | 0.00579 | 0.0100% | — | invalidado_setup_B |
+| 2026-12-30 03:06 | UNI-USDT-SWAP | 4.6340 | 4.6470/4.5230 | 4.5130 | res 4.5740 (ha 7 candles) | 0.05986 | 0.0067% | A/compra@4.5740 (0t/0c) | zona_mapeada_setup_A |
+| 2026-12-30 03:06 | LINK-USDT-SWAP | 7.4970 | 7.5230/7.3670 | 7.3520 | sup 7.3350 (ha 11 candles) | 0.07143 | 0.0100% | — | sem_zona |

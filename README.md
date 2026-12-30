@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 30/12 02:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 30/12 03:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -35,16 +35,16 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.07106 | **+12.03%** | vendido; saída 06/01 10:00 |
-| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003461 | +5.72% | vendido; saída 30/12 10:00 |
-| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02732 | -0.44% | vendido; saída 12/01 10:00 |
-| Competição | APR | 24/12 08:06 | 0.02307 | 0.02343 | -1.56% | vendido; saída 07/01 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.1127 | **-22.94%** | vendido; saída 31/12 10:00 |
-| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06442 | +9.00% | com hedge +4.79%; recompra 01/01 |
-| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02106 | +8.32% | com hedge +3.83%; recompra 02/01 |
-| Desbloqueio | STO | 27/12 | 0.01629 | 0.01552 | +4.73% | com hedge +1.58%; recompra 03/01 |
-| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005628 | +3.17% | com hedge -1.04%; recompra 01/01 |
-| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001056 | +0.09% | com hedge -1.35%; recompra 31/12 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.07005 | **+13.28%** | vendido; saída 06/01 10:00 |
+| Competição | XNY | 16/12 08:06 | 0.003671 | 0.003513 | +4.30% | vendido; saída 30/12 10:00 |
+| Competição | APR | 24/12 08:06 | 0.02307 | 0.02311 | -0.17% | vendido; saída 07/01 10:00 |
+| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02763 | -1.58% | vendido; saída 12/01 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.11325 | **-23.54%** | vendido; saída 31/12 10:00 |
+| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02129 | +7.31% | com hedge +4.47%; recompra 02/01 |
+| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06607 | +6.67% | com hedge +4.10%; recompra 01/01 |
+| Desbloqueio | STO | 27/12 | 0.01629 | 0.01568 | +3.74% | com hedge +2.25%; recompra 03/01 |
+| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005647 | +2.84% | com hedge +0.27%; recompra 01/01 |
+| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001074 | -1.61% | com hedge -1.34%; recompra 31/12 |
 | Virada do mês | Ibovespa | 29/12 | 168225 | — | — | saída 06/01 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
