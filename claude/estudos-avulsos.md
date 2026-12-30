@@ -3411,3 +3411,19 @@ Log `claude/estudo195_196.log`. Médias por trade, com IC de 97,5% em blocos de 
 - **Não variar** limiar, janela, prazo ou stop, nem testar o lado contrário sobre estes eventos. Família "emissão líquida" encerrada. As fotos do CoinMarketCap ficam prontas para outra pergunta (oferta, valor de mercado e entrada no CMC, com moedas mortas).
 
 Próximo número livre: 197.
+
+## Rodada 197 a 206 (30/12/2026): até 10 estudos, com orçamento fixado antes
+
+Pedida pelo Gabriel. Para no 10º estudo ou quando faltar ideia boa, não quando algo passar. Como são até 10 testes, o IC que decide é o de **99,5%** (95% dividido por 10). Só entra mecanismo próprio com dado ainda não usado. O que passar é repetido, sem ajuste, em dado não visto, antes de se falar em papel.
+
+## 197. PRÉ-REGISTRO (30/12/2026, antes de olhar qualquer retorno de token depois do sinal): NVIDIA anda, os tokens de IA seguem?
+
+`monitor/replay_nvda.py` (regras congeladas no docstring). Dado novo: NVDA e QQQ diários (Yahoo).
+
+- **Hipótese:** notícia de uma empresa chega com atraso aos ativos ligados a ela (Cohen e Frazzini, 2008). A NVIDIA é a referência de IA.
+- **Sinal:** retorno da NVDA descontado o do QQQ (beta de 120 pregões) de 3% ou mais, para cima ou para baixo, desde 01/2023.
+- **Trade:** no sentido do sinal, cesta de peso igual dos tokens de IA (lista fechada no script), entrada às 00:00 UTC seguintes ao pregão, saída em 3 dias, custo de 0,5% e funding real. Cada evento é um trade.
+- **Controle:** a mesma cesta em pregões calmos da NVDA (< 1%) a até 30 dias.
+- **Amostra:** 95 eventos (57 altas, 38 quedas), 84 semanas.
+- **Ressalva:** a lista de tokens é de hoje e favorece a compra.
+- **Passa se:** líquido, excesso e excesso − controle com IC de 99,5% acima de zero, e líquido positivo em 2023–24 e em 2025–26.
