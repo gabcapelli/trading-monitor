@@ -171,11 +171,18 @@
    "titulo": "Binance Alpha Trading Competition: Trade XnY (XNY) and Share $200K Worth of Rewards (2026-12-16)",
    "release": 1797418806225,
    "token": "XNY",
-   "status": "aberto",
+   "status": "fechado",
    "entrada_ts": 1797419160000,
    "saida_ts": 1798635600000,
    "sym": "XNYUSDT",
-   "p_in": 0.003671
+   "p_in": 0.003671,
+   "p_out": 0.003558,
+   "funding": 2.84516,
+   "bruto": 3.0781803323345125,
+   "cesta": -9.51404435040612,
+   "liq": 5.743340332334512,
+   "excesso": 12.592224682740632,
+   "placebo_exc": -12.988527398921224
   },
   "292736": {
    "anuncio_id": 292736,

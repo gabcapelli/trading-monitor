@@ -6,20 +6,19 @@
 > **Regra escolhida depois de ver o dado** (descritivo do estudo 108); só vale o que for medido aqui.
 > **Só reavaliar com 30 trades fechados.**
 
-_Atualizado em 30/12/2026 09:06 (Brasília)._
+_Atualizado em 30/12/2026 10:06 (Brasília)._
 
-**Trades fechados:** 1 de 30 (3%)
+**Trades fechados:** 2 de 30 (6%)
 
-**Média por trade:** líquido +13.71% · excesso +10.89% · líquido positivo em 1/1
+**Média por trade:** líquido +9.73% · excesso +11.74% · líquido positivo em 2/2
 
-**Comparação com 30 dias antes (informativa, não decide):** excesso menos placebo +24.37% (1 de 1 fechados têm placebo)
+**Comparação com 30 dias antes (informativa, não decide):** excesso menos placebo +24.98% (2 de 2 fechados têm placebo)
 
 _Referência (estudo 108, descritivo, n=78): +6.7% líquido, +9.9% de excesso, mediana +5.5%._
 _Conferência de 21/12/2026 (`replay_competicao_placebo.py`, 50 dos 78 com placebo): excesso menos a mesma venda 30 dias antes +16.2% [+0.4, +33.0], mas sem o pior placebo (BSB, −188%) +12.3% [−2.5, +27.6]. Na Bybit (estudo 158) a diferença não foi provada. Por isso a coluna Placebo abaixo; a regra e o critério não mudam._
 
 | Token | Status | Venda em | Preço | Recompra em |
 |---|---|---|---|---|
-| XNY | aberto | 16/12/2026 08:06 | 0.003671 | 30/12/2026 10:00 |
 | ZEST | aberto | 17/12/2026 08:06 | 0.09167 | 31/12/2026 10:00 |
 | TRUST | aberto | 23/12/2026 08:06 | 0.08078 | 06/01/2027 10:00 |
 | APR | aberto | 24/12/2026 08:06 | 0.02307 | 07/01/2027 10:00 |
@@ -27,6 +26,7 @@ _Conferência de 21/12/2026 (`replay_competicao_placebo.py`, 50 dos 78 com place
 
 | Token | Venda | Bruto | Funding | Líquido | Excesso | Placebo −30d |
 |---|---|---|---|---|---|---|
+| XNY | 16/12/2026 08:06 | +3.08% | +2.845% | +5.74% | +12.59% | -12.99% |
 | BILL | 08/12/2026 08:06 | +13.27% | +0.623% | +13.71% | +10.89% | -13.48% |
 
 <details><summary>Descartados (1)</summary>
