@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 30/12 16:07 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 30/12 17:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -36,15 +36,15 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06116 | **+24.29%** | vendido; saída 06/01 10:00 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06103 | **+24.45%** | vendido; saída 06/01 10:00 |
 | Competição | UAI | 29/12 08:06 | 0.0272 | 0.02686 | +1.25% | vendido; saída 12/01 10:00 |
-| Competição | APR | 24/12 08:06 | 0.02307 | 0.02333 | -1.13% | vendido; saída 07/01 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.10874 | **-18.62%** | vendido; saída 31/12 10:00 |
-| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06422 | +9.28% | com hedge +5.71%; recompra 01/01 |
-| Desbloqueio | STO | 27/12 | 0.01629 | 0.01514 | +7.06% | com hedge +4.54%; recompra 03/01 |
-| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.0215 | +6.40% | com hedge +2.55%; recompra 02/01 |
-| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005728 | +1.45% | com hedge -2.13%; recompra 01/01 |
-| Desbloqueio | GUN | 24/12 | 0.001057 | 0.00107 | -1.23% | com hedge -1.98%; recompra 31/12 |
+| Competição | APR | 24/12 08:06 | 0.02307 | 0.02295 | +0.52% | vendido; saída 07/01 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.10806 | **-17.88%** | vendido; saída 31/12 10:00 |
+| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06427 | +9.21% | com hedge +5.92%; recompra 01/01 |
+| Desbloqueio | STO | 27/12 | 0.01629 | 0.01509 | +7.37% | com hedge +5.13%; recompra 03/01 |
+| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02147 | +6.53% | com hedge +2.97%; recompra 02/01 |
+| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005785 | +0.46% | com hedge -2.82%; recompra 01/01 |
+| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001069 | -1.14% | com hedge -1.60%; recompra 31/12 |
 | Virada do mês | Ibovespa | 29/12 | 168225 | — | — | saída 06/01 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
