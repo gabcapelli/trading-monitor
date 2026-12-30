@@ -1,0 +1,15 @@
+=== 200: 144 trades, 92 semanas
+  DECIDE liquido                                 n=  144 media  +0.165% IC99.5 [ -4.986,  +5.130]
+  DECIDE excesso                                 n=  144 media  -0.516% IC99.5 [ -3.175,  +1.992]
+  DECIDE excesso - controle                      n=  144 media  +0.218% IC99.5 [ -2.238,  +2.950]
+  liquido 2021-23 -8.52% (n=21) | 2024-26 +1.65% (n=123)
+criterios: [False, False, False, False] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                                  n=  144 media  +0.165% IC95 [ -3.558,  +3.655]
+  excesso, IC95                                  n=  144 media  -0.516% IC95 [ -2.321,  +1.218]
+  excesso - controle, IC95                       n=  144 media  +0.218% IC95 [ -1.481,  +2.012]
+  funding                                        n=  144 media  +0.079% IC95 [ -0.072,  +0.241]
+    2021: n=5 liq -5.1 exc -5.1 | 2022: n=4 liq -15.0 exc -4.7 | 2023: n=12 liq -7.8 exc +2.1 | 2024: n=34 liq -3.1 exc -0.5 | 2025: n=83 liq +3.8 exc -0.0 | 2026: n=6 liq -1.7 exc -6.1
+  mediana +1.97% | positivos 82/144
+    TLMUSDT play-to-earn 2021-07-18 -75%; PROMPTUSDT ai-agents 2025-04-13 -63%; GMTUSDT gaming 2022-03-17 -51%; PIXELUSDT play-to-earn 2024-02-21 -41%; COAIUSDT ai-big-data 2025-09-27 +31%; NOMUSDT derivatives 2025-10-03 +31%; ANIMEUSDT collectibles-nfts 2025-01-25 +33%; TRUMPUSDT memes 2025-01-20 +39%

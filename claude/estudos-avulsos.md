@@ -3510,3 +3510,19 @@ Próximo número livre: 200 (4º da rodada).
 - **Amostra:** 144 eventos em 92 semanas, 2021–26, com 83 em 2025. Rivais: mediana de 15 por cesta. A etiqueta de setor é a de hoje.
 - **Passa se:** líquido, excesso sobre as 50 maiores e excesso − controle com IC de 99,5% acima de zero, e líquido positivo em 2021–23 e em 2024–26.
 - **Descartado na triagem:** rodada de captação de projeto com token já negociado (a API da DefiLlama passou a ser paga).
+
+### Resultado do 200 (30/12/2026): NÃO PASSA (falha nos 4 critérios)
+
+Log `claude/estudo200.log`. 144 trades, 92 semanas, IC de 99,5%.
+
+| | Média por trade | IC de 99,5% |
+|---|---|---|
+| Líquido | +0,17% | [−4,99, +5,13] |
+| Excesso sobre as 50 maiores | −0,52% | [−3,18, +1,99] |
+| Excesso − controle (setores sem estreia) | +0,22% | [−2,24, +2,95] |
+
+- Os rivais não caem mais que o mercado nem mais que setores sem estreia. O investidor de cripto não parece vender a moeda antiga do tema para comprar a nova.
+- O sinal muda com o mercado, não com a estreia: −8,52% em 2021–23 (n=21) e +1,65% em 2024–26. O ganho de 2025 (+3,8%) tem excesso zero, ou seja, foi só estar vendido num ano de queda das altcoins.
+- **Não variar** tamanho da estreia, prazo ou setor, nem inverter para compra.
+
+Próximo número livre: 201 (5º da rodada).
