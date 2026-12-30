@@ -4,16 +4,6 @@
 
 | Data/Hora (BRT) | Par | Close 1h | High/Low 1h | Close 4h | Swing 1h ref | ATR 1h | Funding | Zona ativa | Status checklist |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-27 23:06 | BTC-USDT-SWAP | 48789.8 | 49420.0/48714.4 | 49256.1 | — | 468.86 | 0.0036% | B/venda@48733.5 (0t/0c) | zona_mapeada_setup_B |
-| 2026-12-27 23:06 | ETH-USDT-SWAP | 1564.6 | 1583.6/1560.8 | 1578.0 | res 1618.2 (ha 8 candles) | 16.06 | -0.0001% | — | sem_zona |
-| 2026-12-27 23:06 | SOL-USDT-SWAP | 59.38 | 60.08/59.21 | 59.75 | sup 59.63 (ha 12 candles) | 0.61571 | 0.0005% | A/venda@59.63 (0t/0c) | zona_mapeada_setup_A |
-| 2026-12-27 23:06 | XRP-USDT-SWAP | 0.78370 | 0.79260/0.78120 | 0.78900 | res 0.80920 (ha 7 candles) | 0.00788 | -0.0005% | B/venda@0.80120 (0t/3c) | zona_mapeada_setup_B |
-| 2026-12-27 23:06 | DOGE-USDT-SWAP | 0.04787 | 0.04840/0.04772 | 0.04802 | sup 0.04768 (ha 12 candles) | 0.00055 | 0.0016% | — | descartado_rr_baixo_setup_B |
-| 2026-12-27 23:06 | ARB-USDT-SWAP | 0.09999 | 0.10096/0.09958 | 0.10109 | — | 0.00145 | 0.0075% | B/venda@0.10174 (2t/2c) | zona_mapeada_setup_B |
-| 2026-12-27 23:06 | WLD-USDT-SWAP | 0.24490 | 0.24680/0.24320 | 0.24650 | sup 0.24710 (ha 12 candles) | 0.00419 | -0.0138% | A/venda@0.24710 (2t/0c) | zona_mapeada_setup_A |
-| 2026-12-27 23:06 | SUI-USDT-SWAP | 0.56130 | 0.56700/0.55940 | 0.56370 | — | 0.00657 | -0.0005% | — | sem_zona |
-| 2026-12-27 23:06 | UNI-USDT-SWAP | 4.5330 | 4.5890/4.5130 | 4.5500 | — | 0.06979 | -0.0070% | — | descartado_rr_baixo_setup_B |
-| 2026-12-27 23:06 | LINK-USDT-SWAP | 7.6520 | 7.7260/7.6260 | 7.6980 | sup 7.7520 (ha 12 candles) | 0.08643 | -0.0015% | A/venda@7.7520 (1t/2c) | zona_mapeada_setup_A |
 | 2026-12-28 00:06 | BTC-USDT-SWAP | 48501.1 | 48842.6/48430.0 | 49256.1 | — | 471.76 | 0.0061% | — | descartado_rr_baixo_setup_B |
 | 2026-12-28 00:06 | ETH-USDT-SWAP | 1558.6 | 1567.2/1555.1 | 1578.0 | res 1618.2 (ha 9 candles) | 16.21 | 0.0020% | B/compra@1550.2 (0t/0c) | zona_mapeada_setup_B |
 | 2026-12-28 00:06 | SOL-USDT-SWAP | 59.08 | 59.54/59.03 | 59.75 | sup 59.63 (ha 13 candles) | 0.62714 | -0.0008% | — | descartado_rr_baixo_setup_A |
@@ -484,3 +474,13 @@
 | 2026-12-29 21:06 | SUI-USDT-SWAP | 0.54850 | 0.55210/0.54840 | 0.54850 | sup 0.54300 (ha 3 candles) | 0.00580 | 0.0100% | B/venda@0.55470 (0t/1c) | zona_mapeada_setup_B |
 | 2026-12-29 21:06 | UNI-USDT-SWAP | 4.5130 | 4.5640/4.5120 | 4.5130 | res 4.8550 (ha 20 candles) | 0.05493 | -0.0000% | — | sem_zona |
 | 2026-12-29 21:06 | LINK-USDT-SWAP | 7.4030 | 7.4430/7.4000 | 7.4030 | sup 7.3350 (ha 5 candles) | 0.06650 | 0.0068% | — | sem_zona |
+| 2026-12-29 22:06 | BTC-USDT-SWAP | 48170.1 | 48214.3/47966.4 | 48050.1 | sup 47711.8 (ha 5 candles) | 304.54 | 0.0058% | — | sem_zona |
+| 2026-12-29 22:06 | ETH-USDT-SWAP | 1540.4 | 1542.7/1535.5 | 1537.0 | sup 1523.3 (ha 5 candles) | 10.62 | 0.0054% | — | sem_zona |
+| 2026-12-29 22:06 | SOL-USDT-SWAP | 59.48 | 59.55/59.27 | 59.32 | sup 58.64 (ha 5 candles) | 0.45643 | 0.0100% | — | sem_zona |
+| 2026-12-29 22:06 | XRP-USDT-SWAP | 0.75120 | 0.75170/0.74860 | 0.74990 | sup 0.74370 (ha 6 candles) | 0.00494 | 0.0044% | — | sem_zona |
+| 2026-12-29 22:06 | DOGE-USDT-SWAP | 0.04628 | 0.04639/0.04618 | 0.04623 | sup 0.04564 (ha 6 candles) | 0.00040 | 0.0100% | B/venda@0.04597 (0t/3c) | zona_mapeada_setup_B |
+| 2026-12-29 22:06 | ARB-USDT-SWAP | 0.09472 | 0.09507/0.09440 | 0.09460 | sup 0.09359 (ha 5 candles) | 0.00105 | -0.0002% | — | sem_zona |
+| 2026-12-29 22:06 | WLD-USDT-SWAP | 0.23960 | 0.24110/0.23920 | 0.23980 | sup 0.23240 (ha 5 candles) | 0.00328 | -0.0529% | — | descartado_rr_baixo_setup_B |
+| 2026-12-29 22:06 | SUI-USDT-SWAP | 0.55040 | 0.55200/0.54800 | 0.54850 | sup 0.54300 (ha 4 candles) | 0.00557 | 0.0100% | B/venda@0.55470 (0t/2c) | zona_mapeada_setup_B |
+| 2026-12-29 22:06 | UNI-USDT-SWAP | 4.5610 | 4.5660/4.5100 | 4.5130 | res 4.8550 (ha 21 candles) | 0.05529 | 0.0004% | — | sem_zona |
+| 2026-12-29 22:06 | LINK-USDT-SWAP | 7.4150 | 7.4200/7.3840 | 7.4030 | sup 7.3350 (ha 6 candles) | 0.06321 | 0.0100% | — | sem_zona |
