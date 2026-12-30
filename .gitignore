@@ -36,3 +36,6 @@ monitor/cache_pumpfun/
 monitor/cache_ohlc/
 monitor/cache_bybit/
 monitor/cache_macro/
+
+# Fotos do CoinMarketCap (baixar de novo com dados_cmc.py)
+monitor/cache_cmc/

@@ -3380,3 +3380,19 @@ Log `claude/estudo193_194.log`. IC de 97,5%.
   - Não há amostra independente (é um ativo e uma história só). Só o tempo decide. **Não variar** a janela de 4 semanas nem a fórmula.
 
 Próximo número livre: 195.
+
+## 195 e 196. PRÉ-REGISTRO (30/12/2026, antes de olhar qualquer retorno depois do sinal): emissão líquida de tokens
+
+`monitor/replay_emissao.py` (regras congeladas no docstring). Uma tentativa cada. Antes do registro só contei eventos e validei o dado. Dado novo: fotos semanais do CoinMarketCap desde 09/2019, com a oferta em circulação que se via na data (`monitor/dados_cmc.py`, API pública, ~2 min de download).
+
+| | Sinal | Trade | Hipótese | Amostra |
+|---|---|---|---|---|
+| **195** | Oferta em circulação cresceu de 20% a 300% em 13 semanas | Vender, 28 dias, stop de +30% | Emissão vai para time, fundos e mineradores, que vendem aos poucos | 1.629 eventos, 294 moedas, 84 blocos de 4 semanas |
+| **196** | Oferta em circulação caiu de 2% a 50% em 13 semanas e a oferta total também caiu ≥ 1% | Comprar, 28 dias, sem stop | Queima e recompra reduzem o que há para vender | 176 eventos, 81 moedas, 61 blocos |
+
+- **Origem:** anomalia da emissão líquida das ações (Pontiff e Woodgate, 2008; recompras: Ikenberry, 1995). Nunca testada aqui.
+- **Por que não repete o 25 e o 90:** eles operam a data do desbloqueio. Aqui o sinal é o ritmo de 13 semanas, sem calendário.
+- **Validação do dado:** a foto é do fechamento de domingo; o desbloqueio da ARB de 16/03/2024 aparece na foto de 17/03. Erros de uma semana só (MANTA em 19/01/2025) saem com a mediana das 3 últimas fotos. Só um terço das quedas de oferta tinha queda também na oferta total; o resto é reclassificação do CMC, por isso a segunda condição do 196.
+- **Comum aos dois:** entrada na abertura de terça (um dia de folga depois da foto), volume ≥ US$ 5 milhões/dia, ≥ 90 dias de perpétuo, custo de 0,5% e funding real.
+- **Controle:** moedas com oferta parada (0 a +3%), na mesma data e com retorno de 28 dias parecido (±15 pontos).
+- **Passa se (tudo junto):** líquido, excesso sobre as 50 maiores e excesso − controle com **IC de 97,5%** inteiro acima de zero (95% corrigido para 2 testes, blocos de 4 semanas), e líquido médio positivo em 2020–23 e em 2024–26.
