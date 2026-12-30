@@ -3481,3 +3481,19 @@ Próximo número livre: 199 (3º da rodada).
 - **Controle:** moedas com alta parecida que cruzaram outra linha (60, 70, 80, 120 a 200) no mesmo período. Alta igual, sem a vitrine. A janela do controle foi alargada só pela contagem, antes de ver retorno (de 55 para 102 eventos com controle).
 - **Amostra:** 135 eventos, 106 moedas, 113 semanas.
 - **Passa se:** líquido, excesso sobre as 50 maiores e excesso − controle com IC de 99,5% acima de zero, e líquido positivo em 2020–23 e em 2024–26.
+
+### Resultado do 199 (30/12/2026): NÃO PASSA (falha nos 4 critérios), com sinal contrário
+
+Log `claude/estudo199.log`. 134 trades, 105 moedas, 113 semanas, IC de 99,5%.
+
+| | Média por trade | IC de 99,5% |
+|---|---|---|
+| Líquido | −4,04% | [−11,2, +4,1] |
+| Excesso sobre as 50 maiores | −5,43% | [−12,5, +1,8] |
+| Excesso − controle (cruzou outra linha) | −4,66% | [−13,2, +2,8] |
+
+- Quem entra na vitrine rende **menos**, não mais: mediana de −7,70% e 45 positivos em 134. Quando a moeda chega à primeira página, a alta que a levou até lá (mediana de +58% em 28 dias) já foi.
+- Os anos pioram: +1,23% em 2020–23 e −8,19% em 2024–26. O funding médio de +1,15% em 14 dias a favor do comprado mostra muita gente já vendida nessas moedas.
+- **Não inverter sobre estes eventos.** O excesso negativo só aparece no IC de 95%, some no de 99,5%, e vender alta forte já é o 79. O vendido pagaria o funding e ficaria exposto a casos como AXS (+139%).
+
+Próximo número livre: 200 (4º da rodada).
