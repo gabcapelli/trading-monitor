@@ -1,0 +1,17 @@
+=== 197: 95 trades, 83 semanas
+  DECIDE liquido                                 n=   95 media  +0.292% IC99.5 [ -2.336,  +3.151]
+  DECIDE excesso                                 n=   95 media  +0.534% IC99.5 [ -0.711,  +1.969]
+  DECIDE excesso - controle                      n=   95 media  +0.347% IC99.5 [ -0.807,  +1.698]
+  liquido 2023-24 +0.08% (n=56) | 2025-26 +0.59% (n=39)
+criterios: [False, False, False, True] 
+DECISAO: NAO PASSA 
+descritivos (nao decidem):
+  liquido, IC95                                  n=   95 media  +0.292% IC95 [ -1.567,  +2.231]
+  excesso, IC95                                  n=   95 media  +0.534% IC95 [ -0.355,  +1.554]
+  excesso - controle, IC95                       n=   95 media  +0.347% IC95 [ -0.474,  +1.281]
+  funding                                        n=   95 media  -0.021% IC95 [ -0.071,  +0.025]
+  excesso, altas da NVDA                         n=   57 media  +0.380% IC95 [ -0.466,  +1.481]
+  excesso, quedas da NVDA                        n=   38 media  +0.765% IC95 [ -0.987,  +2.750]
+  excesso, |anormal| >= 5%                       n=   14 media  -0.298% IC95 [ -1.703,  +1.129]
+  mediana +0.76% | positivos 49/95
+    2024-04-11 C -32%; 2024-08-03 C -21%; 2023-08-15 C -18%; 2024-04-20 V -17%; 2024-07-03 V +20%; 2024-12-07 V +20%; 2024-12-17 V +22%; 2024-03-05 C +25%

@@ -3427,3 +3427,19 @@ Pedida pelo Gabriel. Para no 10º estudo ou quando faltar ideia boa, não quando
 - **Amostra:** 95 eventos (57 altas, 38 quedas), 84 semanas.
 - **Ressalva:** a lista de tokens é de hoje e favorece a compra.
 - **Passa se:** líquido, excesso e excesso − controle com IC de 99,5% acima de zero, e líquido positivo em 2023–24 e em 2025–26.
+
+### Resultado do 197 (30/12/2026): NÃO PASSA (1 de 4 critérios)
+
+Log `claude/estudo197.log`. 95 trades, 83 semanas, IC de 99,5%.
+
+| | Média por trade | IC de 99,5% |
+|---|---|---|
+| Líquido | +0,29% | [−2,34, +3,15] |
+| Excesso sobre as 50 maiores | +0,53% | [−0,71, +1,97] |
+| Excesso − controle | +0,35% | [−0,81, +1,70] |
+
+- O sentido sai certo, mas o efeito é pequeno: nem no IC de 95% algum deles se separa de zero. O bruto fica perto de 0,8%, e o custo leva a maior parte.
+- Nos movimentos grandes da NVDA (≥ 5%, n=14), onde o atraso deveria aparecer mais, o excesso é −0,30%. Isso enfraquece a hipótese.
+- Os tokens negociam durante o pregão e às 00:00 UTC já reagiram. **Não variar** limiar, prazo, horário ou lista, nem trocar a ação (TSLA e DOGE, por exemplo) sobre este desenho.
+
+Próximo número livre: 198 (2º da rodada).
