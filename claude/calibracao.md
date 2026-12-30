@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-30 11:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-30 12:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -10,11 +10,11 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
-| Aceitos (R:R >= 2) | 186 | 185 | 54 (29%) | +19.99R (+0.108R/sinal) |
-| Descartados por R:R baixo | 1048 | 1039 | 672 (65%) | -36.42R (-0.035R/sinal) |
-| TODOS | 1234 | 1224 | 726 (59%) | -16.43R (-0.013R/sinal) |
+| Aceitos (R:R >= 2) | 186 | 186 | 55 (30%) | +22.11R (+0.119R/sinal) |
+| Descartados por R:R baixo | 1048 | 1040 | 673 (65%) | -35.62R (-0.034R/sinal) |
+| TODOS | 1234 | 1226 | 728 (59%) | -13.51R (-0.011R/sinal) |
 
-**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=726, mediana 0.34R, maximo 1.00R, 9% acima de 0.8R.
+**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=728, mediana 0.34R, maximo 1.00R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
@@ -26,12 +26,12 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| UNI/USDT | A | compra | nao | proximo | 3.27 | 0.80 | aberto | — | — | — | 2026-12-30 11:06 |
+| UNI/USDT | A | compra | nao | proximo | 3.27 | 0.80 | +0.80 | 0.021 | 3.231 | 1 | 2026-12-30 11:06 |
 | SOL/USDT | B | venda | nao | proximo | 4.12 | 0.54 | +0.54 | 0.321 | 0.589 | 2 | 2026-12-30 09:06 |
-| SUI/USDT | B | compra | nao | proximo | 0.95 | 0.95 | aberto | 0.384 | 0.484 | — | 2026-12-30 08:06 |
+| SUI/USDT | B | compra | nao | proximo | 0.95 | 0.95 | aberto | 0.718 | 0.919 | — | 2026-12-30 08:06 |
 | ETH/USDT | B | venda | nao | proximo | 3.14 | 0.52 | -1.00 | 1.486 | 0.24 | 2 | 2026-12-30 07:06 |
-| SUI/USDT | B | compra | nao | proximo | 0.97 | 0.97 | aberto | 0.855 | 0.51 | — | 2026-12-30 06:06 |
-| UNI/USDT | A | compra | sim | proximo | 4.54 | 2.12 | aberto | 0.666 | 1.535 | — | 2026-12-30 06:06 |
+| SUI/USDT | B | compra | nao | proximo | 0.97 | 0.97 | aberto | 0.855 | 0.938 | — | 2026-12-30 06:06 |
+| UNI/USDT | A | compra | sim | proximo | 4.54 | 2.12 | +2.12 | 0.666 | 4.503 | 6 | 2026-12-30 06:06 |
 | SOL/USDT | B | venda | nao | proximo | 3.29 | 0.38 | +0.38 | 0.308 | 0.497 | 1 | 2026-12-30 04:06 |
 | XRP/USDT | B | venda | sim | proximo | 2.21 | 2.21 | -1.00 | 1.251 | 0.233 | 3 | 2026-12-30 04:06 |
 | WLD/USDT | B | venda | nao | proximo | 3.94 | 0.82 | +0.82 | 0.328 | 0.985 | 1 | 2026-12-29 22:06 |

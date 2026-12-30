@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 30/12 11:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 30/12 12:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -36,15 +36,15 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06283 | **+22.22%** | vendido; saída 06/01 10:00 |
-| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02758 | -1.40% | vendido; saída 12/01 10:00 |
-| Competição | APR | 24/12 08:06 | 0.02307 | 0.02474 | -7.24% | vendido; saída 07/01 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.11375 | **-24.09%** | vendido; saída 31/12 10:00 |
-| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06596 | +6.82% | com hedge +5.19%; recompra 01/01 |
-| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02169 | +5.57% | com hedge +3.66%; recompra 02/01 |
-| Desbloqueio | STO | 27/12 | 0.01629 | 0.01575 | +3.31% | com hedge +2.76%; recompra 03/01 |
-| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005786 | +0.45% | com hedge -1.19%; recompra 01/01 |
-| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001099 | -3.97% | com hedge -2.74%; recompra 31/12 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06456 | **+20.08%** | vendido; saída 06/01 10:00 |
+| Competição | UAI | 29/12 08:06 | 0.0272 | 0.0276 | -1.47% | vendido; saída 12/01 10:00 |
+| Competição | APR | 24/12 08:06 | 0.02307 | 0.0249 | -7.93% | vendido; saída 07/01 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.1132 | **-23.49%** | vendido; saída 31/12 10:00 |
+| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02181 | +5.05% | com hedge +3.28%; recompra 02/01 |
+| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06765 | +4.44% | com hedge +2.95%; recompra 01/01 |
+| Desbloqueio | STO | 27/12 | 0.01629 | 0.01561 | +4.17% | com hedge +3.77%; recompra 03/01 |
+| Desbloqueio | MAV | 25/12 | 0.005812 | 0.006067 | -4.39% | com hedge -5.88%; recompra 01/01 |
+| Desbloqueio | GUN | 24/12 | 0.001057 | 0.001107 | -4.73% | com hedge -3.34%; recompra 31/12 |
 | Virada do mês | Ibovespa | 29/12 | 168225 | — | — | saída 06/01 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
