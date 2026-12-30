@@ -39,3 +39,6 @@ monitor/cache_macro/
 
 # Fotos do CoinMarketCap (baixar de novo com dados_cmc.py)
 monitor/cache_cmc/
+
+# Paginas de status das corretoras (baixar de novo com dados_status.py)
+monitor/cache_status/

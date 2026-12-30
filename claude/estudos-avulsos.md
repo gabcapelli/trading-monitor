@@ -3443,3 +3443,15 @@ Log `claude/estudo197.log`. 95 trades, 83 semanas, IC de 99,5%.
 - Os tokens negociam durante o pregão e às 00:00 UTC já reagiram. **Não variar** limiar, prazo, horário ou lista, nem trocar a ação (TSLA e DOGE, por exemplo) sobre este desenho.
 
 Próximo número livre: 198 (2º da rodada).
+
+## 198. PRÉ-REGISTRO (30/12/2026, antes de olhar qualquer retorno depois da volta): a corretora cai no meio do movimento
+
+`monitor/replay_panes.py` (regras congeladas no docstring). Dado novo: páginas de status da Coinbase e da Kraken, com hora de abertura e de solução (`monitor/dados_status.py`).
+
+- **Hipótese:** com a corretora fora do ar, parte de quem tomaria o outro lado fica trancada. O preço exagera e devolve quando ela volta.
+- **Sinal:** pane de plataforma (site, aplicativo, API ou motor), de 5 minutos a 24 horas, com o BTC andando 1,5% ou mais durante a pane.
+- **Trade:** contra o movimento, metade BTC e metade ETH, da primeira hora cheia depois da solução até 24 horas depois. Custo de 0,18% e funding real.
+- **Controle:** movimentos do BTC de mesmo sentido, duração e tamanho, a até 90 dias, sem pane por perto.
+- **Amostra:** ~85 eventos em 2020–26; as contagens exatas estão no log. Tirei pelo nome os avisos que não são de negociação (chat, cartão, moeda isolada).
+- **Passa se:** líquido e trade − controle com IC de 99,5% acima de zero, e líquido positivo em 2020–22 e em 2023–26.
+- **Triagem da mesma rodada, sem estudo:** COIN-M × USDT-M (parente do 36 e do funding) descartado; feriados coreanos (o mecanismo não define o lado) e prêmio do USDT (uma série só, poucos eventos) na reserva.
