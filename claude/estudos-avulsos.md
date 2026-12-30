@@ -3470,3 +3470,14 @@ Log `claude/estudo198.log`. 85 trades, 72 semanas, IC de 99,5%.
 - **Não variar** tamanho do movimento, prazo, corretora ou gravidade sobre estes eventos.
 
 Próximo número livre: 199 (3º da rodada).
+
+## 199. PRÉ-REGISTRO (30/12/2026, antes de olhar qualquer retorno depois do cruzamento): entrar na primeira página do CoinMarketCap
+
+`monitor/replay_top100.py` (regras congeladas no docstring). Dado novo: posição semanal no CoinMarketCap como aparecia na data (`monitor/dados_cmc_rank.py`).
+
+- **Hipótese:** a página inicial lista exatamente 100 moedas. Passar da 101 para a 100 põe a moeda na vitrine do varejo sem que nada mude no projeto (Barber e Odean, 2008).
+- **Sinal:** entre as 100 no domingo e fora delas nas 13 semanas anteriores.
+- **Trade:** comprar na abertura de terça e vender 14 dias depois, sem stop, custo de 0,5% e funding real. Volume ≥ US$ 5 milhões/dia, ≥ 60 dias de perpétuo.
+- **Controle:** moedas com alta parecida que cruzaram outra linha (60, 70, 80, 120 a 200) no mesmo período. Alta igual, sem a vitrine. A janela do controle foi alargada só pela contagem, antes de ver retorno (de 55 para 102 eventos com controle).
+- **Amostra:** 135 eventos, 106 moedas, 113 semanas.
+- **Passa se:** líquido, excesso sobre as 50 maiores e excesso − controle com IC de 99,5% acima de zero, e líquido positivo em 2020–23 e em 2024–26.
