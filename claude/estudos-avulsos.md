@@ -3497,3 +3497,16 @@ Log `claude/estudo199.log`. 134 trades, 105 moedas, 113 semanas, IC de 99,5%.
 - **Não inverter sobre estes eventos.** O excesso negativo só aparece no IC de 95%, some no de 99,5%, e vender alta forte já é o 79. O vendido pagaria o funding e ficaria exposto a casos como AXS (+139%).
 
 Próximo número livre: 200 (4º da rodada).
+
+## 200. PRÉ-REGISTRO (30/12/2026, antes de olhar qualquer retorno dos rivais): estreia um concorrente grande, vender os rivais
+
+`monitor/replay_rival.py` (regras congeladas no docstring). Dado novo: setor e data de entrada de cada moeda no CoinMarketCap.
+
+- **Hipótese:** quando uma empresa abre capital, as concorrentes já listadas rendem menos (Hsu, Reed e Rocholl, 2010), porque o investidor vende a antiga para comprar a nova.
+- **Por que não repete o 163:** lá o gatilho era a alta do setor e a compra dos atrasados. Aqui é a chegada de um token novo, e o lado é a venda.
+- **Evento:** estreia de perpétuo na Binance de token com até 120 dias de CoinMarketCap e volume ≥ US$ 200 milhões nos dois primeiros dias.
+- **Trade:** vender a cesta dos rivais do setor mais específico (mínimo de 4) na abertura do terceiro dia e recomprar 14 dias depois. Custo de 0,5% e funding real. Cada estreia é um trade.
+- **Controle:** nas mesmas datas, as cestas dos setores sem estreia grande.
+- **Amostra:** 144 eventos em 92 semanas, 2021–26, com 83 em 2025. Rivais: mediana de 15 por cesta. A etiqueta de setor é a de hoje.
+- **Passa se:** líquido, excesso sobre as 50 maiores e excesso − controle com IC de 99,5% acima de zero, e líquido positivo em 2021–23 e em 2024–26.
+- **Descartado na triagem:** rodada de captação de projeto com token já negociado (a API da DefiLlama passou a ser paga).
