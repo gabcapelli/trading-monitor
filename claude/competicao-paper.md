@@ -6,7 +6,7 @@
 > **Regra escolhida depois de ver o dado** (descritivo do estudo 108); só vale o que for medido aqui.
 > **Só reavaliar com 30 trades fechados.**
 
-_Atualizado em 31/12/2026 07:06 (Brasília)._
+_Atualizado em 31/12/2026 08:06 (Brasília)._
 
 **Trades fechados:** 2 de 30 (6%)
 
@@ -23,6 +23,7 @@ _Conferência de 21/12/2026 (`replay_competicao_placebo.py`, 50 dos 78 com place
 | TRUST | aberto | 23/12/2026 08:06 | 0.08078 | 06/01/2027 10:00 |
 | APR | aberto | 24/12/2026 08:06 | 0.02307 | 07/01/2027 10:00 |
 | UAI | aberto | 29/12/2026 08:06 | 0.0272 | 12/01/2027 10:00 |
+| ICNT | aberto | 31/12/2026 08:06 | 0.2564 | 14/01/2027 10:00 |
 
 | Token | Venda | Bruto | Funding | Líquido | Excesso | Placebo −30d |
 |---|---|---|---|---|---|---|

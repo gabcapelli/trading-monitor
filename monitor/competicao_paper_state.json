@@ -136,7 +136,8 @@
   293485,
   293528,
   293530,
-  293531
+  293531,
+  293535
  ],
  "trades": {
   "291880": {
@@ -235,6 +236,18 @@
    "saida_ts": 1799758800000,
    "sym": "UAIUSDT",
    "p_in": 0.0272
+  },
+  "293535": {
+   "anuncio_id": 293535,
+   "code": "3e270736bd414948bd2b0eb237365d29",
+   "titulo": "Binance Alpha Trading Competition: Trade Impossible Cloud Network (ICNT) and Share $200K Worth of Rewards (2026-12-31)",
+   "release": 1798714803032,
+   "token": "ICNT",
+   "status": "aberto",
+   "entrada_ts": 1798715160000,
+   "saida_ts": 1799931600000,
+   "sym": "ICNTUSDT",
+   "p_in": 0.2564
   }
  }
 }
