@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 31/12 12:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 31/12 13:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -37,14 +37,14 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06785 | **+16.01%** | vendido; saída 06/01 10:00 |
-| Competição | APR | 24/12 08:06 | 0.02307 | 0.02259 | +2.08% | vendido; saída 07/01 10:00 |
-| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02665 | +2.02% | vendido; saída 12/01 10:00 |
-| Competição | ICNT | 31/12 08:06 | 0.2564 | 0.2571 | -0.27% | vendido; saída 14/01 10:00 |
-| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005635 | +3.05% | com hedge +3.32%; recompra 01/01 |
-| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02246 | +2.22% | com hedge +2.21%; recompra 02/01 |
-| Desbloqueio | STO | 27/12 | 0.01629 | 0.01617 | +0.74% | com hedge +2.09%; recompra 03/01 |
-| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.07048 | +0.44% | com hedge +0.71%; recompra 01/01 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06891 | **+14.69%** | vendido; saída 06/01 10:00 |
+| Competição | APR | 24/12 08:06 | 0.02307 | 0.0219 | +5.07% | vendido; saída 07/01 10:00 |
+| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02611 | +4.01% | vendido; saída 12/01 10:00 |
+| Competição | ICNT | 31/12 08:06 | 0.2564 | 0.2797 | -9.09% | vendido; saída 14/01 10:00 |
+| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005525 | +4.94% | com hedge +3.05%; recompra 01/01 |
+| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02201 | +4.18% | com hedge +2.00%; recompra 02/01 |
+| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06822 | +3.63% | com hedge +1.74%; recompra 01/01 |
+| Desbloqueio | STO | 27/12 | 0.01629 | 0.01594 | +2.15% | com hedge +1.31%; recompra 03/01 |
 | Virada do mês | Ibovespa | 29/12 | 168225 | — | — | saída 06/01 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
