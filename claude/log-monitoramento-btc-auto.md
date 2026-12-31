@@ -4,16 +4,6 @@
 
 | Data/Hora (BRT) | Par | Close 1h | High/Low 1h | Close 4h | Swing 1h ref | ATR 1h | Funding | Zona ativa | Status checklist |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-29 17:06 | BTC-USDT-SWAP | 47829.2 | 47959.0/47711.8 | 47829.2 | sup 48166.6 (ha 27 candles) | 360.82 | 0.0099% | A/venda@48166.6 (1t/1c) | zona_mapeada_setup_A |
-| 2026-12-29 17:06 | ETH-USDT-SWAP | 1530.5 | 1533.4/1523.3 | 1530.5 | sup 1541.8 (ha 11 candles) | 13.13 | 0.0071% | A/venda@1541.8 (0t/2c) | zona_mapeada_setup_A |
-| 2026-12-29 17:06 | SOL-USDT-SWAP | 58.93 | 59.19/58.64 | 58.93 | sup 59.29 (ha 8 candles) | 0.49857 | 0.0100% | A/venda@59.29 (2t/0c) | zona_mapeada_setup_A |
-| 2026-12-29 17:06 | XRP-USDT-SWAP | 0.74710 | 0.74760/0.74380 | 0.74710 | sup 0.76520 (ha 17 candles) | 0.00574 | 0.0052% | — | zona_expirada_setup_A |
-| 2026-12-29 17:06 | DOGE-USDT-SWAP | 0.04588 | 0.04606/0.04572 | 0.04588 | sup 0.04583 (ha 8 candles) | 0.00050 | 0.0100% | A/venda@0.04680 (0t/7c) | zona_mapeada_setup_A |
-| 2026-12-29 17:06 | ARB-USDT-SWAP | 0.09451 | 0.09497/0.09359 | 0.09451 | sup 0.09654 (ha 9 candles) | 0.00118 | 0.0069% | — | sem_zona |
-| 2026-12-29 17:06 | WLD-USDT-SWAP | 0.23520 | 0.23730/0.23240 | 0.23520 | sup 0.23710 (ha 24 candles) | 0.00329 | -0.0430% | A/venda@0.23710 (1t/0c) | zona_mapeada_setup_A |
-| 2026-12-29 17:06 | SUI-USDT-SWAP | 0.54600 | 0.54820/0.54300 | 0.54600 | sup 0.54180 (ha 23 candles) | 0.00591 | 0.0076% | — | sem_zona |
-| 2026-12-29 17:06 | UNI-USDT-SWAP | 4.5210 | 4.5390/4.4960 | 4.5210 | res 4.8550 (ha 16 candles) | 0.05943 | -0.0027% | — | sem_zona |
-| 2026-12-29 17:06 | LINK-USDT-SWAP | 7.3800 | 7.4040/7.3460 | 7.3800 | sup 7.3970 (ha 24 candles) | 0.07636 | -0.0006% | — | invalidado_setup_B |
 | 2026-12-29 18:06 | BTC-USDT-SWAP | 47937.4 | 47988.8/47805.5 | 47829.2 | sup 48166.6 (ha 28 candles) | 362.53 | 0.0092% | A/venda@48166.6 (1t/2c) | zona_mapeada_setup_A |
 | 2026-12-29 18:06 | ETH-USDT-SWAP | 1534.4 | 1535.4/1529.3 | 1530.5 | sup 1541.8 (ha 12 candles) | 12.98 | 0.0068% | A/venda@1541.8 (0t/3c) | zona_mapeada_setup_A |
 | 2026-12-29 18:06 | SOL-USDT-SWAP | 58.99 | 59.05/58.83 | 58.93 | sup 59.29 (ha 9 candles) | 0.49571 | 0.0100% | A/venda@59.29 (2t/1c) | zona_mapeada_setup_A |
@@ -484,3 +474,13 @@
 | 2026-12-31 16:06 | SUI-USDT-SWAP | 0.54470 | 0.54740/0.54370 | 0.54610 | sup 0.55910 (ha 9 candles) | 0.00816 | 0.0000% | B/venda@0.56640 (0t/4c) | zona_mapeada_setup_B |
 | 2026-12-31 16:06 | UNI-USDT-SWAP | 4.7870 | 4.7960/4.7470 | 4.8430 | res 5.0300 (ha 7 candles) | 0.05850 | 0.0055% | — | sem_zona |
 | 2026-12-31 16:06 | LINK-USDT-SWAP | 7.3640 | 7.3970/7.3460 | 7.4740 | — | 0.08979 | -0.0020% | B/compra@7.5280 (0t/3c) | zona_mapeada_setup_B |
+| 2026-12-31 17:06 | BTC-USDT-SWAP | 49316.4 | 49402.5/49100.0 | 49316.4 | res 51218.4 (ha 5 candles) | 470.59 | 0.0099% | — | sem_zona |
+| 2026-12-31 17:06 | ETH-USDT-SWAP | 1591.2 | 1591.6/1579.4 | 1591.2 | res 1651.6 (ha 5 candles) | 15.20 | 0.0003% | — | sem_zona |
+| 2026-12-31 17:06 | SOL-USDT-SWAP | 59.45 | 59.48/59.08 | 59.45 | — | 0.78357 | -0.0050% | — | sem_zona |
+| 2026-12-31 17:06 | XRP-USDT-SWAP | 0.74030 | 0.74090/0.73450 | 0.74030 | — | 0.00731 | -0.0014% | — | descartado_rr_baixo_setup_B |
+| 2026-12-31 17:06 | DOGE-USDT-SWAP | 0.04601 | 0.04608/0.04584 | 0.04601 | — | 0.00047 | 0.0100% | — | sem_zona |
+| 2026-12-31 17:06 | ARB-USDT-SWAP | 0.09465 | 0.09490/0.09397 | 0.09465 | — | 0.00146 | -0.0078% | — | invalidado_setup_B |
+| 2026-12-31 17:06 | WLD-USDT-SWAP | 0.22770 | 0.23140/0.22390 | 0.22770 | — | 0.00564 | -0.0851% | — | sem_zona |
+| 2026-12-31 17:06 | SUI-USDT-SWAP | 0.54760 | 0.54910/0.54330 | 0.54760 | — | 0.00804 | -0.0006% | B/venda@0.56640 (0t/5c) | zona_mapeada_setup_B |
+| 2026-12-31 17:06 | UNI-USDT-SWAP | 4.7950 | 4.8140/4.7850 | 4.7950 | res 5.0300 (ha 8 candles) | 0.05793 | 0.0020% | — | sem_zona |
+| 2026-12-31 17:06 | LINK-USDT-SWAP | 7.4290 | 7.4310/7.3630 | 7.4290 | — | 0.09107 | 0.0003% | B/compra@7.5280 (0t/4c) | zona_mapeada_setup_B |
