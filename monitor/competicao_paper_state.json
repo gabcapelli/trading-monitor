@@ -137,7 +137,8 @@
   293528,
   293530,
   293531,
-  293535
+  293535,
+  293551
  ],
  "trades": {
   "291880": {
@@ -195,11 +196,18 @@
    "titulo": "Binance Alpha Trading Competition: Trade Zest Protocol (ZEST) and Share $200K Worth of Rewards (2026-12-17)",
    "release": 1797505204927,
    "token": "ZEST",
-   "status": "aberto",
+   "status": "fechado",
    "entrada_ts": 1797505560000,
    "saida_ts": 1798722000000,
    "sym": "ZESTUSDT",
-   "p_in": 0.09167
+   "p_in": 0.09167,
+   "p_out": 0.10858,
+   "funding": 1.812906,
+   "bruto": -18.446601941747566,
+   "cesta": -9.198106053262673,
+   "liq": -16.813695941747568,
+   "excesso": -9.248495888484893,
+   "placebo_exc": 1.1410823339318314
   },
   "293114": {
    "anuncio_id": 293114,
