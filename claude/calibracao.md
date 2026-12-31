@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2026-12-31 18:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2026-12-31 19:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -11,10 +11,10 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
 | Aceitos (R:R >= 2) | 188 | 188 | 57 (30%) | +30.20R (+0.161R/sinal) |
-| Descartados por R:R baixo | 1067 | 1059 | 685 (65%) | -36.14R (-0.034R/sinal) |
-| TODOS | 1255 | 1247 | 742 (60%) | -5.95R (-0.005R/sinal) |
+| Descartados por R:R baixo | 1067 | 1060 | 686 (65%) | -35.24R (-0.033R/sinal) |
+| TODOS | 1255 | 1248 | 743 (60%) | -5.04R (-0.004R/sinal) |
 
-**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=742, mediana 0.34R, maximo 1.00R, 9% acima de 0.8R.
+**MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=743, mediana 0.33R, maximo 1.00R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
@@ -26,8 +26,8 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| XRP/USDT | B | compra | nao | proximo | 3.38 | 1.98 | aberto | 0.352 | 0.184 | — | 2026-12-31 17:06 |
-| ARB/USDT | B | compra | nao | proximo | 3.98 | 0.91 | aberto | 0.268 | 0.638 | — | 2026-12-31 15:06 |
+| XRP/USDT | B | compra | nao | proximo | 3.38 | 1.98 | aberto | 0.352 | 0.597 | — | 2026-12-31 17:06 |
+| ARB/USDT | B | compra | nao | proximo | 3.98 | 0.91 | +0.91 | 0.268 | 1.168 | 4 | 2026-12-31 15:06 |
 | SOL/USDT | B | venda | nao | proximo | 1.34 | 0.06 | +0.06 | 0.354 | 0.295 | 1 | 2026-12-31 14:06 |
 | SOL/USDT | B | venda | nao | proximo | 0.77 | 0.62 | +0.62 | 0.019 | 1.098 | 1 | 2026-12-31 12:06 |
 | XRP/USDT | B | venda | nao | proximo | 1.10 | 0.53 | +0.53 | 0.108 | 0.802 | 1 | 2026-12-31 12:06 |
