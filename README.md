@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 31/12 05:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 31/12 06:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -35,14 +35,14 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06063 | **+24.94%** | vendido; saída 06/01 10:00 |
-| Competição | APR | 24/12 08:06 | 0.02307 | 0.02282 | +1.08% | vendido; saída 07/01 10:00 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06418 | **+20.55%** | vendido; saída 06/01 10:00 |
 | Competição | UAI | 29/12 08:06 | 0.0272 | 0.02693 | +0.99% | vendido; saída 12/01 10:00 |
-| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.10779 | **-17.58%** | vendido; saída 31/12 10:00 |
-| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02225 | +3.13% | com hedge +4.35%; recompra 02/01 |
-| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.06903 | +2.49% | com hedge +3.99%; recompra 01/01 |
-| Desbloqueio | STO | 27/12 | 0.01629 | 0.01618 | +0.68% | com hedge +3.28%; recompra 03/01 |
-| Desbloqueio | MAV | 25/12 | 0.005812 | 0.005864 | -0.89% | com hedge +0.61%; recompra 01/01 |
+| Competição | APR | 24/12 08:06 | 0.02307 | 0.02306 | +0.04% | vendido; saída 07/01 10:00 |
+| Competição | ZEST | 17/12 08:06 | 0.09167 | 0.10822 | **-18.05%** | vendido; saída 31/12 10:00 |
+| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02239 | +2.53% | com hedge +3.62%; recompra 02/01 |
+| Desbloqueio | EIGEN | 25/12 | 0.07079 | 0.07029 | +0.71% | com hedge +2.09%; recompra 01/01 |
+| Desbloqueio | MAV | 25/12 | 0.005812 | 0.00584 | -0.48% | com hedge +0.90%; recompra 01/01 |
+| Desbloqueio | STO | 27/12 | 0.01629 | 0.0164 | -0.68% | com hedge +1.80%; recompra 03/01 |
 | Virada do mês | Ibovespa | 29/12 | 168225 | — | — | saída 06/01 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
