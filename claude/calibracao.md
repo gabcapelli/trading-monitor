@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2027-01-01 13:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2027-01-01 14:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -26,8 +26,8 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| XRP/USDT | B | compra | nao | proximo | 3.31 | 1.27 | aberto | — | — | — | 2027-01-01 13:06 |
-| SUI/USDT | A | compra | nao | proximo | 3.56 | 1.23 | aberto | — | — | — | 2027-01-01 13:06 |
+| XRP/USDT | B | compra | nao | proximo | 3.31 | 1.27 | aberto | 0.089 | 0.888 | — | 2027-01-01 13:06 |
+| SUI/USDT | A | compra | nao | proximo | 3.56 | 1.23 | aberto | 0.418 | 0.909 | — | 2027-01-01 13:06 |
 | XRP/USDT | B | compra | nao | proximo | 3.71 | 0.87 | -1.00 | 3.338 | 0.309 | 1 | 2027-01-01 11:06 |
 | DOGE/USDT | A | compra | nao | proximo | 5.24 | 1.87 | -1.00 | 3.013 | 0.287 | 1 | 2027-01-01 11:06 |
 | ETH/USDT | A | compra | nao | proximo | 5.59 | 0.52 | +0.52 | 0.002 | 1.779 | 1 | 2027-01-01 10:06 |
