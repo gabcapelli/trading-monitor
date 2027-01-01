@@ -1,4 +1,4 @@
-# Calibracao — registro mecanico de sinais (atualizado 2027-01-01 17:06 BRT)
+# Calibracao — registro mecanico de sinais (atualizado 2027-01-01 18:06 BRT)
 
 > **Nao edite este arquivo** — ele e reescrito a cada execucao a partir da tabela `sinais_mecanicos`. Diferente de `sinais.md`, aqui nao ha nenhuma decisao sua: e TODA confirmacao mecanica detectada, inclusive as descartadas por R:R baixo, com desfecho medido por geometria de preco (OHLC de 1h contra stop/alvo sugeridos).
 >
@@ -11,14 +11,14 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 | Grupo | Sinais | Resolvidos | Acertos | Soma (expectancia) |
 |---|---|---|---|---|
 | Aceitos (R:R >= 2) | 189 | 189 | 57 (30%) | +29.20R (+0.154R/sinal) |
-| Descartados por R:R baixo | 1080 | 1073 | 694 (65%) | -33.57R (-0.031R/sinal) |
-| TODOS | 1269 | 1262 | 751 (60%) | -4.37R (-0.003R/sinal) |
+| Descartados por R:R baixo | 1080 | 1074 | 694 (65%) | -34.57R (-0.032R/sinal) |
+| TODOS | 1269 | 1263 | 751 (59%) | -5.37R (-0.004R/sinal) |
 
 **MAE dos acertos** (quanto o preco foi CONTRA antes de dar certo) — n=751, mediana 0.33R, maximo 1.00R, 9% acima de 0.8R.
 
 > Le-se assim: apertar `STOP_BUFFER_ATR_MULT` mata os acertos cujo MAE ja esta perto de 1R. Se essa cauda for gorda, nao ha folga pra apertar o stop.
 
-**MFE dos erros** (quanto o preco foi A FAVOR antes de bater stop) — n=511, mediana 0.37R, 18% chegaram a 1R a favor.
+**MFE dos erros** (quanto o preco foi A FAVOR antes de bater stop) — n=512, mediana 0.37R, 18% chegaram a 1R a favor.
 
 > Le-se assim: se muitos erros chegaram perto de 1R antes de virar, o problema esta no ALVO/saida, nao na entrada. Se a mediana for baixa, o problema esta na entrada e mexer no alvo nao resolve.
 
@@ -26,7 +26,7 @@ Regra de alvo em vigor agora: **proximo** (coluna `Regra` abaixo mostra qual dec
 
 | Par | Setup | Direcao | Aceito | Regra | R:R (recente) | R:R (proximo) | Resultado | MAE | MFE | Candles | Quando |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| SUI/USDT | B | compra | nao | proximo | 1.63 | 1.63 | aberto | — | — | — | 2027-01-01 17:06 |
+| SUI/USDT | B | compra | nao | proximo | 1.63 | 1.63 | -1.00 | 1.715 | 0.301 | 1 | 2027-01-01 17:06 |
 | XRP/USDT | B | compra | nao | proximo | 3.31 | 1.27 | +1.27 | 0.089 | 1.776 | 2 | 2027-01-01 13:06 |
 | SUI/USDT | A | compra | nao | proximo | 3.56 | 1.23 | +1.23 | 0.418 | 1.916 | 2 | 2027-01-01 13:06 |
 | XRP/USDT | B | compra | nao | proximo | 3.71 | 0.87 | -1.00 | 3.338 | 0.309 | 1 | 2027-01-01 11:06 |
