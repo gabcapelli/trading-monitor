@@ -1,4 +1,4 @@
-# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2027-01-01 04:06 BRT
+# Situacao atual -- Multi-Par (script gratuito, sem LLM) -- atualizado 2027-01-01 05:06 BRT
 
 > Gerado por `monitor/fetch_and_check.py` via GitHub Actions, sem chamar a API do Claude. Registra fatos objetivos; a interpretacao qualitativa fica a seu criterio (ou cole este arquivo + o log numa conversa do Claude).
 
@@ -8,13 +8,13 @@
 
 | Par | Tendencia 4h | Close 1h | Funding | Zona / setup candidato | Status |
 |---|---|---|---|---|---|
-| BTC/USDT | alta | 49366.0 | 0.0058% | — | sem_zona |
-| ETH/USDT | alta | 1602.0 | 0.0002% | — | sem_zona |
-| SOL/USDT | lateral | 60.17 | 0.0073% | — | zona_expirada_setup_B |
-| XRP/USDT | lateral | 0.74290 | -0.0013% | Setup B (compra) 0.73319-0.73661 (0/3 toques, 7/8 candles) | zona_mapeada_setup_B |
-| DOGE/USDT | lateral | 0.04648 | 0.0100% | — | zona_expirada_setup_B |
-| ARB/USDT | lateral | 0.09437 | 0.0083% | — | sem_zona |
-| WLD/USDT | lateral | 0.23500 | -0.0915% | Setup B (compra) 0.23144-0.23336 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
-| SUI/USDT | lateral | 0.55360 | 0.0031% | Setup B (compra) 0.55444-0.55696 (0/3 toques, 0/8 candles) | zona_mapeada_setup_B |
-| UNI/USDT | alta | 4.8290 | 0.0053% | — | sem_zona |
-| LINK/USDT | lateral | 7.4390 | 0.0055% | Setup B (compra) 7.4521-7.4959 (0/3 toques, 4/8 candles) | zona_mapeada_setup_B |
+| BTC/USDT | alta | 49384.4 | 0.0031% | — | sem_zona |
+| ETH/USDT | alta | 1599.6 | -0.0001% | — | sem_zona |
+| SOL/USDT | alta | 60.14 | 0.0072% | — | sem_zona |
+| XRP/USDT | lateral | 0.74220 | -0.0024% | — | zona_expirada_setup_B |
+| DOGE/USDT | lateral | 0.04640 | 0.0100% | — | sem_zona |
+| ARB/USDT | lateral | 0.09437 | 0.0100% | — | sem_zona |
+| WLD/USDT | lateral | 0.23700 | -0.0654% | Setup B (compra) 0.23144-0.23336 (0/3 toques, 1/8 candles) | zona_mapeada_setup_B |
+| SUI/USDT | alta | 0.55360 | 0.0065% | Setup B (compra) 0.55444-0.55696 (0/3 toques, 1/8 candles) | zona_mapeada_setup_B |
+| UNI/USDT | alta | 4.7940 | 0.0037% | — | sem_zona |
+| LINK/USDT | alta | 7.4270 | 0.0060% | Setup B (compra) 7.4521-7.4959 (0/3 toques, 5/8 candles) | zona_mapeada_setup_B |
