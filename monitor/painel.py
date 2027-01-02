@@ -222,7 +222,7 @@ def main():
           "| Estratégia | Abertos | Fechados | Média |", "|---|---|---|---|",
           f"| [Desbloqueio](claude/unlock-paper.md) | {len(un_ab)} | {len(un_fe)}/150 | "
           f"{'—' if m_un is None else _pct(m_un)} |",
-          f"| [Perpétuo novo](claude/novos-paper.md) | {len(nv_ab)} | {len(nv_fe)}/100 | "
+          f"| [Perpétuo novo](claude/novos-paper.md) · encerrado em 02/01/2027 | — | {len(nv_fe)} | "
           f"{'—' if m_nv is None else _pct(m_nv)} |",
           f"| [Rompimento 48h](claude/continuacao-paper.md) · encerrado em 30/10/2026 | — | {len(ct_fe)} | "
           f"{'—' if m_ct is None else _pct(m_ct / 100)} |",

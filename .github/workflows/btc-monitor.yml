@@ -47,14 +47,6 @@ jobs:
           UNLOCK_PAPER_FAPI: ${{ secrets.UNLOCK_PAPER_FAPI }}   # proxy-vercel/api/fapi.js; vazio = fapi direta (451 nos EUA)
         run: python monitor/unlock_paper.py
 
-      - name: Registrar perpetuos novos em papel (idempotente; varredura 1x por dia)
-        continue-on-error: true   # falha aqui nunca bloqueia o commit do monitor
-        timeout-minutes: 15
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          UNLOCK_PAPER_FAPI: ${{ secrets.UNLOCK_PAPER_FAPI }}   # proxy-vercel/api/fapi.js; vazio = fapi direta (451 nos EUA)
-        run: python monitor/novos_paper.py
-
       - name: Registrar Monitoring Tag em papel (le o feed de anuncios a cada hora)
         continue-on-error: true   # falha aqui nunca bloqueia o commit do monitor
         timeout-minutes: 10

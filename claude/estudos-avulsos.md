@@ -711,7 +711,7 @@ Estudo feito no repo separado `token-unlocks` (desenho, resultado e robustez no 
 
 Estudo no repo separado `binance-listings`. Vender perpétuo novo **não passou**: em 654 lançamentos (2020–2026, inclusive deslistados), 73% caem em 30 dias (mediana −27% no teste), mas altas de até +3.072% deixam a média negativa, e o vendido ainda paga funding. Uma versão com stop só pode ser testada em lançamentos futuros, porque foi imaginada depois de ver os dados.
 
-**Teste de papel:** `monitor/novos_paper.py` · registro: `claude/novos-paper.md` · workflow horário, com `continue-on-error`.
+**Teste de papel:** `monitor/novos_paper.py` · registro: `claude/novos-paper.md` · workflow horário, com `continue-on-error`. **Encerrado em 02/01/2027** pelo Gabriel, por falta de eventos (1 trade de 100 em mais de três meses; a Binance lança quase só ação e ETF).
 - **Regra congelada, com parâmetros redondos e sem otimizar no histórico:** vender na abertura do 2º dia após o lançamento, recompra obrigatória a +50%, saída em 30 dias.
 - **Comparação:** registra junto a versão sem stop e o excesso sobre os 20 majors.
 - **Leitura:** só com **100 trades fechados**. A maioria dos lançamentos de 2026 é de ações e commodities (69 de 73 nos últimos 70 dias), então isso leva ~1.5–2 anos.

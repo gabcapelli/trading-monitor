@@ -6,6 +6,8 @@
 > em paralelo a venda **sem stop** (a regra do estudo, que não passou). Custo 0.18% e funding real.
 > **Só reavaliar com 100 trades fechados.** Antes disso é ruído.
 
+> **ENCERRADO em 02/01/2027 por decisão do Gabriel, por falta de eventos.** 1 de 100 trades fechados desde 23/09/2026 (CT, +64.20%), 61 descartes: quase tudo o que a Binance lança agora é ação ou ETF, não cripto. Não é veredito sobre a regra, que ficou sem amostra. O workflow deixou de rodar `novos_paper.py`; nenhuma posição estava aberta. Registro abaixo congelado.
+
 _Atualizado em 2027-01-02._
 
 **Trades fechados:** 1 de 100 (1%)

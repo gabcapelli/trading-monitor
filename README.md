@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 02/01 10:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 02/01 10:30 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -11,7 +11,7 @@ _Nada pendente._
 | Estratégia | Abertos | Fechados | Média |
 |---|---|---|---|
 | [Desbloqueio](claude/unlock-paper.md) | 2 | 65/150 | +0.95% |
-| [Perpétuo novo](claude/novos-paper.md) | 0 | 1/100 | +64.20% |
+| [Perpétuo novo](claude/novos-paper.md) · encerrado em 02/01/2027 | — | 1 | +64.20% |
 | [Rompimento 48h](claude/continuacao-paper.md) · encerrado em 30/10/2026 | — | 33 | -9.12% |
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 3/24 | +3.39% |
 | [Launchpool](claude/launchpool-paper.md) | 0 | 0/20 | — |
@@ -36,12 +36,12 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06954 | **+13.91%** | vendido; saída 06/01 10:00 |
-| Competição | APR | 24/12 08:06 | 0.02307 | 0.02015 | **+12.66%** | vendido; saída 07/01 10:00 |
-| Competição | ICNT | 31/12 08:06 | 0.2564 | 0.2261 | **+11.82%** | vendido; saída 14/01 10:00 |
-| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02505 | +7.90% | vendido; saída 12/01 10:00 |
-| Desbloqueio | STO | 27/12 | 0.01629 | 0.01486 | +8.78% | com hedge +3.28%; recompra 03/01 |
-| Desbloqueio | MOVE | 02/01 | 0.003491 | 0.003414 | +2.21% | com hedge -0.14%; recompra 09/01 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06944 | **+14.04%** | vendido; saída 06/01 10:00 |
+| Competição | APR | 24/12 08:06 | 0.02307 | 0.02017 | **+12.57%** | vendido; saída 07/01 10:00 |
+| Competição | ICNT | 31/12 08:06 | 0.2564 | 0.2269 | **+11.51%** | vendido; saída 14/01 10:00 |
+| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02482 | +8.75% | vendido; saída 12/01 10:00 |
+| Desbloqueio | STO | 27/12 | 0.01629 | 0.01492 | +8.41% | com hedge +3.07%; recompra 03/01 |
+| Desbloqueio | MOVE | 02/01 | 0.003491 | 0.003416 | +2.15% | com hedge -0.03%; recompra 09/01 |
 | Virada do mês | Ibovespa | 29/12 | 168225 | — | — | saída 06/01 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
