@@ -30,7 +30,7 @@
 "ALTUSDT|20814": {
 "first_seen": 20784,
 "frac": 0.66090047035393,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ALTUSDT",
 "pct": 3.0651068754254807,
 "protocolo": "altlayer",
@@ -39,7 +39,7 @@
 "ALTUSDT|20844": {
 "first_seen": 20814,
 "frac": 0.5370019336549436,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ALTUSDT",
 "pct": 2.178120860828314,
 "protocolo": "altlayer",
@@ -57,7 +57,7 @@
 "APRUSDT|20841": {
 "first_seen": 20811,
 "frac": 0.4142011834319526,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "APRUSDT",
 "pct": 12.07142857142857,
 "protocolo": "apriori",
@@ -111,7 +111,7 @@
 "ARBUSDT|20803": {
 "first_seen": 20773,
 "frac": 0.9944895712840536,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ARBUSDT",
 "pct": 1.2653680499680562,
 "protocolo": "arbitrum-foundation",
@@ -120,7 +120,7 @@
 "ARBUSDT|20833": {
 "first_seen": 20803,
 "frac": 0.9944895712840536,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ARBUSDT",
 "pct": 1.247066391151446,
 "protocolo": "arbitrum-foundation",
@@ -138,7 +138,7 @@
 "B2USDT|20816": {
 "first_seen": 20786,
 "frac": 0.44623278610723366,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "B2USDT",
 "pct": 3.1106786326503935,
 "protocolo": "b2-buzz",
@@ -147,7 +147,7 @@
 "B2USDT|20847": {
 "first_seen": 20817,
 "frac": 0.4462327861072334,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "B2USDT",
 "pct": 3.004405389204945,
 "protocolo": "b2-buzz",
@@ -201,7 +201,7 @@
 "CARVUSDT|20828": {
 "first_seen": 20798,
 "frac": 0.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "CARVUSDT",
 "pct": 1.243662778026203,
 "protocolo": "carv",
@@ -210,7 +210,7 @@
 "CARVUSDT|20829": {
 "first_seen": 20799,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "CARVUSDT",
 "pct": 4.884430894692403,
 "protocolo": "carv",
@@ -245,19 +245,19 @@
 },
 "EIGENUSDT|20819": {
 "first_seen": 20789,
-"frac": 1.0,
-"last_seen": 20819,
+"frac": 0.9999677153594749,
+"last_seen": 20820,
 "par": "EIGENUSDT",
-"pct": 3.7629871727286885,
+"pct": 3.7631086633391413,
 "protocolo": "eigencloud",
 "t0": 20819
 },
 "EIGENUSDT|20849": {
 "first_seen": 20819,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "EIGENUSDT",
-"pct": 3.626521629012709,
+"pct": 3.626517382914724,
 "protocolo": "eigencloud",
 "t0": 20849
 },
@@ -282,7 +282,7 @@
 "FFUSDT|20817": {
 "first_seen": 20794,
 "frac": 0.33515731874145005,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "FFUSDT",
 "pct": 5.416018374453582,
 "protocolo": "falcon-finance",
@@ -291,7 +291,7 @@
 "FFUSDT|20847": {
 "first_seen": 20817,
 "frac": 0.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "FFUSDT",
 "pct": 1.897666572954737,
 "protocolo": "falcon-finance",
@@ -300,7 +300,7 @@
 "FFUSDT|20848": {
 "first_seen": 20818,
 "frac": 0.5314533622559654,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "FFUSDT",
 "pct": 3.179748930887019,
 "protocolo": "falcon-finance",
@@ -318,7 +318,7 @@
 "GMTUSDT|20826": {
 "first_seen": 20796,
 "frac": 0.34980340139277083,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "GMTUSDT",
 "pct": 1.0513698962750306,
 "protocolo": "stepn",
@@ -336,7 +336,7 @@
 "GRVTUSDT|20848": {
 "first_seen": 20818,
 "frac": 0.3290014764158534,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "GRVTUSDT",
 "pct": 3.624519352043242,
 "protocolo": "grvt",
@@ -372,7 +372,7 @@
 "GUNUSDT|20818": {
 "first_seen": 20788,
 "frac": 0.7745439639270342,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "GUNUSDT",
 "pct": 5.799220272904484,
 "protocolo": "gunz",
@@ -381,7 +381,7 @@
 "GUNUSDT|20848": {
 "first_seen": 20818,
 "frac": 0.7745439639270343,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "GUNUSDT",
 "pct": 5.481345002303087,
 "protocolo": "gunz",
@@ -408,7 +408,7 @@
 "HUSDT|20811": {
 "first_seen": 20781,
 "frac": 0.5501355013550137,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "HUSDT",
 "pct": 6.398751463129146,
 "protocolo": "humanity",
@@ -417,7 +417,7 @@
 "HUSDT|20842": {
 "first_seen": 20812,
 "frac": 0.5501355013550138,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "HUSDT",
 "pct": 6.013934726806015,
 "protocolo": "humanity",
@@ -426,7 +426,7 @@
 "IRUSDT|20804": {
 "first_seen": 20774,
 "frac": 0.7930677872343862,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "IRUSDT",
 "pct": 12.146370699942235,
 "protocolo": "infrared-finance",
@@ -453,7 +453,7 @@
 "KAITOUSDT|20807": {
 "first_seen": 20777,
 "frac": 0.5256392910296304,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "KAITOUSDT",
 "pct": 3.433937017385731,
 "protocolo": "kaito",
@@ -462,7 +462,7 @@
 "KAITOUSDT|20838": {
 "first_seen": 20808,
 "frac": 0.5256392910296304,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "KAITOUSDT",
 "pct": 3.3199326221224053,
 "protocolo": "kaito",
@@ -471,7 +471,7 @@
 "LISTAUSDT|20808": {
 "first_seen": 20778,
 "frac": 0.7554677442970807,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "LISTAUSDT",
 "pct": 4.889698172780356,
 "protocolo": "lista-dao",
@@ -489,7 +489,7 @@
 "MAVUSDT|20819": {
 "first_seen": 20789,
 "frac": 0.8368554520430249,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "MAVUSDT",
 "pct": 4.0206878255979674,
 "protocolo": "maverick-protocol",
@@ -507,7 +507,7 @@
 "MEUSDT|20828": {
 "first_seen": 20798,
 "frac": 0.3516687962236089,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "MEUSDT",
 "pct": 1.4450605771326066,
 "protocolo": "magic-eden",
@@ -543,7 +543,7 @@
 "MOVEUSDT|20827": {
 "first_seen": 20797,
 "frac": 0.6962025316455696,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "MOVEUSDT",
 "pct": 3.3319274567692956,
 "protocolo": "movement",
@@ -561,7 +561,7 @@
 "MUSDT|20820": {
 "first_seen": 20790,
 "frac": 0.3589108910891089,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "MUSDT",
 "pct": 2.6155639000388455,
 "protocolo": "memecore",
@@ -579,7 +579,7 @@
 "ONDOUSDT|20836": {
 "first_seen": 20806,
 "frac": 0.5368390551168738,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ONDOUSDT",
 "pct": 35.11691302726815,
 "protocolo": "ondo-finance",
@@ -597,7 +597,7 @@
 "OPNUSDT|20821": {
 "first_seen": 20791,
 "frac": 0.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "OPNUSDT",
 "pct": 2.3428522476876568,
 "protocolo": "opinion",
@@ -633,7 +633,7 @@
 "PUMPUSDT|20830": {
 "first_seen": 20800,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "PUMPUSDT",
 "pct": 1.2571428571428584,
 "protocolo": "pump",
@@ -660,7 +660,7 @@
 "RESOLVUSDT|20815": {
 "first_seen": 20785,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "RESOLVUSDT",
 "pct": 3.1802113154092937,
 "protocolo": "resolv",
@@ -669,7 +669,7 @@
 "RESOLVUSDT|20845": {
 "first_seen": 20815,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "RESOLVUSDT",
 "pct": 3.042265317923894,
 "protocolo": "resolv",
@@ -696,7 +696,7 @@
 "SEIUSDT|20801": {
 "first_seen": 20771,
 "frac": 0.8852838923317162,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "SEIUSDT",
 "pct": 1.5328324458672244,
 "protocolo": "sei",
@@ -705,7 +705,7 @@
 "SEIUSDT|20831": {
 "first_seen": 20801,
 "frac": 0.8852838923317162,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "SEIUSDT",
 "pct": 1.5096914061611177,
 "protocolo": "sei",
@@ -714,7 +714,7 @@
 "SIGNUSDT|20833": {
 "first_seen": 20803,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "SIGNUSDT",
 "pct": 21.11014528747051,
 "protocolo": "sign",
@@ -786,7 +786,7 @@
 "STOUSDT|20821": {
 "first_seen": 20791,
 "frac": 0.6147043253511036,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "STOUSDT",
 "pct": 4.268147346092126,
 "protocolo": "stakestone",
@@ -804,7 +804,7 @@
 "UXLINKUSDT|20836": {
 "first_seen": 20806,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "UXLINKUSDT",
 "pct": 1.1058451816745656,
 "protocolo": "uxlink",
@@ -831,7 +831,7 @@
 "VANAUSDT|20804": {
 "first_seen": 20774,
 "frac": 0.18321556731840746,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "VANAUSDT",
 "pct": 6.938654743810489,
 "protocolo": "vana",
@@ -840,7 +840,7 @@
 "VANAUSDT|20834": {
 "first_seen": 20804,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "VANAUSDT",
 "pct": 1.1887839512843488,
 "protocolo": "vana",
@@ -858,7 +858,7 @@
 "WALUSDT|20814": {
 "first_seen": 20784,
 "frac": 0.22929936308069263,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "WALUSDT",
 "pct": 1.2197016779805747,
 "protocolo": "walrus-protocol",
@@ -867,7 +867,7 @@
 "WALUSDT|20844": {
 "first_seen": 20814,
 "frac": 0.22929936308069263,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "WALUSDT",
 "pct": 1.1958260338939102,
 "protocolo": "walrus-protocol",
@@ -921,11 +921,20 @@
 "ZETAUSDT|20820": {
 "first_seen": 20790,
 "frac": 0.5057709660474411,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ZETAUSDT",
 "pct": 2.534486842915414,
 "protocolo": "zetachain",
 "t0": 20820
+},
+"ZETAUSDT|20850": {
+"first_seen": 20820,
+"frac": 0.0,
+"last_seen": 20820,
+"par": "ZETAUSDT",
+"pct": 1.218826087212318,
+"protocolo": "zetachain",
+"t0": 20850
 },
 "ZKUSDT|20744": {
 "first_seen": 20719,
@@ -948,7 +957,7 @@
 "ZKUSDT|20805": {
 "first_seen": 20775,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ZKUSDT",
 "pct": 2.3426052127757617,
 "protocolo": "zksync-era",
@@ -957,7 +966,7 @@
 "ZKUSDT|20835": {
 "first_seen": 20805,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ZKUSDT",
 "pct": 2.2889833690527617,
 "protocolo": "zksync-era",
@@ -993,7 +1002,7 @@
 "ZORAUSDT|20817": {
 "first_seen": 20787,
 "frac": 0.7500000000000002,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ZORAUSDT",
 "pct": 2.7777777777777772,
 "protocolo": "zora-protocol",
@@ -1002,7 +1011,7 @@
 "ZORAUSDT|20848": {
 "first_seen": 20818,
 "frac": 0.7500000000000002,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ZORAUSDT",
 "pct": 2.7027027027027017,
 "protocolo": "zora-protocol",
@@ -1029,7 +1038,7 @@
 "ZROUSDT|20808": {
 "first_seen": 20778,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ZROUSDT",
 "pct": 3.367183324425441,
 "protocolo": "layerzero",
@@ -1038,7 +1047,7 @@
 "ZROUSDT|20838": {
 "first_seen": 20808,
 "frac": 1.0,
-"last_seen": 20819,
+"last_seen": 20820,
 "par": "ZROUSDT",
 "pct": 3.2574974146845914,
 "protocolo": "layerzero",
@@ -2640,6 +2649,39 @@
 "status": "fechado",
 "t0": 20797
 },
+"MOVEUSDT|20827": {
+"cesta_in": {
+"ADAUSDT": 0.1223,
+"ARBUSDT": 0.09025,
+"AVAXUSDT": 5.41,
+"BCHUSDT": 180.33,
+"BNBUSDT": 449.74,
+"BTCUSDT": 47354.0,
+"DOGEUSDT": 0.04397,
+"ETHUSDT": 1549.38,
+"HYPEUSDT": 70.082,
+"LINKUSDT": 7.208,
+"LTCUSDT": 39.21,
+"NEARUSDT": 2.588,
+"SOLUSDT": 58.6,
+"SUIUSDT": 0.5389,
+"TRXUSDT": 0.28491,
+"UNIUSDT": 4.651,
+"WLDUSDT": 0.216,
+"XLMUSDT": 0.10442,
+"XRPUSDT": 0.7293,
+"ZECUSDT": 994.37
+},
+"entrada": 20820,
+"first_seen": 20797,
+"frac": 0.6962025316455696,
+"par": "MOVEUSDT",
+"pct": 3.3319274567692956,
+"protocolo": "movement",
+"px_in": 0.003491,
+"status": "aberto",
+"t0": 20827
+},
 "OMNIUSDT|20744": {
 "first_seen": 20719,
 "frac": 1.0,
@@ -3589,14 +3631,23 @@
 "XRPUSDT": 0.8186,
 "ZECUSDT": 811.18
 },
+"confirmado": true,
 "entrada": 20813,
 "first_seen": 20790,
 "frac": 0.5057709660474411,
+"fund": 0.0021000000000000003,
+"fund_cesta": 0.0005309885,
+"funding": "ok",
+"hedge": -0.005462413688080712,
 "par": "ZETAUSDT",
 "pct": 2.534486842915414,
 "protocolo": "zetachain",
+"puro": 0.04078759251197209,
 "px_in": 0.02297,
-"status": "aberto",
+"px_out": 0.02204,
+"ret": -0.04048759251197209,
+"ret_cesta": -0.043919017700052805,
+"status": "fechado",
 "t0": 20820
 },
 "ZKUSDT|20744": {
@@ -4020,5 +4071,5 @@
 "t0": 20808
 }
 },
-"ultimo_refresh": 20819
+"ultimo_refresh": 20820
 }

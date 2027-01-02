@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 01/01 20:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 01/01 21:07 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -10,7 +10,7 @@ _Nada pendente._
 
 | Estratégia | Abertos | Fechados | Média |
 |---|---|---|---|
-| [Desbloqueio](claude/unlock-paper.md) | 2 | 64/150 | +0.97% |
+| [Desbloqueio](claude/unlock-paper.md) | 2 | 65/150 | +0.95% |
 | [Perpétuo novo](claude/novos-paper.md) | 0 | 1/100 | +64.20% |
 | [Rompimento 48h](claude/continuacao-paper.md) · encerrado em 30/10/2026 | — | 33 | -9.12% |
 | [Monitoring Tag](claude/monitoring-paper.md) | 0 | 3/24 | +3.39% |
@@ -29,29 +29,29 @@ _Nada pendente._
 
 <sub>Desde o fechamento das 21h (Brasília).</sub>
 
-- Desbloqueio: recomprou EIGEN: puro +4.63%, com hedge +2.26%
-- Desbloqueio: recomprou MAV: puro +5.15%, com hedge +2.78%
+- Desbloqueio: vendeu MOVE a 0.003491 (desbloqueio 09/01)
+- Desbloqueio: recomprou ZETA: puro +4.08%, com hedge -0.55%
 
 ## Abertos agora
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06358 | **+21.29%** | vendido; saída 06/01 10:00 |
-| Competição | APR | 24/12 08:06 | 0.02307 | 0.02115 | +8.32% | vendido; saída 07/01 10:00 |
-| Competição | ICNT | 31/12 08:06 | 0.2564 | 0.2424 | +5.46% | vendido; saída 14/01 10:00 |
-| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02645 | +2.76% | vendido; saída 12/01 10:00 |
-| Desbloqueio | STO | 27/12 | 0.01629 | 0.01532 | +5.95% | com hedge +2.76%; recompra 03/01 |
-| Desbloqueio | ZETA | 26/12 | 0.02297 | 0.02222 | +3.27% | com hedge -1.23%; recompra 02/01 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06342 | **+21.49%** | vendido; saída 06/01 10:00 |
+| Competição | APR | 24/12 08:06 | 0.02307 | 0.02096 | +9.15% | vendido; saída 07/01 10:00 |
+| Competição | ICNT | 31/12 08:06 | 0.2564 | 0.2427 | +5.34% | vendido; saída 14/01 10:00 |
+| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02612 | +3.97% | vendido; saída 12/01 10:00 |
+| Desbloqueio | STO | 27/12 | 0.01629 | 0.01525 | +6.38% | com hedge +2.94%; recompra 03/01 |
+| Desbloqueio | MOVE | 02/01 | 0.003491 | 0.003481 | +0.29% | com hedge -0.08%; recompra 09/01 |
 | Virada do mês | Ibovespa | 29/12 | 168225 | — | — | saída 06/01 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
 
 ## Próximos eventos
 
-- 02/01 · Desbloqueio: recompra de ZETA
-- 02/01 · Desbloqueio: venda prevista de MOVE
 - 03/01 · Desbloqueio: recompra de STO
+- 04/01 · Desbloqueio: venda prevista de CARV
 - 06/01 · Competição: saída de TRUST (06/01 10:00)
+- 06/01 · Virada do mês: vender WIN no fechamento
 
 ## Outros
 
