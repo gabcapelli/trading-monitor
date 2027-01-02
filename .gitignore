@@ -42,3 +42,4 @@ monitor/cache_cmc/
 
 # Paginas de status das corretoras (baixar de novo com dados_status.py)
 monitor/cache_status/
+monitor/cache_balanco/

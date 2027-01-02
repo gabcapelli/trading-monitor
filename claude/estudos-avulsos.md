@@ -3539,3 +3539,15 @@ Rodaram 197, 198, 199 e 200. Os 6 restantes do orçamento **não foram usados**.
 - **COIN-M × USDT-M:** parente do 36 e da família do funding.
 
 Próximo número livre: 201.
+
+## 201. PRÉ-REGISTRO (02/01/2027, antes de olhar qualquer retorno depois da entrada): continuação depois do balanço, nos perpétuos de ação da Binance
+
+`monitor/replay_balanco.py` (regras congeladas no docstring). Dado novo: hora de aceite do 8-K na SEC (item 2.02) e candles de 1h dos perpétuos de ação. O Gabriel aprovou rodar mesmo não sendo cripto.
+
+- **Hipótese:** o balanço sai com a bolsa fechada, quando pouca gente negocia, e o preço leva horas para absorver a notícia.
+- **Trade:** balanço aceito entre 16:00 e 19:30 de Nova York. Entra na primeira hora cheia pelo menos 30 min depois, a favor do movimento desde as 16:00, se ele for de 2% ou mais. Sai às 16:00 do pregão seguinte, sem stop. Custo de 0,30% e funding real.
+- **Placebo:** a mesma ação nas mesmas horas, nos até 20 pregões anteriores sem balanço.
+- **Liquidez:** perpétuo com mediana de US$ 1 milhão/dia ou mais antes do balanço.
+- **Amostra (contada sem olhar retorno):** 98 trades, 55 ações, 54 dias, de 02 a 12/2026; 38 comprados e 60 vendidos; movimento inicial mediano de 6,0%.
+- **Passa se:** líquido e excesso sobre o placebo com IC de 99,5% acima de zero e líquido positivo nas duas metades. Só no IC de 95% = INCONCLUSIVO, decidido apenas por balanços a partir de 03/01/2027.
+- **Tentativa única:** não variar limiar, hora de entrada, prazo ou liquidez.
