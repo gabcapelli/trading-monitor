@@ -6,7 +6,7 @@
 > Sem stop e **sem alavancagem**. Custo de 0,5% e funding real.
 > **Leitura:** com 60 trades, líquido ou excesso médio ≤ 0 encerra; com 120, aprova só com os dois IC95 acima de zero.
 
-_Atualizado em 02/01/2027 00:06 (Brasília). 507 moedas acompanhadas._
+_Atualizado em 02/01/2027 01:06 (Brasília). 507 moedas acompanhadas._
 
 **Trades fechados:** 0 de 60 (0%). Ainda sem leitura: a primeira é com 60 trades fechados.
 
