@@ -3551,3 +3551,19 @@ Próximo número livre: 201.
 - **Amostra (contada sem olhar retorno):** 98 trades, 55 ações, 54 dias, de 02 a 12/2026; 38 comprados e 60 vendidos; movimento inicial mediano de 6,0%.
 - **Passa se:** líquido e excesso sobre o placebo com IC de 99,5% acima de zero e líquido positivo nas duas metades. Só no IC de 95% = INCONCLUSIVO, decidido apenas por balanços a partir de 03/01/2027.
 - **Tentativa única:** não variar limiar, hora de entrada, prazo ou liquidez.
+
+### Resultado do 201 (02/01/2027): NÃO PASSA (falha no líquido e no excesso)
+
+Log `claude/estudo201.log`. 98 trades, 55 ações, 54 dias.
+
+| | Média por trade | IC de 99,5% | IC de 95% |
+|---|---|---|---|
+| Líquido | +1,21% | [−1,01, +3,22] | [−0,37, +2,62] |
+| Excesso sobre o placebo | +1,66% | [−0,85, +3,71] | [+0,01, +3,15] |
+
+- As duas metades são positivas (+1,42% e +1,00%) e a mediana é +1,71%, mas o líquido cruza o zero até no IC de 95%. Por isso não cai na regra do INCONCLUSIVO.
+- **O ganho está onde o livro é fino:** com US$ 5 milhões/dia ou mais (67 trades), o líquido é −0,01%. Os outros 31 trades carregam o resultado, e ali o custo de 0,30% pode ser otimista.
+- Sem os 3 melhores trades, +0,71% [−0,83, +2,09] no IC de 95%. Comprados (+1,14%) e vendidos (+1,26%) rendem parecido. Piores: FLNC −22,9% e COHR −19,6%.
+- **Não variar** limiar, hora de entrada, prazo ou liquidez sobre estes eventos, nem ficar só com as ações de pouco volume.
+
+Próximo número livre: 202.

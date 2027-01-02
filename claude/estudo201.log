@@ -1,0 +1,23 @@
+ESTUDO 201 -- continuacao depois do balanco
+ {'depois da estreia': 257, 'fora do horario': 77, 'repetido em 20 dias': 7, 'sem liquidez': 46, '|W| < 2%': 29}
+trades 98, acoes 55, dias 54, comprados 38, |W| mediano 6.0%, por mes {'2026-02': 2, '2026-04': 9, '2026-05': 2, '2026-06': 4, '2026-07': 16, '2026-08': 15, '2026-09': 4, '2026-10': 21, '2026-11': 19, '2026-12': 6}
+saltos de 1h > 45% (conferir desdobramento): []
+
+DECIDE
+  bruto: +1.49%  IC99,5 [-0.73, +3.50]  IC95 [-0.10, +2.90]  mediana +1.97  positivos 56/98  dias 54
+  liquido: +1.21%  IC99,5 [-1.01, +3.22]  IC95 [-0.37, +2.62]  mediana +1.71  positivos 54/98  dias 54
+  excesso sobre o placebo: +1.66%  IC99,5 [-0.85, +3.71]  IC95 [+0.01, +3.15]  mediana +1.42  positivos 55/97  dias 53
+  metades +1.42 / +1.00 (corte em 2026-09-01)
+  DECISAO: NAO PASSA
+
+DESCRITIVO (nao decide)
+  funding: +0.02%  IC99,5 [-0.00, +0.06]  IC95 [+0.01, +0.05]  mediana +0.00  positivos 41/98  dias 54
+  saida na abertura seguinte: +0.65%  IC99,5 [-1.32, +2.31]  IC95 [-0.73, +1.85]  mediana +1.75  positivos 55/98  dias 54
+  menos QQQ: +1.07%  IC99,5 [-1.15, +2.93]  IC95 [-0.43, +2.36]  mediana +2.08  positivos 54/96  dias 52
+  so comprados: +1.14%  IC99,5 [-3.03, +5.10]  IC95 [-1.76, +3.98]  mediana +1.61  positivos 20/38  dias 28
+  so vendidos: +1.26%  IC99,5 [-1.87, +3.93]  IC95 [-0.94, +3.23]  mediana +1.71  positivos 34/60  dias 39
+  liquidez >= 5 mi: -0.01%  IC99,5 [-2.91, +2.25]  IC95 [-1.93, +1.59]  mediana -0.09  positivos 33/67  dias 43
+  sem os 3 melhores: +0.71%  IC99,5 [-1.51, +2.66]  IC95 [-0.83, +2.09]  mediana +1.19  positivos 51/95  dias 53
+  piores: [('FLNC', '2026-08-05', -25.0, -22.9), ('COHR', '2026-11-04', 7.7, -19.6), ('SHAZ', '2026-11-16', -4.0, -16.9), ('INTC', '2026-07-23', 9.7, -16.2), ('AAOI', '2026-11-05', -7.0, -15.3)]
+  melhores: [('IREN', '2026-11-05', 4.3, 14.6), ('RDDT', '2026-10-29', -16.9, 14.7), ('PLTR', '2026-08-03', 11.8, 15.1), ('CRDO', '2026-09-01', -4.4, 16.2), ('IONQ', '2026-11-05', 2.3, 20.0)]
+  balancos antes da abertura: +1.55%  IC99,5 [-2.36, +6.51]  IC95 [-1.36, +4.97]  mediana +1.04  positivos 12/18  dias 15
