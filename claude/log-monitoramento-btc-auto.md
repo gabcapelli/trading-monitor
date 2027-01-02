@@ -4,16 +4,6 @@
 
 | Data/Hora (BRT) | Par | Close 1h | High/Low 1h | Close 4h | Swing 1h ref | ATR 1h | Funding | Zona ativa | Status checklist |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-30 23:06 | BTC-USDT-SWAP | 50838.1 | 51724.4/50704.5 | 49975.4 | — | 582.89 | 0.0080% | B/venda@49300.0 (0t/3c) | zona_mapeada_setup_B |
-| 2026-12-30 23:06 | ETH-USDT-SWAP | 1640.6 | 1660.2/1632.8 | 1595.5 | — | 20.78 | 0.0074% | — | sem_zona |
-| 2026-12-30 23:06 | SOL-USDT-SWAP | 61.00 | 62.12/60.88 | 60.38 | res 60.88 (ha 11 candles) | 0.73071 | 0.0100% | A/compra@60.88 (1t/0c) | zona_mapeada_setup_A |
-| 2026-12-30 23:06 | XRP-USDT-SWAP | 0.76620 | 0.77730/0.76440 | 0.75680 | sup 0.73880 (ha 6 candles) | 0.00776 | 0.0100% | B/venda@0.76180 (0t/0c) | zona_mapeada_setup_B |
-| 2026-12-30 23:06 | DOGE-USDT-SWAP | 0.04767 | 0.04835/0.04751 | 0.04700 | sup 0.04533 (ha 6 candles) | 0.00059 | 0.0083% | — | descartado_rr_baixo_setup_B |
-| 2026-12-30 23:06 | ARB-USDT-SWAP | 0.10027 | 0.10264/0.09987 | 0.09768 | sup 0.09325 (ha 6 candles) | 0.00176 | -0.0012% | — | descartado_rr_baixo_setup_B |
-| 2026-12-30 23:06 | WLD-USDT-SWAP | 0.25910 | 0.26570/0.25780 | 0.25910 | sup 0.24310 (ha 6 candles) | 0.00481 | 0.0100% | B/venda@0.25590 (0t/2c) | zona_mapeada_setup_B |
-| 2026-12-30 23:06 | SUI-USDT-SWAP | 0.56650 | 0.57670/0.56420 | 0.55540 | — | 0.00907 | 0.0088% | B/compra@0.54420 (1t/3c) | zona_mapeada_setup_B |
-| 2026-12-30 23:06 | UNI-USDT-SWAP | 4.9840 | 5.0570/4.9760 | 4.9130 | res 4.8530 (ha 11 candles) | 0.08986 | 0.0100% | — | sem_zona |
-| 2026-12-30 23:06 | LINK-USDT-SWAP | 7.8170 | 7.9440/7.7890 | 7.6310 | sup 7.2940 (ha 6 candles) | 0.10814 | 0.0100% | B/venda@7.7630 (0t/0c) | zona_mapeada_setup_B |
 | 2026-12-31 00:06 | BTC-USDT-SWAP | 50994.6 | 51145.7/50650.0 | 49975.4 | — | 603.27 | 0.0097% | B/venda@49300.0 (0t/4c) | zona_mapeada_setup_B |
 | 2026-12-31 00:06 | ETH-USDT-SWAP | 1648.6 | 1651.8/1635.5 | 1595.5 | — | 21.14 | 0.0054% | — | sem_zona |
 | 2026-12-31 00:06 | SOL-USDT-SWAP | 61.44 | 61.58/60.78 | 60.38 | res 60.88 (ha 12 candles) | 0.77000 | 0.0100% | — | descartado_rr_baixo_setup_A |
@@ -484,3 +474,13 @@
 | 2027-01-01 22:06 | SUI-USDT-SWAP | 0.52730 | 0.53880/0.52290 | 0.53880 | res 0.56900 (ha 7 candles) | 0.00809 | -0.0165% | B/compra@0.54300 (0t/2c) | zona_mapeada_setup_B |
 | 2027-01-01 22:06 | UNI-USDT-SWAP | 4.5600 | 4.6520/4.5310 | 4.6510 | res 4.9490 (ha 11 candles) | 0.07279 | -0.0049% | — | sem_zona |
 | 2027-01-01 22:06 | LINK-USDT-SWAP | 7.1110 | 7.2070/7.0560 | 7.2080 | res 7.6340 (ha 7 candles) | 0.09664 | -0.0039% | B/compra@7.2940 (0t/2c) | zona_mapeada_setup_B |
+| 2027-01-01 23:06 | BTC-USDT-SWAP | 47171.8 | 47274.0/46799.5 | 47355.0 | res 49643.5 (ha 14 candles) | 549.76 | -0.0072% | — | sem_zona |
+| 2027-01-01 23:06 | ETH-USDT-SWAP | 1547.8 | 1552.7/1534.2 | 1549.5 | res 1630.0 (ha 8 candles) | 18.15 | 0.0001% | — | sem_zona |
+| 2027-01-01 23:06 | SOL-USDT-SWAP | 58.14 | 58.27/57.47 | 58.58 | res 61.29 (ha 8 candles) | 0.74929 | -0.0087% | B/compra@58.64 (0t/0c) | zona_mapeada_setup_B |
+| 2027-01-01 23:06 | XRP-USDT-SWAP | 0.72130 | 0.72240/0.71610 | 0.72930 | — | 0.00741 | -0.0080% | — | sem_zona |
+| 2027-01-01 23:06 | DOGE-USDT-SWAP | 0.04375 | 0.04388/0.04343 | 0.04397 | res 0.04685 (ha 12 candles) | 0.00063 | -0.0135% | — | sem_zona |
+| 2027-01-01 23:06 | ARB-USDT-SWAP | 0.08891 | 0.08927/0.08804 | 0.09028 | — | 0.00166 | -0.0051% | — | sem_zona |
+| 2027-01-01 23:06 | WLD-USDT-SWAP | 0.21490 | 0.21560/0.21290 | 0.21590 | sup 0.20940 (ha 3 candles) | 0.00478 | -0.0802% | A/venda@0.22130 (1t/3c) | zona_mapeada_setup_A |
+| 2027-01-01 23:06 | SUI-USDT-SWAP | 0.53040 | 0.53250/0.52650 | 0.53880 | res 0.56900 (ha 8 candles) | 0.00824 | -0.0203% | B/compra@0.54300 (0t/3c) | zona_mapeada_setup_B |
+| 2027-01-01 23:06 | UNI-USDT-SWAP | 4.6070 | 4.6270/4.5570 | 4.6510 | res 4.9490 (ha 12 candles) | 0.07386 | -0.0057% | — | sem_zona |
+| 2027-01-01 23:06 | LINK-USDT-SWAP | 7.1740 | 7.1990/7.1090 | 7.2080 | res 7.6340 (ha 8 candles) | 0.09879 | -0.0103% | B/compra@7.2940 (0t/3c) | zona_mapeada_setup_B |
