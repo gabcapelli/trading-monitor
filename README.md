@@ -1,6 +1,6 @@
 # Painel de estratégias
 
-_Atualizado em 02/01 08:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
+_Atualizado em 02/01 09:06 (Brasília), a cada hora. Tudo em papel: nenhuma ordem é enviada._
 
 ## Precisa de você
 
@@ -36,12 +36,12 @@ _Nada pendente._
 
 | Estratégia | Ativo | Desde | Entrada | Agora | Resultado | Obs. |
 |---|---|---|---|---|---|---|
-| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06925 | **+14.27%** | vendido; saída 06/01 10:00 |
-| Competição | APR | 24/12 08:06 | 0.02307 | 0.02052 | **+11.05%** | vendido; saída 07/01 10:00 |
-| Competição | UAI | 29/12 08:06 | 0.0272 | 0.0249 | +8.46% | vendido; saída 12/01 10:00 |
-| Competição | ICNT | 31/12 08:06 | 0.2564 | 0.2355 | +8.15% | vendido; saída 14/01 10:00 |
-| Desbloqueio | STO | 27/12 | 0.01629 | 0.01464 | **+10.13%** | com hedge +4.80%; recompra 03/01 |
-| Desbloqueio | MOVE | 02/01 | 0.003491 | 0.003434 | +1.63% | com hedge -0.52%; recompra 09/01 |
+| Competição | TRUST | 23/12 08:06 | 0.08078 | 0.06831 | **+15.44%** | vendido; saída 06/01 10:00 |
+| Competição | APR | 24/12 08:06 | 0.02307 | 0.02055 | **+10.92%** | vendido; saída 07/01 10:00 |
+| Competição | ICNT | 31/12 08:06 | 0.2564 | 0.2345 | +8.54% | vendido; saída 14/01 10:00 |
+| Competição | UAI | 29/12 08:06 | 0.0272 | 0.02514 | +7.57% | vendido; saída 12/01 10:00 |
+| Desbloqueio | STO | 27/12 | 0.01629 | 0.01457 | **+10.56%** | com hedge +5.28%; recompra 03/01 |
+| Desbloqueio | MOVE | 02/01 | 0.003491 | 0.003423 | +1.95% | com hedge -0.17%; recompra 09/01 |
 | Virada do mês | Ibovespa | 29/12 | 168225 | — | — | saída 06/01 |
 
 <sub>Resultado a preço de mercado, bruto (sem custo nem funding), já no lado da posição: positivo = a favor. Em negrito, movimentos de 10% ou mais. Com hedge = venda + cesta dos majors.</sub>
