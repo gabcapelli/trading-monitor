@@ -3567,3 +3567,24 @@ Log `claude/estudo201.log`. 98 trades, 55 ações, 54 dias.
 - **Não variar** limiar, hora de entrada, prazo ou liquidez sobre estes eventos, nem ficar só com as ações de pouco volume.
 
 Próximo número livre: 202.
+
+## Triagem da rodada 202 a 211 (02/01/2027), sem olhar retorno
+
+| Ideia | Motivo para não rodar |
+|---|---|
+| Vender a moeda da rede que para de produzir blocos | SEM AMOSTRA: ~20 a 25 paradas completas nas páginas de status de 17 redes, abaixo de 30. |
+| Fila de saída dos validadores do Ethereum | SEM AMOSTRA: o histórico existe (repositório `etheralpha/validatorqueue-com`, desde 05/2023), mas só há 9 episódios com espera de 2 dias ou mais. |
+
+## 202. PRÉ-REGISTRO (02/01/2027, antes de olhar qualquer retorno depois das ordens): seguir as ordens TWAP grandes da Hyperliquid
+
+`monitor/replay_twap.py` (regras congeladas no docstring) e `monitor/dados_twap_hl.py` (coleta). Dado novo: histórico de ordens TWAP por carteira.
+
+- **Hipótese:** quem abre uma TWAP se compromete a comprar ou vender um valor ao longo de um prazo, e isso fica público na hora. O mercado absorve ordem grande aos poucos, então sobra movimento para quem entra minutos depois.
+- **Não repete:** o 54 copiava traders e os 68/69 liam fluxo já executado. Aqui o fluxo é futuro, declarado e com prazo.
+- **Carteiras:** 5.333, do leaderboard salvo em 07/10/2026 (patrimônio de US$ 1 milhão ou volume mensal de US$ 10 milhões). Só contam ordens a partir de 08/10/2026, para não escolher quem ganhou depois.
+- **Trade:** ordem de 60 min ou mais e de 1% ou mais do volume diário médio do perpétuo na Binance nos 7 dias anteriores. Entra na Binance 5 min depois da ativação, a favor da ordem; sai 1 min depois que ela acaba, no máximo em 24 h. Sem stop. Custo de 0,18% e funding real.
+- **Controle:** mesma moeda, lado, hora e duração nos 14 dias anteriores, fora de janelas com ordem grande.
+- **Passa se:** líquido e excesso com IC de 99,5% acima de zero (bootstrap por dia) e líquido positivo nas duas metades. Menos de 100 trades ou 40 dias = SEM AMOSTRA.
+- **Amostra (contada sem olhar retorno, coleta em cerca de um quinto das carteiras):** 197 trades, 49 moedas, 68 dias, duração mediana de 2,4 h. A contagem final sai com a coleta completa; o estudo só roda depois dela.
+- **Se passar:** repetir sem ajuste em carteiras não coletadas (patrimônio de US$ 250 mil a 1 milhão).
+- **Tentativa única:** não variar tamanho, prazo, entrada, saída nem lado.
