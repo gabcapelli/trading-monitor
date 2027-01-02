@@ -3574,6 +3574,11 @@ Próximo número livre: 202.
 |---|---|
 | Vender a moeda da rede que para de produzir blocos | SEM AMOSTRA: ~20 a 25 paradas completas nas páginas de status de 17 redes, abaixo de 30. |
 | Fila de saída dos validadores do Ethereum | SEM AMOSTRA: o histórico existe (repositório `etheralpha/validatorqueue-com`, desde 05/2023), mas só há 9 episódios com espera de 2 dias ou mais. |
+| Perpétuo desgrudado do índice, no minuto | Variação do 36 (prêmio extremo sobre o índice, horário). |
+| Oferta de conversíveis ou de ações, vender o perpétuo da empresa na Binance | SEM AMOSTRA: 6 a 7 eventos em 2026 (busca de texto em 8-K da SEC). E não é cripto. |
+| Lista de ativos em análise da Grayscale | SEM AMOSTRA: sai a cada trimestre, ~10 datas desde 2024. |
+| Ordens programadas em outras redes (Jupiter DCA) | Mesmo mecanismo do 202; só serviria de réplica. |
+| Captação de projeto com token já negociado | API do DefiLlama continua paga (US$ 300/mês em 02/01/2027). |
 
 ## 202. PRÉ-REGISTRO (02/01/2027, antes de olhar qualquer retorno depois das ordens): seguir as ordens TWAP grandes da Hyperliquid
 
@@ -3588,3 +3593,24 @@ Próximo número livre: 202.
 - **Amostra (contada sem olhar retorno, coleta em cerca de um quinto das carteiras):** 197 trades, 49 moedas, 68 dias, duração mediana de 2,4 h. A contagem final sai com a coleta completa; o estudo só roda depois dela.
 - **Se passar:** repetir sem ajuste em carteiras não coletadas (patrimônio de US$ 250 mil a 1 milhão).
 - **Tentativa única:** não variar tamanho, prazo, entrada, saída nem lado.
+
+### Resultado do 202 (02/01/2027): NÃO PASSA (falha no líquido, no excesso e na primeira metade)
+
+Log `claude/estudo202.log`. Coleta completa (5.333 carteiras, 1.770 com TWAP): 278 trades, 66 moedas, 88 carteiras, 73 dias, duração mediana de 3,4 h.
+
+| | Média por trade | IC de 99,5% | IC de 95% |
+|---|---|---|---|
+| Líquido | +0,03% | [−0,53, +0,70] | [−0,37, +0,49] |
+| Excesso sobre o controle | +0,15% | [−0,38, +0,79] | [−0,23, +0,59] |
+
+- Metades: −0,22% e +0,28% (corte em 09/11/2026). 132 de 278 positivos.
+- **O bruto é de +0,21%, quase igual ao custo de 0,18%.** O atraso de 5 min não explica: da ativação à entrada o preço andou só +0,02%.
+- Ordem maior não ajuda: com 5% ou mais do volume diário, −0,97% em 30 trades. Compras −0,14%, vendas +0,21%, só abertura de posição +0,19%; todos cruzam o zero.
+- **Limitações:** em 8 carteiras o limite de 2.000 registros cortou ordens antigas do período; só há 3 meses de dado; faltam carteiras abaixo do corte de patrimônio e volume.
+- A réplica em carteiras menores não será rodada, pois só valeria se este passasse. **Não variar** tamanho, prazo, entrada, saída nem lado, nem usar ordens programadas de outras redes.
+
+## Fechamento da rodada 202 a 211 (02/01/2027): 1 estudo, não passa, parada por falta de ideia boa
+
+Só o 202 rodou; os outros 9 do orçamento não foram usados. Os descartes estão na triagem acima. Próxima fonte nova: o gravador de dados (`dados_cripto`), a partir de 03/2027.
+
+Próximo número livre: 203.

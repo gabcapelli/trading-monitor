@@ -1,0 +1,26 @@
+ESTUDO 202 -- seguir TWAP grande da Hyperliquid
+  {'ordens >= 60 min': 12461, 'grandes (>= 1%)': 390, 'moeda ja com trade': 32, 'acabou antes da entrada': 80}
+  trades 278, moedas 66, carteiras 88, dias 73, compras 143, reducao 101, com controle 277
+  parte do volume mediana 1.7%, valor mediano US$ 510,324, duracao mediana 3.4 h
+  por mes {'2026-10': 108, '2026-11': 119, '2026-12': 51} | moedas [('VVV', 26), ('HYPE', 21), ('XMR', 19), ('CAKE', 17), ('LIT', 15), ('MON', 13), ('GRASS', 11), ('AERO', 9), ('MET', 9), ('ZRO', 8), ('XRP', 7), ('XPL', 7)] | carteiras [('0xe02e420e', 27), ('0x469e9a7f', 20), ('0xc179e039', 15), ('0x874226b2', 13), ('0xeadc152a', 10)]
+
+DECIDE
+  liquido: +0.029%  IC99,5 [-0.531, +0.698]  IC95 [-0.372, +0.486]  mediana -0.092  positivos 132/278  dias 73
+  excesso sobre o controle: +0.154%  IC99,5 [-0.382, +0.793]  IC95 [-0.234, +0.587]  mediana +0.024  positivos 141/277  dias 73
+  metades -0.224 / +0.282 (corte em 2026-11-09 17:23)
+  DECISAO: NAO PASSA
+
+DESCRITIVO (nao decide)
+  bruto: +0.210%  IC99,5 [-0.351, +0.879]  IC95 [-0.191, +0.668]  mediana +0.097  positivos 147/278  dias 73
+  funding: -0.001%  IC99,5 [-0.005, +0.002]  IC95 [-0.004, +0.001]  mediana +0.000  positivos 78/278  dias 73
+  menos BTC: +0.122%  IC99,5 [-0.387, +0.636]  IC95 [-0.235, +0.491]  mediana -0.080  positivos 130/278  dias 73
+  da ativacao a entrada (perdido): +0.017%  IC99,5 [-0.071, +0.102]  IC95 [-0.043, +0.076]  mediana +0.011  positivos 144/278  dias 73
+  bruto na 1a hora: +0.111%  IC99,5 [-0.140, +0.362]  IC95 [-0.062, +0.283]  mediana +0.141  positivos 162/278  dias 73
+  compras, liquido: -0.138%  IC99,5 [-1.041, +0.949]  IC95 [-0.785, +0.570]  mediana -0.188  positivos 61/143  dias 58
+  vendas, liquido: +0.206%  IC99,5 [-0.571, +0.984]  IC95 [-0.334, +0.745]  mediana +0.102  positivos 71/135  dias 59
+  ordem >= 5% do volume, liquido: -0.965%  IC99,5 [-3.123, +0.920]  IC95 [-2.452, +0.399]  mediana -0.475  positivos 12/30  dias 25
+  majors, liquido: -0.113%  IC99,5 [-0.721, +0.675]  IC95 [-0.559, +0.440]  mediana -0.187  positivos 13/34  dias 22
+  resto, liquido: +0.049%  IC99,5 [-0.601, +0.818]  IC95 [-0.406, +0.566]  mediana -0.013  positivos 119/244  dias 70
+  so abertura de posicao, liquido: +0.193%  IC99,5 [-0.639, +1.291]  IC95 [-0.417, +0.955]  mediana -0.013  positivos 86/177  dias 58
+  piores: [('MET', '2026-11-28 12:33', 1, 3.0, -12.4), ('VVV', '2026-11-25 17:14', -1, 1.3, -11.3), ('W', '2026-10-08 03:43', 1, 1.3, -10.8), ('RSR', '2026-10-12 09:09', 1, 1.8, -10.5), ('VVV', '2026-10-15 11:04', -1, 10.8, -9.6)]
+  melhores: [('MET', '2026-11-20 01:57', -1, 3.3, 9.6), ('LIT', '2026-10-30 18:42', 1, 1.8, 10.5), ('ZK', '2026-10-15 14:32', 1, 2.8, 11.6), ('ENA', '2026-12-17 01:44', 1, 1.2, 12.8), ('VVV', '2026-11-20 17:51', 1, 1.2, 20.0)]
