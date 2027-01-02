@@ -4,16 +4,6 @@
 
 | Data/Hora (BRT) | Par | Close 1h | High/Low 1h | Close 4h | Swing 1h ref | ATR 1h | Funding | Zona ativa | Status checklist |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-31 02:06 | BTC-USDT-SWAP | 51325.1 | 51430.0/51063.5 | 51105.8 | — | 592.59 | 0.0062% | B/venda@49300.0 (0t/6c) | zona_mapeada_setup_B |
-| 2026-12-31 02:06 | ETH-USDT-SWAP | 1647.6 | 1651.4/1641.5 | 1644.4 | — | 20.12 | 0.0047% | — | sem_zona |
-| 2026-12-31 02:06 | SOL-USDT-SWAP | 61.36 | 61.48/61.04 | 61.18 | res 62.12 (ha 3 candles) | 0.74714 | 0.0100% | — | sem_zona |
-| 2026-12-31 02:06 | XRP-USDT-SWAP | 0.76980 | 0.77100/0.76710 | 0.76920 | sup 0.73880 (ha 9 candles) | 0.00785 | 0.0098% | B/venda@0.76180 (0t/3c) | zona_mapeada_setup_B |
-| 2026-12-31 02:06 | DOGE-USDT-SWAP | 0.04824 | 0.04832/0.04799 | 0.04809 | sup 0.04533 (ha 9 candles) | 0.00061 | 0.0100% | — | sem_zona |
-| 2026-12-31 02:06 | ARB-USDT-SWAP | 0.10150 | 0.10174/0.10085 | 0.10147 | sup 0.09325 (ha 9 candles) | 0.00177 | 0.0021% | B/venda@0.10110 (0t/0c) | zona_mapeada_setup_B |
-| 2026-12-31 02:06 | WLD-USDT-SWAP | 0.26080 | 0.26300/0.26060 | 0.26160 | sup 0.24310 (ha 9 candles) | 0.00480 | 0.0100% | B/venda@0.25590 (0t/5c) | zona_mapeada_setup_B |
-| 2026-12-31 02:06 | SUI-USDT-SWAP | 0.57500 | 0.57690/0.57220 | 0.57440 | — | 0.00911 | 0.0070% | B/compra@0.54420 (1t/6c) | zona_mapeada_setup_B |
-| 2026-12-31 02:06 | UNI-USDT-SWAP | 4.9890 | 5.0320/4.9560 | 5.0250 | res 5.0570 (ha 3 candles) | 0.08436 | 0.0100% | — | sem_zona |
-| 2026-12-31 02:06 | LINK-USDT-SWAP | 7.8310 | 7.8610/7.8030 | 7.8360 | sup 7.2940 (ha 9 candles) | 0.10650 | 0.0100% | B/venda@7.8640 (1t/0c) | zona_mapeada_setup_B |
 | 2026-12-31 03:06 | BTC-USDT-SWAP | 51384.9 | 51459.9/51100.0 | 51105.8 | — | 580.78 | 0.0038% | B/venda@49300.0 (0t/7c) | zona_mapeada_setup_B |
 | 2026-12-31 03:06 | ETH-USDT-SWAP | 1653.6 | 1654.8/1642.9 | 1644.4 | — | 18.95 | 0.0043% | — | sem_zona |
 | 2026-12-31 03:06 | SOL-USDT-SWAP | 61.31 | 61.39/61.05 | 61.18 | res 62.12 (ha 4 candles) | 0.71000 | 0.0100% | — | sem_zona |
@@ -484,3 +474,13 @@
 | 2027-01-02 01:06 | SUI-USDT-SWAP | 0.52770 | 0.52940/0.52650 | 0.52770 | res 0.56900 (ha 10 candles) | 0.00813 | -0.0216% | B/compra@0.54300 (0t/5c) | zona_mapeada_setup_B |
 | 2027-01-02 01:06 | UNI-USDT-SWAP | 4.5530 | 4.5820/4.5400 | 4.5530 | — | 0.07307 | -0.0071% | B/venda@4.5560 (0t/0c) | zona_mapeada_setup_B |
 | 2027-01-02 01:06 | LINK-USDT-SWAP | 7.1610 | 7.1990/7.1470 | 7.1610 | res 7.6340 (ha 10 candles) | 0.09714 | -0.0080% | B/compra@7.2940 (0t/5c) | zona_mapeada_setup_B |
+| 2027-01-02 02:06 | BTC-USDT-SWAP | 46975.2 | 47268.3/46923.0 | 47268.2 | res 49643.5 (ha 17 candles) | 500.11 | -0.0030% | — | sem_zona |
+| 2027-01-02 02:06 | ETH-USDT-SWAP | 1530.4 | 1543.9/1527.1 | 1543.9 | res 1630.0 (ha 11 candles) | 17.42 | 0.0029% | B/compra@1523.3 (0t/0c) | zona_mapeada_setup_B |
+| 2027-01-02 02:06 | SOL-USDT-SWAP | 57.63 | 58.02/57.56 | 58.02 | res 61.29 (ha 11 candles) | 0.70571 | -0.0086% | B/compra@58.64 (0t/3c) | zona_mapeada_setup_B |
+| 2027-01-02 02:06 | XRP-USDT-SWAP | 0.72030 | 0.72340/0.71960 | 0.72310 | — | 0.00681 | -0.0077% | — | sem_zona |
+| 2027-01-02 02:06 | DOGE-USDT-SWAP | 0.04375 | 0.04388/0.04368 | 0.04382 | — | 0.00058 | -0.0050% | — | sem_zona |
+| 2027-01-02 02:06 | ARB-USDT-SWAP | 0.08750 | 0.08841/0.08746 | 0.08839 | sup 0.08732 (ha 4 candles) | 0.00160 | -0.0057% | — | sem_zona |
+| 2027-01-02 02:06 | WLD-USDT-SWAP | 0.21350 | 0.21550/0.21340 | 0.21520 | sup 0.20940 (ha 6 candles) | 0.00441 | -0.0945% | A/venda@0.22130 (1t/6c) | zona_mapeada_setup_A |
+| 2027-01-02 02:06 | SUI-USDT-SWAP | 0.52420 | 0.52790/0.52420 | 0.52770 | res 0.56900 (ha 11 candles) | 0.00748 | -0.0203% | B/compra@0.54300 (0t/6c) | zona_mapeada_setup_B |
+| 2027-01-02 02:06 | UNI-USDT-SWAP | 4.5170 | 4.5540/4.5120 | 4.5530 | — | 0.06986 | -0.0046% | — | descartado_rr_baixo_setup_B |
+| 2027-01-02 02:06 | LINK-USDT-SWAP | 7.1120 | 7.1640/7.1070 | 7.1610 | res 7.6340 (ha 11 candles) | 0.09021 | -0.0024% | B/compra@7.2940 (0t/6c) | zona_mapeada_setup_B |
